@@ -1,0 +1,377 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.0.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_01",
+      "name": "Captain Rational (Đội trưởng Hữu Tỉ)",
+      "power": "Chia đều mọi đại lượng & Cân bằng trục số",
+      "rarity": "Common",
+      "unlock_condition": "Hoàn thành Bài 1 với điểm >= 80%",
+      "svg_color": "#2563EB"
+    },
+    {
+      "id": "hero_02",
+      "name": "Iron Fraction (Chiến binh Phân Số)",
+      "power": "Quy đồng thần tốc & Bắn tia laser rút gọn",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 2 với điểm >= 80%",
+      "svg_color": "#DC2626"
+    },
+    {
+      "id": "hero_03",
+      "name": "Doctor Sign (Phù thủy Đổi Dấu)",
+      "power": "Chuyển vế đổi dấu chuẩn xác tuyệt đối",
+      "rarity": "Epic",
+      "unlock_condition": "Đạt 100% điểm Chặng 3 ở bất kỳ bài nào",
+      "svg_color": "#7C3AED"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_1",
+      "chapter_number": 1,
+      "chapter_title": "Chương I: Số hữu tỉ",
+      "lessons": [
+        {
+          "lesson_id": "c1_b1",
+          "lesson_number": 1,
+          "lesson_title": "Bài 1: Tập hợp các số hữu tỉ",
+          "reward_sticker_id": "hero_01",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Số hữu tỉ là gì? (Hiểu cực đơn giản)",
+                "content": "Số hữu tỉ là bất kỳ số nào viết được dưới dạng phân số $\\frac{a}{b}$ với $a, b$ là số nguyên và mẫu số $b \\neq 0$. Tập hợp các số hữu tỉ được ký hiệu là $\\mathbb{Q}$.",
+                "tip": "Mọi số tự nhiên, số nguyên, số thập phân hữu hạn, hỗn số đều là số hữu tỉ vì ta luôn biến chúng thành phân số được!"
+              },
+              {
+                "title": "2. Biểu diễn số hữu tỉ trên trục số",
+                "content": "Trên trục số nằm ngang: Số hữu tỉ âm nằm bên trái số $0$, số hữu tỉ dương nằm bên phải số $0$. Để biểu diễn phân số $\\frac{a}{b}$ (với $b > 0$), ta chia đoạn thẳng đơn vị thành $b$ phần bằng nhau, rồi lấy $a$ phần (về bên phải nếu $a > 0$, về bên trái nếu $a < 0$).",
+                "svg_diagram": "<svg viewBox='0 0 420 90' xmlns='http://www.w3.org/2000/svg'><line x1='20' y1='45' x2='400' y2='45' stroke='#334155' stroke-width='2'/><polygon points='400,45 390,40 390,50' fill='#334155'/><line x1='210' y1='38' x2='210' y2='52' stroke='#0F172A' stroke-width='2'/><text x='206' y='70' font-size='13' fill='#0F172A'>0</text><line x1='90' y1='38' x2='90' y2='52' stroke='#0F172A' stroke-width='2'/><text x='83' y='70' font-size='13' fill='#0F172A'>-1</text><line x1='330' y1='38' x2='330' y2='52' stroke='#0F172A' stroke-width='2'/><text x='326' y='70' font-size='13' fill='#0F172A'>1</text><line x1='130' y1='41' x2='130' y2='49' stroke='#64748B' stroke-width='1.5'/><line x1='170' y1='41' x2='170' y2='49' stroke='#64748B' stroke-width='1.5'/><line x1='250' y1='41' x2='250' y2='49' stroke='#64748B' stroke-width='1.5'/><line x1='290' y1='41' x2='290' y2='49' stroke='#2563EB' stroke-width='2.5'/><circle cx='290' cy='45' r='4' fill='#2563EB'/><text x='282' y='28' font-size='13' font-weight='bold' fill='#2563EB'>2/3</text><circle cx='170' cy='45' r='4' fill='#DC2626'/><text x='158' y='28' font-size='13' font-weight='bold' fill='#DC2626'>-1/3</text></svg>"
+              },
+              {
+                "title": "3. Số đối & So sánh hai số hữu tỉ",
+                "content": "• Hai số đối nhau nằm cách đều điểm $0$ nhưng ở hai phía ngược nhau (ví dụ: $\\frac{3}{4}$ và $-\\frac{3}{4}$).\\n• Để so sánh hai số hữu tỉ: Viết chúng dưới dạng phân số có **cùng mẫu dương**, rồi so sánh tử số (tử nào lớn hơn thì phân số đó lớn hơn).",
+                "tip": "Số hữu tỉ âm luôn nhỏ hơn $0$, và $0$ luôn nhỏ hơn số hữu tỉ dương."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_1_1",
+                "level": "Cơ bản",
+                "problem": "Giải thích vì sao các số $5$; $-0,4$; $1\\frac{2}{3}$ đều là số hữu tỉ?",
+                "thinking_hint": "Hãy thử biến đổi từng số trên thành dạng phân số $\\frac{a}{b}$ với mẫu số khác $0$.",
+                "steps": [
+                  {
+                    "step": "$5 = \\frac{5}{1}$",
+                    "explanation": "Mọi số nguyên đều viết được dưới dạng phân số có mẫu là $1$."
+                  },
+                  {
+                    "step": "$-0,4 = \\frac{-4}{10} = \\frac{-2}{5}$",
+                    "explanation": "Số thập phân có 1 chữ số sau dấu phẩy thì chia cho $10$, sau đó rút gọn."
+                  },
+                  {
+                    "step": "$1\\frac{2}{3} = \\frac{1 \\times 3 + 2}{3} = \\frac{5}{3}$",
+                    "explanation": "Đổi hỗn số ra phân số bằng cách lấy phần nguyên nhân mẫu rồi cộng tử."
+                  },
+                  {
+                    "step": "Kết luận: Cả ba số đều viết được dưới dạng $\\frac{a}{b}$ ($b \\neq 0$) nên chúng đều là số hữu tỉ.",
+                    "explanation": "Đối chiếu đúng định nghĩa số hữu tỉ."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_1_2",
+                "level": "Trung bình",
+                "problem": "So sánh hai số hữu tỉ: $x = \\frac{-3}{4}$ và $y = -0,8$.",
+                "thinking_hint": "Đưa cả hai số về phân số có cùng mẫu dương là $20$ để dễ so sánh.",
+                "steps": [
+                  {
+                    "step": "Đổi $-0,8 = \\frac{-8}{10} = \\frac{-4}{5}$",
+                    "explanation": "Đưa số thập phân về phân số tối giản."
+                  },
+                  {
+                    "step": "Quy đồng mẫu chung là $20$: $\\frac{-3}{4} = \\frac{-15}{20}$ và $\\frac{-4}{5} = \\frac{-16}{20}$",
+                    "explanation": "Nhân cả tử và mẫu của phân số thứ nhất với $5$, phân số thứ hai với $4$."
+                  },
+                  {
+                    "step": "Vì $-15 > -16$ và mẫu $20 > 0$ nên $\\frac{-15}{20} > \\frac{-16}{20}$. Vậy $\\frac{-3}{4} > -0,8$.",
+                    "explanation": "Lưu ý: Với số âm, số nào gần $0$ hơn thì lớn hơn ($-15 > -16$)."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_1_1",
+              "type": "multiple_choice",
+              "question": "Ký hiệu tập hợp các số hữu tỉ là gì?",
+              "options": [
+                "$\\mathbb{N}$",
+                "$\\mathbb{Z}$",
+                "$\\mathbb{Q}$",
+                "$\\mathbb{R}$"
+              ],
+              "correct_index": 2,
+              "hint": "Chữ cái viết tắt của từ Quotient (Thương số).",
+              "explanation": "$\\mathbb{N}$ là số tự nhiên, $\\mathbb{Z}$ là số nguyên, $\\mathbb{Q}$ là số hữu tỉ.",
+              "mistake_diagnosis": {
+                "0": "Con đang nhầm với ký hiệu tập hợp Số tự nhiên ($\\mathbb{N}$).",
+                "1": "Con đang nhầm với ký hiệu tập hợp Số nguyên ($\\mathbb{Z}$).",
+                "3": "Con đang nhầm với ký hiệu tập hợp Số thực ($\\mathbb{R}$) sẽ học ở Chương II."
+              }
+            },
+            {
+              "q_id": "w_1_2",
+              "type": "multiple_choice",
+              "question": "Số đối của số hữu tỉ $-\\frac{5}{7}$ là số nào?",
+              "options": [
+                "$-\\frac{7}{5}$",
+                "$\\frac{5}{7}$",
+                "$\\frac{7}{5}$",
+                "$\\frac{-5}{-7}$"
+              ],
+              "correct_index": 1,
+              "hint": "Số đối chỉ đổi dấu (từ âm sang dương), KHÔNG lật ngược tử và mẫu.",
+              "explanation": "Số đối của $-\\frac{5}{7}$ là $\\frac{5}{7}$ vì $(-\\frac{5}{7}) + \\frac{5}{7} = 0$.",
+              "mistake_diagnosis": {
+                "0": "Con đang nhầm khái niệm 'Số đối' với 'Số nghịch đảo' (lật ngược tử và mẫu).",
+                "2": "Con vừa đổi dấu vừa lật ngược phân số rồi. Số đối chỉ đổi dấu thôi nhé!",
+                "3": "Chú ý: $\\frac{-5}{-7} = \\frac{5}{7}$ (về giá trị là đúng nhưng cách viết chưa tối giản dấu)."
+              }
+            },
+            {
+              "q_id": "w_1_3",
+              "type": "multiple_choice",
+              "question": "Trong các cách viết sau, cách viết nào KHÔNG phải là số hữu tỉ?",
+              "options": [
+                "$\\frac{0}{5}$",
+                "$-2,35$",
+                "$\\frac{7}{0}$",
+                "$3\\frac{1}{4}$"
+              ],
+              "correct_index": 2,
+              "hint": "Điều kiện quan trọng nhất của mẫu số trong phân số là gì?",
+              "explanation": "Mẫu số bắt buộc phải khác $0$. Phép chia cho $0$ không có nghĩa nên $\\frac{7}{0}$ không phải là số hữu tỉ.",
+              "mistake_diagnosis": {
+                "0": "$\\frac{0}{5} = 0$ hoàn toàn hợp lệ vì tử số bằng $0$ được, chỉ cần mẫu khác $0$.",
+                "1": "Số thập phân $-2,35 = \\frac{-235}{100}$ là số hữu tỉ.",
+                "3": "Hỗn số $3\\frac{1}{4} = \\frac{13}{4}$ là số hữu tỉ."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_1_1",
+              "source": "Bài 1.2 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Điểm $A$ nằm bên trái điểm $0$ trên trục số và cách điểm $0$ một khoảng bằng $\\frac{3}{4}$ đơn vị. Điểm $A$ biểu diễn số hữu tỉ nào?",
+              "options": [
+                "$\\frac{3}{4}$",
+                "$-\\frac{3}{4}$",
+                "$-\\frac{4}{3}$",
+                "$-1\\frac{3}{4}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Điểm nằm bên trái số $0$ mang dấu âm ($-$).",
+                "Bước 2: Khoảng cách từ $0$ đến $A$ là $\\frac{3}{4}$ đơn vị nên giá trị là $-\\frac{3}{4}$."
+              ],
+              "explanation": "Bên trái gốc $0$ là chiều âm, cách $0$ một đoạn $\\frac{3}{4}$ nên điểm $A$ biểu diễn số $-\\frac{3}{4}$.",
+              "mistake_diagnosis": {
+                "0": "Con quên xét vị trí 'nằm bên trái điểm 0' nên bị thiếu dấu trừ ($-$).",
+                "2": "Con bị lật ngược tử số và mẫu số rồi.",
+                "3": "Khoảng cách chỉ là $\\frac{3}{4}$ đơn vị (chưa tới $1$ đơn vị) nên không thể là $-1\\frac{3}{4}$."
+              }
+            },
+            {
+              "q_id": "tb_1_2",
+              "source": "Bài 1.4 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Sắp xếp các số hữu tỉ sau theo thứ tự từ bé đến lớn: $-0,5$; $\\frac{2}{3}$; $-\\frac{3}{4}$; $0$.",
+              "options": [
+                "$-0,5 < -\\frac{3}{4} < 0 < \\frac{2}{3}$",
+                "$-\\frac{3}{4} < -0,5 < 0 < \\frac{2}{3}$",
+                "$0 < -0,5 < -\\frac{3}{4} < \\frac{2}{3}$",
+                "$-\\frac{3}{4} < 0 < -0,5 < \\frac{2}{3}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Tách riêng nhóm số âm ($-0,5$ và $-\\frac{3}{4}$), số $0$, và số dương ($\\frac{2}{3}$).",
+                "Bước 2: So sánh hai số âm: $-0,5 = -\\frac{2}{4}$. So sánh $-\\frac{3}{4}$ và $-\\frac{2}{4}$."
+              ],
+              "explanation": "Ta có $-0,5 = -\\frac{1}{2} = -\\frac{2}{4}$. Vì $-3 < -2$ nên $-\\frac{3}{4} < -\\frac{2}{4}$ (tức $-\\frac{3}{4} < -0,5$). Số âm luôn nhỏ hơn $0$ và số dương. Thứ tự đúng: $-\\frac{3}{4} < -0,5 < 0 < \\frac{2}{3}$.",
+              "mistake_diagnosis": {
+                "0": "Con đang nhầm khi so sánh số âm: Vì $\\frac{3}{4} > \\frac{1}{2}$ nên khi thêm dấu trừ thì $-\\frac{3}{4}$ phải BÉ hơn $-0,5$.",
+                "2": "Con xếp số $0$ đứng trước số âm là sai quy tắc (số âm luôn bé hơn $0$).",
+                "3": "Số âm $-0,5$ không thể lớn hơn $0$ được con nhé."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c1_b2",
+          "lesson_number": 2,
+          "lesson_title": "Bài 2: Cộng, trừ, nhân, chia số hữu tỉ",
+          "reward_sticker_id": "hero_02",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Cộng và Trừ hai số hữu tỉ",
+                "content": "• Bước 1: Viết hai số hữu tỉ dưới dạng hai phân số có **cùng mẫu dương** ($\\frac{a}{m}$ và $\\frac{b}{m}$ với $m > 0$).\\n• Bước 2: Cộng hoặc trừ hai tử số, giữ nguyên mẫu chung: $\\frac{a}{m} + \\frac{b}{m} = \\frac{a+b}{m}$ và $\\frac{a}{m} - \\frac{b}{m} = \\frac{a-b}{m}$.",
+                "tip": "Nếu gặp mẫu âm (ví dụ $\\frac{2}{-5}$), hãy đẩy dấu trừ lên tử ($\\frac{-2}{5}$) TRƯỚC KHI quy đồng!"
+              },
+              {
+                "title": "2. Nhân và Chia hai số hữu tỉ",
+                "content": "• Phép nhân: $\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d}$ (Tử nhân tử, mẫu nhân mẫu).\\n• Phép chia: $\\frac{a}{b} : \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}$ (Giữ nguyên phân số đầu, nhân nghịch đảo phân số sau).",
+                "tip": "Quy tắc dấu thần thánh: Cùng dấu nhân/chia ra DƯƠNG ($+$); Trái dấu nhân/chia ra ÂM ($-$)."
+              },
+              {
+                "title": "3. Quy tắc dấu ngoặc & Chuyển vế (Chỗ hay mất gốc nhất!)",
+                "content": "• **Bỏ ngoặc:** Trước ngoặc là dấu $+$ thì giữ nguyên dấu bên trong. Trước ngoặc là dấu $-$ thì **ĐỔI DẤU TẤT CẢ** các số hạng bên trong ngoặc.\\n• **Chuyển vế:** Khi chuyển một số hạng từ vế này sang vế kia của dấu $=$, ta phải **ĐỔI DẤU** số hạng đó ($+$ thành $-$, $-$ thành $+$).",
+                "tip": "Thứ tự tính toán: Ngoặc tròn $()$ $\\rightarrow$ Ngoặc vuông $[]$ $\\rightarrow$ Ngoặc nhọn $\\{\\}$. Trong ngoặc: Nhân chia trước, cộng trừ sau."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_2_1",
+                "level": "Cơ bản",
+                "problem": "Tính: $\\frac{-3}{4} + 0,5 - \\frac{1}{-2}$",
+                "thinking_hint": "Đưa tất cả về phân số mẫu dương, sau đó quy đồng mẫu chung là $4$.",
+                "steps": [
+                  {
+                    "step": "$= \\frac{-3}{4} + \\frac{1}{2} - \\frac{-1}{2}$",
+                    "explanation": "Đổi $0,5 = \\frac{1}{2}$ và đẩy dấu trừ ở mẫu $\\frac{1}{-2}$ lên tử thành $\\frac{-1}{2}$."
+                  },
+                  {
+                    "step": "$= \\frac{-3}{4} + \\frac{1}{2} + \\frac{1}{2}$",
+                    "explanation": "Trừ của số âm thành cộng ($- \\frac{-1}{2} = + \\frac{1}{2}$)."
+                  },
+                  {
+                    "step": "$= \\frac{-3}{4} + 1 = \\frac{-3}{4} + \\frac{4}{4} = \\frac{1}{4}$",
+                    "explanation": "Nhóm $\\frac{1}{2} + \\frac{1}{2} = 1$ cho nhanh, rồi quy đồng với $\\frac{-3}{4}$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_2_2",
+                "level": "Vận dụng (Tìm x)",
+                "problem": "Tìm $x$, biết: $x - \\frac{2}{3} = -\\frac{5}{6}$",
+                "thinking_hint": "Sử dụng quy tắc chuyển vế đổi dấu: chuyển $-\\frac{2}{3}$ từ vế trái sang vế phải.",
+                "steps": [
+                  {
+                    "step": "$x = -\\frac{5}{6} + \\frac{2}{3}$",
+                    "explanation": "Chuyển $-\\frac{2}{3}$ sang vế phải thì đổi dấu trừ thành dấu cộng ($+\\frac{2}{3}$)."
+                  },
+                  {
+                    "step": "$x = -\\frac{5}{6} + \\frac{4}{6}$",
+                    "explanation": "Quy đồng mẫu chung là $6$."
+                  },
+                  {
+                    "step": "$x = \\frac{-5 + 4}{6} = -\\frac{1}{6}$",
+                    "explanation": "Cộng hai số nguyên trái dấu trên tử: $-5 + 4 = -1$."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_2_1",
+              "type": "multiple_choice",
+              "question": "Kết quả của phép tính $\\frac{-2}{5} + \\frac{7}{5}$ là:",
+              "options": [
+                "$\\frac{-9}{5}$",
+                "$1$",
+                "$\\frac{5}{10}$",
+                "$-1$"
+              ],
+              "correct_index": 1,
+              "hint": "Hai phân số đã cùng mẫu là $5$, ta chỉ cần lấy tử cộng tử: $(-2) + 7$.",
+              "explanation": "$\\frac{-2 + 7}{5} = \\frac{5}{5} = 1$.",
+              "mistake_diagnosis": {
+                "0": "Con đang cộng nhầm hai số nguyên trái dấu: $-2 + 7 = 5$, không phải $-9$.",
+                "2": "Sai lầm kinh điển: Khi cộng phân số cùng mẫu, ta GIỮ NGUYÊN mẫu số chứ không cộng hai mẫu với nhau!",
+                "3": "Con bị nhầm dấu khi tính $-2 + 7$ (số dương $7$ lớn hơn nên kết quả phải mang dấu dương)."
+              }
+            },
+            {
+              "q_id": "w_2_2",
+              "type": "multiple_choice",
+              "question": "Khi bỏ dấu ngoặc trong biểu thức $A = \\frac{3}{4} - \\left(\\frac{1}{2} - \\frac{1}{4}\\right)$, ta được biểu thức nào đúng?",
+              "options": [
+                "$\\frac{3}{4} - \\frac{1}{2} - \\frac{1}{4}$",
+                "$\\frac{3}{4} + \\frac{1}{2} + \\frac{1}{4}$",
+                "$\\frac{3}{4} - \\frac{1}{2} + \\frac{1}{4}$",
+                "$\\frac{3}{4} + \\frac{1}{2} - \\frac{1}{4}$"
+              ],
+              "correct_index": 2,
+              "hint": "Trước ngoặc là dấu TRỪ ($-$), phải đổi dấu TẤT CẢ các số bên trong ngoặc.",
+              "explanation": "Bên trong ngoặc có $+\\frac{1}{2}$ và $-\\frac{1}{4}$. Khi bỏ ngoặc có dấu $-$ đằng trước, ta đổi thành $-\\frac{1}{2}$ và $+\\frac{1}{4}$.",
+              "mistake_diagnosis": {
+                "0": "Con chỉ đổi dấu số đầu tiên ($\\frac{1}{2}$) mà quên đổi dấu số thứ hai ($-\\frac{1}{4}$ thành $+\\frac{1}{4}$).",
+                "1": "Con đổi dấu nhầm cả số $\\frac{1}{2}$ (từ dương thành âm mới đúng).",
+                "3": "Con giữ nguyên dấu bên trong ngoặc như khi đằng trước là dấu cộng rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_2_1",
+              "source": "Bài 1.8 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính giá trị biểu thức: $\\left(-\\frac{3}{4}\\right) \\cdot \\frac{12}{-5}$",
+              "options": [
+                "$-\\frac{9}{5}$",
+                "$\\frac{9}{5}$",
+                "$\\frac{15}{20}$",
+                "$-\\frac{36}{20}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Chú ý dấu của hai phân số: Cả hai phân số đều là số âm.",
+                "Bước 2: Âm nhân âm ra DƯƠNG. Rút gọn chéo $12$ và $4$ cho $4$."
+              ],
+              "explanation": "$\\left(-\\frac{3}{4}\\right) \\cdot \\left(-\\frac{12}{5}\\right) = \\frac{(-3) \\cdot (-12)}{4 \\cdot 5} = \\frac{36}{20} = \\frac{9}{5}$.",
+              "mistake_diagnosis": {
+                "0": "Con quên mất phân số $\\frac{12}{-5}$ cũng là số âm! Âm nhân âm phải ra kết quả DƯƠNG.",
+                "2": "Con lấy tử cộng tử, mẫu nhân mẫu rồi. Phép nhân phải lấy tử nhân tử ($3 \\times 12 = 36$).",
+                "3": "Con nhân đúng giá trị nhưng bị sai dấu (âm nhân âm ra dương) và chưa rút gọn tối giản."
+              }
+            },
+            {
+              "q_id": "tb_2_2",
+              "source": "Bài 1.11 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm $x$, biết: $\\frac{2}{3}x + \\frac{1}{2} = \\frac{5}{6}$",
+              "options": [
+                "$x = \\frac{1}{2}$",
+                "$x = 2$",
+                "$x = \\frac{2}{9}$",
+                "$x = \\frac{1}{3}$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Chuyển $+\\frac{1}{2}$ sang vế phải thành $-\\frac{1}{2}$: $\\frac{2}{3}x = \\frac{5}{6} - \\frac{1}{2}$.",
+                "Bước 2: Tính $\\frac{5}{6} - \\frac{3}{6} = \\frac{2}{6} = \\frac{1}{3}$.",
+                "Bước 3: Tìm $x$ bằng cách lấy $\\frac{1}{3} : \\frac{2}{3}$."
+              ],
+              "explanation": "$\\frac{2}{3}x = \\frac{5}{6} - \\frac{1}{2} = \\frac{5}{6} - \\frac{3}{6} = \\frac{2}{6} = \\frac{1}{3} \\Rightarrow x = \\frac{1}{3} : \\frac{2}{3} = \\frac{1}{3} \\cdot \\frac{3}{2} = \\frac{1}{2}$.",
+              "mistake_diagnosis": {
+                "1": "Ở bước cuối tìm $x$, con bị chia ngược ($\\frac{2}{3} : \\frac{1}{3}$). Muốn tìm thừa số chưa biết ta lấy Tích chia cho thừa số đã biết ($\\frac{1}{3} : \\frac{2}{3}$).",
+                "2": "Ở bước cuối, thay vì chia cho $\\frac{2}{3}$ (nhân nghịch đảo $\\frac{3}{2}$), con lại đem nhân thẳng với $\\frac{2}{3}$.",
+                "3": "Con mới tính xong vế phải $\\frac{5}{6} - \\frac{1}{2} = \\frac{1}{3}$ mà quên chưa chia cho $\\frac{2}{3}$ ở trước $x$."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

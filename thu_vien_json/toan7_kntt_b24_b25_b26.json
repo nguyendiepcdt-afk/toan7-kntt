@@ -1,0 +1,272 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.3.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 24, 25, 26)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_25",
+      "name": "Poly Architect (Kiến Trúc Sư Đa Thức)",
+      "power": "Thu gọn & Sắp xếp bậc đa thức một biến",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 24 với điểm >= 80%",
+      "svg_color": "#D97706"
+    },
+    {
+      "id": "hero_26",
+      "name": "Poly Fusion (Hợp Thể Đa Thức)",
+      "power": "Cộng trừ đa thức thẳng cột không nhầm dấu",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 25 với điểm >= 80%",
+      "svg_color": "#DC2626"
+    },
+    {
+      "id": "hero_27",
+      "name": "Mono Blaster (Pháo Thủ Nhân Đa Thức)",
+      "power": "Phân phối từng hạng tử nhân đa thức",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 26 với điểm >= 80%",
+      "svg_color": "#9333EA"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_7",
+      "chapter_number": 7,
+      "chapter_title": "Chương VII: Biểu thức đại số và đa thức một biến",
+      "lessons": [
+        {
+          "lesson_id": "c7_b24",
+          "lesson_number": 24,
+          "lesson_title": "Bài 24: Biểu thức đại số",
+          "reward_sticker_id": "hero_25",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Biểu thức đại số & Giá trị của biểu thức đại số",
+                "content": "• **Biểu thức đại số** là biểu thức ngoài các số và phép toán còn chứa các **chữ** đại diện cho số (gọi là **biến số**). Ví dụ: $2x + 3y$, $x^2 - 5x + 1$.\n• **Cách tính giá trị biểu thức:** Thay giá trị đã cho của biến vào biểu thức rồi thực hiện phép tính bình thường.",
+                "tip": "Cẩn thận khi thay số âm! Nếu $x = -2$ thì khi thay vào $x^2$ phải đóng ngoặc: $(-2)^2 = 4$ (không viết $-2^2 = -4$!)."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_24_1",
+                "level": "Cơ bản",
+                "problem": "Tính giá trị của biểu thức $A = 3x^2 - 5x + 1$ tại $x = -1$.",
+                "thinking_hint": "Thay mỗi chữ $x$ bằng $(-1)$ (nhớ có dấu ngoặc đơn cho số âm).",
+                "steps": [
+                  { "step": "Thay $x = -1$ vào biểu thức $A$, ta được: $A = 3 \\cdot (-1)^2 - 5 \\cdot (-1) + 1$", "explanation": "Đặt số âm $-1$ trong ngoặc để tránh nhầm dấu." },
+                  { "step": "$A = 3 \\cdot 1 + 5 + 1 = 3 + 5 + 1 = 9$.", "explanation": "Chú ý $(-1)^2 = 1$ và $-5 \\cdot (-1) = +5$." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_24_1",
+              "type": "multiple_choice",
+              "question": "Biểu thức đại số biểu thị diện tích hình chữ nhật có chiều dài $x$ (cm) và chiều rộng $y$ (cm) là:",
+              "options": ["$x + y$", "$2(x + y)$", "$x \\cdot y$", "$x - y$"],
+              "correct_index": 2,
+              "hint": "Diện tích hình chữ nhật bằng chiều dài nhân chiều rộng.",
+              "explanation": "Diện tích hình chữ nhật là $x \\cdot y$ ($\\text{cm}^2$).",
+              "mistake_diagnosis": {
+                "0": "$x + y$ mới là nửa chu vi hình chữ nhật.",
+                "1": "$2(x + y)$ là công thức tính chu vi hình chữ nhật.",
+                "3": "Hiệu chiều dài và chiều rộng không phải diện tích."
+              }
+            },
+            {
+              "q_id": "w_24_2",
+              "type": "multiple_choice",
+              "question": "Giá trị của biểu thức $2x - 3$ tại $x = -2$ là:",
+              "options": ["$1$", "$-7$", "$-1$", "$7$"],
+              "correct_index": 1,
+              "hint": "Thay $x = -2$ vào: $2 \\cdot (-2) - 3$.",
+              "explanation": "Tại $x = -2$, biểu thức có giá trị là $2 \\cdot (-2) - 3 = -4 - 3 = -7$.",
+              "mistake_diagnosis": {
+                "0": "Con thay nhầm $x = +2$ ($2 \\cdot 2 - 3 = 1$) rồi!",
+                "2": "Con tính nhầm $-4 - 3 = -1$ rồi! Hai số âm cộng với nhau phải ra $-7$.",
+                "3": "Con bị sai dấu hoàn toàn."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_24_1",
+              "source": "Bài 7.3 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính giá trị của biểu thức $P = 2x^2 - 3x + 4$ tại $x = -2$.",
+              "options": ["$-2$", "$18$", "$6$", "$14$"],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Thay $x = -2$: $P = 2 \\cdot (-2)^2 - 3 \\cdot (-2) + 4$.",
+                "Bước 2: Tính $(-2)^2 = 4$ và $-3 \\cdot (-2) = +6$, sau đó cộng lại."
+              ],
+              "explanation": "$P = 2 \\cdot (-2)^2 - 3 \\cdot (-2) + 4 = 2 \\cdot 4 + 6 + 4 = 8 + 6 + 4 = 18$.",
+              "mistake_diagnosis": {
+                "0": "Con tính nhầm $(-2)^2 = -4$ và $-3 \\cdot (-2) = -6$ nên ra $-8 - 6 + 4$ rồi!",
+                "2": "Con quên đổi dấu $-3 \\cdot (-2)$ thành $+6$ nên tính thành $8 - 6 + 4 = 6$.",
+                "3": "Con tính nhầm $2 \\cdot 4 = 6$ hoặc cộng sai rồi."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c7_b25",
+          "lesson_number": 25,
+          "lesson_title": "Bài 25: Đa thức một biến",
+          "reward_sticker_id": "hero_26",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Đơn thức & Đa thức một biến",
+                "content": "• **Đơn thức một biến** là biểu thức có dạng $a \\cdot x^n$ (trong đó $a$ là số thực gọi là **hệ số**, $n$ là số tự nhiên gọi là **bậc** của đơn thức).\n• **Đa thức một biến** là tổng của những đơn thức của cùng một biến. Mỗi đơn thức trong tổng gọi là một **hạng tử**.",
+                "tip": "Cách thu gọn đa thức: Gom nhóm các hạng tử có **cùng số mũ của biến** lại với nhau rồi cộng/trừ các hệ số của chúng."
+              },
+              {
+                "title": "2. Bậc, Hệ số cao nhất, Hệ số tự do & Nghiệm của đa thức",
+                "content": "Sau khi thu gọn đa thức $P(x)$ (khác đa thức không):\n• **Bậc của đa thức:** Là số mũ **LỚN NHẤT** của biến trong đa thức đó.\n• **Hệ số cao nhất:** Là hệ số của hạng tử có bậc lớn nhất.\n• **Hệ số tự do:** Là hạng tử không chứa biến $x$.\n• **Nghiệm của đa thức:** Nếu tại $x = a$ mà $P(a) = 0$ thì số $a$ được gọi là một **nghiệm** của đa thức $P(x)$.",
+                "tip": "Bẫy cực nguy hiểm: Bắt buộc phải **THU GỌN** đa thức trước khi tìm bậc và hệ số cao nhất!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_25_1",
+                "level": "Cơ bản",
+                "problem": "Thu gọn và sắp xếp đa thức $P(x) = 3x^3 - 2x + 5x^2 - 3x^3 + 4x - 7$ theo lũy thừa giảm dần của biến, rồi tìm bậc của đa thức.",
+                "thinking_hint": "Gom các hạng tử cùng bậc lại với nhau trước.",
+                "steps": [
+                  { "step": "$P(x) = (3x^3 - 3x^3) + 5x^2 + (-2x + 4x) - 7$", "explanation": "Nhóm các đơn thức đồng dạng." },
+                  { "step": "$P(x) = 5x^2 + 2x - 7$", "explanation": "Vì $3x^3 - 3x^3 = 0$ nên triệt tiêu hết bậc 3." },
+                  { "step": "Đa thức $P(x)$ sau khi thu gọn có bậc là **$2$**, hệ số cao nhất là $5$, hệ số tự do là $-7$.", "explanation": "Số mũ lớn nhất còn lại là $2$." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_25_1",
+              "type": "multiple_choice",
+              "question": "Bậc của đa thức $Q(x) = 4x^2 - 7x^5 + 2x - 9$ là:",
+              "options": ["$2$", "$5$", "$-7$", "$9$"],
+              "correct_index": 1,
+              "hint": "Tìm số mũ LỚN NHẤT của biến $x$ trong đa thức đã thu gọn.",
+              "explanation": "Đa thức đã thu gọn, số mũ lớn nhất của $x$ là $5$ nên bậc của đa thức là $5$.",
+              "mistake_diagnosis": {
+                "0": "$2$ là số mũ của hạng tử đứng đầu, không phải số mũ lớn nhất.",
+                "2": "$-7$ là hệ số cao nhất, không phải bậc của đa thức.",
+                "3": "$9$ là giá trị tuyệt đối của hệ số tự do."
+              }
+            },
+            {
+              "q_id": "w_25_2",
+              "type": "multiple_choice",
+              "question": "Số nào sau đây là **nghiệm** của đa thức $A(x) = 2x - 6$?",
+              "options": ["$x = -3$", "$x = 3$", "$x = 6$", "$x = 2$"],
+              "correct_index": 1,
+              "hint": "Thay từng giá trị vào $2x - 6$ xem số nào làm biểu thức bằng $0$.",
+              "explanation": "Thay $x = 3$ ta có $A(3) = 2 \\cdot 3 - 6 = 0$. Vậy $x = 3$ là nghiệm của đa thức.",
+              "mistake_diagnosis": {
+                "0": "Thay $x = -3$ thì $2(-3) - 6 = -12 \\neq 0$.",
+                "2": "Thay $x = 6$ thì $2(6) - 6 = 6 \\neq 0$.",
+                "3": "Thay $x = 2$ thì $2(2) - 6 = -2 \\neq 0$."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_25_1",
+              "source": "Bài 7.8 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho đa thức $M(x) = 5x^4 - 2x^2 + 3x - 5x^4 + 1$. Bậc của đa thức $M(x)$ là:",
+              "options": ["$4$", "$2$", "$1$", "$0$"],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Thu gọn đa thức $M(x)$ trước: $5x^4 - 5x^4 = 0$.",
+                "Bước 2: Đa thức còn lại là $-2x^2 + 3x + 1$, tìm số mũ cao nhất."
+              ],
+              "explanation": "Thu gọn $M(x) = (5x^4 - 5x^4) - 2x^2 + 3x + 1 = -2x^2 + 3x + 1$. Vậy bậc của đa thức là $2$.",
+              "mistake_diagnosis": {
+                "0": "Con dính bẫy chưa thu gọn đa thức rồi! Hai hạng tử $5x^4$ và $-5x^4$ triệt tiêu nhau bằng $0$ nhé.",
+                "2": "$1$ là bậc của hạng tử $3x$, chưa phải bậc cao nhất.",
+                "3": "Sai bậc của đa thức."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c7_b26",
+          "lesson_number": 26,
+          "lesson_title": "Bài 26: Phép cộng và phép trừ đa thức một biến",
+          "reward_sticker_id": "hero_27",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Quy tắc Cộng và Trừ hai đa thức một biến",
+                "content": "• **Cách 1 (Hàng ngang - Bỏ ngoặc rồi gom nhóm):**\n  - Viết hai đa thức trong dấu ngoặc.\n  - Bỏ dấu ngoặc (nhớ: trước ngoặc là dấu **TRỪ ($-$)** thì phải **ĐỔI DẤU TẤT CẢ** các hạng tử bên trong ngoặc).\n  - Nhóm các đơn thức cùng bậc và cộng/trừ hệ số.\n• **Cách 2 (Cột dọc):** Sắp xếp hai đa thức theo cùng một thứ tự bậc (tăng hoặc giảm), đặt các hạng tử cùng bậc thẳng cột với nhau rồi cộng/trừ theo từng cột.",
+                "tip": "90% lỗi sai ở bài này là **trừ đa thức quên đổi dấu** các hạng tử phía sau. Hãy luôn đặt đa thức thứ hai trong ngoặc đơn trước khi phá ngoặc!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_26_1",
+                "level": "Cơ bản",
+                "problem": "Cho $P(x) = 3x^2 + 5x - 2$ và $Q(x) = x^2 - 2x + 4$. Tính $P(x) - Q(x)$.",
+                "thinking_hint": "Đặt $Q(x)$ trong ngoặc có dấu trừ đằng trước, khi phá ngoặc phải đổi dấu toàn bộ hạng tử của $Q(x)$.",
+                "steps": [
+                  { "step": "$P(x) - Q(x) = (3x^2 + 5x - 2) - (x^2 - 2x + 4)$", "explanation": "Viết phép trừ hai đa thức có dấu ngoặc." },
+                  { "step": "$= 3x^2 + 5x - 2 - x^2 + 2x - 4$", "explanation": "Phá ngoặc: $+x^2$ thành $-x^2$; $-2x$ thành $+2x$; $+4$ thành $-4$." },
+                  { "step": "$= (3x^2 - x^2) + (5x + 2x) + (-2 - 4) = 2x^2 + 7x - 6$.", "explanation": "Gom các hạng tử cùng bậc và thu gọn." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_26_1",
+              "type": "multiple_choice",
+              "question": "Cho $A(x) = 2x^2 + 3x - 1$ và $B(x) = x^2 - 3x + 5$. Tổng $A(x) + B(x)$ bằng:",
+              "options": ["$3x^2 + 6x + 4$", "$3x^2 + 4$", "$3x^4 + 4$", "$x^2 + 6x - 6$"],
+              "correct_index": 1,
+              "hint": "Cộng các hạng tử cùng bậc: $(2x^2 + x^2) + (3x - 3x) + (-1 + 5)$.",
+              "explanation": "$A(x) + B(x) = 3x^2 + 0x + 4 = 3x^2 + 4$.",
+              "mistake_diagnosis": {
+                "0": "Con cộng nhầm $3x + (-3x)$ thành $6x$ rồi ($3 - 3 = 0$).",
+                "2": "Khi cộng hai đơn thức cùng bậc, ta GIỮ NGUYÊN số mũ $x^2$, không cộng mũ thành $x^4$!",
+                "3": "Con làm phép trừ $A(x) - B(x)$ mất rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_26_1",
+              "source": "Bài 7.14 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho $P(x) = 4x^2 - 3x + 2$ và $Q(x) = 2x^2 - 5x - 1$. Hiệu $P(x) - Q(x)$ là:",
+              "options": [
+                "$2x^2 - 8x + 1$",
+                "$2x^2 + 2x + 3$",
+                "$2x^2 - 8x + 3$",
+                "$2x^2 + 2x + 1$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Phá ngoặc có dấu trừ: $4x^2 - 3x + 2 - 2x^2 + 5x + 1$.",
+                "Bước 2: Thu gọn: $(4x^2 - 2x^2) + (-3x + 5x) + (2 + 1)$."
+              ],
+              "explanation": "$P(x) - Q(x) = 4x^2 - 3x + 2 - 2x^2 + 5x + 1 = 2x^2 + 2x + 3$.",
+              "mistake_diagnosis": {
+                "0": "Con quên đổi dấu $-5x$ và $-1$ khi bỏ dấu ngoặc đằng trước có dấu trừ rồi!",
+                "2": "Con quên đổi dấu $-5x$ thành $+5x$ rồi.",
+                "3": "Con quên đổi dấu $-1$ thành $+1$ rồi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

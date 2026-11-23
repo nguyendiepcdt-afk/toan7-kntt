@@ -1,0 +1,691 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.3.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 27, 28, 29 - Chương VII)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_27",
+      "name": "Poly Hero (Anh Hùng Đa Thức)",
+      "power": "Thu gọn hạng tử đồng dạng & Sắp xếp lũy thừa siêu tốc",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 27 với điểm >= 80%",
+      "svg_color": "#2563EB"
+    },
+    {
+      "id": "hero_28",
+      "name": "Dual Strike (Song Kiếm Cộng Trừ)",
+      "power": "Đặt tính cột dọc chuẩn xác & Phá ngoặc trừ đa thức",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 28 với điểm >= 80%",
+      "svg_color": "#DC2626"
+    },
+    {
+      "id": "hero_29",
+      "name": "Product Master (Bậc Thầy Nhân Đa Thức)",
+      "power": "Phân phối nhân tử & Khai triển đa thức một biến",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 29 với điểm >= 80%",
+      "svg_color": "#7C3AED"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_7",
+      "chapter_number": 7,
+      "chapter_title": "Chương VII: Biểu thức đại số và đa thức một biến",
+      "lessons": [
+        {
+          "lesson_id": "c7_b27",
+          "lesson_number": 27,
+          "lesson_title": "Bài 27: Phép cộng và phép trừ đa thức một biến",
+          "reward_sticker_id": "hero_27",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Nhắc lại: Đơn thức & Đa thức một biến là gì?",
+                "content": "• **Đơn thức một biến:** Là biểu thức chỉ gồm một số, một biến hoặc một tích giữa số và lũy thừa của biến đó (ví dụ: $5x^3$; $-2x$; $7$). Phần số gọi là **hệ số**, số mũ của biến gọi là **bậc** (số khác $0$ có bậc $0$).\\n• **Đa thức một biến:** Là tổng của những đơn thức của cùng một biến (ví dụ: $P(x) = 3x^3 - 2x^2 + 5x - 1$).\\n• **Thu gọn & Sắp xếp:** Cộng/trừ các đơn thức **cùng bậc** (cùng số mũ của $x$), sau đó xếp theo lũy thừa giảm dần của biến (từ mũ cao xuống mũ thấp).",
+                "tip": "Muốn tìm bậc của đa thức, PHẢI THU GỌN đa thức trước! Bậc của đa thức thu gọn là số mũ lớn nhất của biến có hệ số khác $0$."
+              },
+              {
+                "title": "2. Phép cộng hai đa thức một biến (2 cách siêu dễ)",
+                "content": "• **Cách 1 (Hàng ngang):** Viết hai đa thức trong ngoặc nối với nhau bằng dấu $+$, bỏ ngoặc (giữ nguyên dấu), rồi nhóm các hạng tử **cùng bậc** để cộng hệ số với nhau.\\n• **Cách 2 (Cột dọc - Khuyên dùng cho người mất gốc):** Thu gọn và sắp xếp cả hai đa thức theo lũy thừa giảm dần của biến. Đặt đa thức này dưới đa thức kia sao cho các hạng tử **cùng bậc thẳng cột với nhau** (bậc nào khuyết thì để trống), rồi cộng theo từng cột.",
+                "tip": "Chỉ cộng/trừ PHẦN HỆ SỐ, giữ nguyên phần biến $x^n$! Ví dụ: $3x^2 + 5x^2 = 8x^2$ (KHÔNG viết thành $8x^4$!)."
+              },
+              {
+                "title": "3. Phép trừ hai đa thức một biến (Cẩn thận bẫy đổi dấu!)",
+                "content": "• **Cách 1 (Hàng ngang):** Khi bỏ dấu ngoặc có dấu TRỪ ($-$) đằng trước đa thức thứ hai, ta bắt buộc phải **ĐỔI DẤU TẤT CẢ** các hạng tử bên trong ngoặc đó.\\n• **Cách 2 (Cột dọc):** Đặt các hạng tử cùng bậc thẳng cột, sau đó lấy hệ số hàng trên trừ đi hệ số hàng dưới.",
+                "tip": "Mẹo tránh sai dấu khi trừ cột dọc: Hãy chuyển phép trừ $P(x) - Q(x)$ thành phép cộng với đa thức đối $P(x) + [-Q(x)]$ (đổi dấu toàn bộ $Q(x)$ rồi cộng bình thường)."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_27_1",
+                "level": "Cơ bản (Thu gọn & Tìm bậc)",
+                "problem": "Thu gọn và sắp xếp đa thức sau theo lũy thừa giảm dần của biến, sau đó tìm bậc: $A(x) = 2x^3 - 5x + 4x^2 - 2x^3 + 3x - 7$.",
+                "thinking_hint": "Nhóm các đơn thức có cùng số mũ của $x$ lại với nhau rồi tính tổng hệ số.",
+                "steps": [
+                  {
+                    "step": "$A(x) = (2x^3 - 2x^3) + 4x^2 + (-5x + 3x) - 7$",
+                    "explanation": "Nhóm các hạng tử cùng bậc: bậc 3, bậc 2, bậc 1 và hệ số tự do."
+                  },
+                  {
+                    "step": "$A(x) = 0 + 4x^2 - 2x - 7 = 4x^2 - 2x - 7$",
+                    "explanation": "Tính từng nhóm: $2 - 2 = 0$; $-5 + 3 = -2$. Đa thức đã được xếp từ mũ 2 xuống mũ 0."
+                  },
+                  {
+                    "step": "Bậc của đa thức $A(x)$ là $2$.",
+                    "explanation": "Vì sau khi thu gọn, hạng tử $2x^3$ đã triệt tiêu, số mũ cao nhất còn lại là $2$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_27_2",
+                "level": "Trung bình (Cộng & Trừ đa thức)",
+                "problem": "Cho $P(x) = 3x^3 - 2x^2 + 5$ và $Q(x) = x^3 + 4x^2 - 3x - 1$. Tính $P(x) + Q(x)$ và $P(x) - Q(x)$.",
+                "thinking_hint": "Chú ý $P(x)$ khuyết bậc 1 (hạng tử chứa $x$), nên khi đặt cột dọc hoặc nhóm hạng tử cần để ý kỹ.",
+                "steps": [
+                  {
+                    "step": "$P(x) + Q(x) = (3x^3 + x^3) + (-2x^2 + 4x^2) - 3x + (5 - 1) = 4x^3 + 2x^2 - 3x + 4$",
+                    "explanation": "Cộng các hệ số cùng bậc: $3 + 1 = 4$; $-2 + 4 = 2$; giữ nguyên $-3x$; $5 - 1 = 4$."
+                  },
+                  {
+                    "step": "$P(x) - Q(x) = (3x^3 - 2x^2 + 5) - (x^3 + 4x^2 - 3x - 1) = 3x^3 - 2x^2 + 5 - x^3 - 4x^2 + 3x + 1$",
+                    "explanation": "Bỏ ngoặc có dấu trừ đằng trước: đổi dấu toàn bộ đa thức $Q(x)$."
+                  },
+                  {
+                    "step": "$P(x) - Q(x) = (3x^3 - x^3) + (-2x^2 - 4x^2) + 3x + (5 + 1) = 2x^3 - 6x^2 + 3x + 6$",
+                    "explanation": "Nhóm các hạng tử cùng bậc và rút gọn."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_27_1",
+              "type": "multiple_choice",
+              "question": "Kết quả của phép cộng hai đơn thức đồng dạng $4x^3 + (-7x^3)$ là:",
+              "options": [
+                "$-3x^6$",
+                "$-3x^3$",
+                "$11x^3$",
+                "$-3$"
+              ],
+              "correct_index": 1,
+              "hint": "Cộng hai đơn thức cùng bậc: Lấy hệ số cộng hệ số ($4 + (-7)$) và GIỮ NGUYÊN phần biến $x^3$.",
+              "explanation": "$4x^3 + (-7x^3) = (4 - 7)x^3 = -3x^3$.",
+              "mistake_diagnosis": {
+                "0": "Sai lầm kinh điển: Khi cộng đơn thức cùng bậc, ta GIỮ NGUYÊN số mũ $x^3$, không cộng số mũ thành $x^6$!",
+                "2": "Con tính nhầm $4 + (-7) = 11$ rồi ($4 - 7 = -3$).",
+                "3": "Con làm rơi mất phần biến $x^3$ rồi!"
+              }
+            },
+            {
+              "q_id": "w_27_2",
+              "type": "multiple_choice",
+              "question": "Bậc của đa thức $M(x) = 5x^4 - 2x^2 - 5x^4 + 3x + 1$ là:",
+              "options": [
+                "$4$",
+                "$2$",
+                "$1$",
+                "$5$"
+              ],
+              "correct_index": 1,
+              "hint": "Phải thu gọn $5x^4 - 5x^4$ trước rồi mới tìm số mũ lớn nhất còn lại!",
+              "explanation": "Thu gọn: $M(x) = (5x^4 - 5x^4) - 2x^2 + 3x + 1 = -2x^2 + 3x + 1$. Số mũ lớn nhất là $2$ nên bậc của đa thức là $2$.",
+              "mistake_diagnosis": {
+                "0": "Con dính bẫy rồi! Hạng tử $5x^4$ và $-5x^4$ triệt tiêu nhau bằng $0$ sau khi thu gọn nên đa thức không còn bậc $4$ nữa.",
+                "2": "Hạng tử $-2x^2$ có mũ $2$ lớn hơn $3x$ (mũ $1$).",
+                "3": "$5$ là hệ số của $x^4$, không phải bậc của đa thức."
+              }
+            },
+            {
+              "q_id": "w_27_3",
+              "type": "multiple_choice",
+              "question": "Khi bỏ dấu ngoặc trong biểu thức $(2x^2 - 3x + 1) - (x^2 - 4x - 2)$, ta được kết quả đúng là:",
+              "options": [
+                "$2x^2 - 3x + 1 - x^2 - 4x - 2$",
+                "$2x^2 - 3x + 1 - x^2 + 4x + 2$",
+                "$2x^2 - 3x + 1 + x^2 + 4x + 2$",
+                "$2x^2 - 3x + 1 - x^2 + 4x - 2$"
+              ],
+              "correct_index": 1,
+              "hint": "Trước ngoặc thứ hai là dấu TRỪ ($-$), phải đổi dấu TẤT CẢ các hạng tử bên trong ngoặc đó.",
+              "explanation": "Đổi dấu $(x^2 - 4x - 2)$ thành $-x^2 + 4x + 2$.",
+              "mistake_diagnosis": {
+                "0": "Con quên đổi dấu $-4x$ và $-2$ ở bên trong ngoặc thứ hai rồi!",
+                "2": "Hạng tử $x^2$ đầu ngoặc thứ hai mang dấu dương, khi đổi dấu phải thành $-x^2$.",
+                "3": "Con đổi dấu được $-4x$ thành $+4x$ nhưng lại quên đổi dấu $-2$ thành $+2$."
+              }
+            },
+            {
+              "q_id": "w_27_4",
+              "type": "multiple_choice",
+              "question": "Cho $A(x) = 3x^2 + 2x - 1$ và $B(x) = -x^2 + 3x + 4$. Tổng $A(x) + B(x)$ bằng:",
+              "options": [
+                "$2x^2 + 5x + 3$",
+                "$4x^2 + 5x + 3$",
+                "$2x^2 - x - 5$",
+                "$2x^4 + 5x^2 + 3$"
+              ],
+              "correct_index": 0,
+              "hint": "Cộng theo từng cột cùng bậc: $(3 - 1)x^2 + (2 + 3)x + (-1 + 4)$.",
+              "explanation": "$A(x) + B(x) = (3x^2 - x^2) + (2x + 3x) + (-1 + 4) = 2x^2 + 5x + 3$.",
+              "mistake_diagnosis": {
+                "1": "Con tính nhầm $3 + (-1) = 4$ rồi ($3 - 1 = 2$).",
+                "2": "Con làm phép trừ $A(x) - B(x)$ thay vì phép cộng mất rồi!",
+                "3": "Con cộng luôn cả số mũ của biến ($x^2 + x^2 = x^4$) là sai quy tắc."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_27_1",
+              "source": "Bài 7.12 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho hai đa thức $P(x) = 5x^3 - 3x^2 + 7x - 2$ và $Q(x) = -5x^3 + 2x^2 - 3x + 5$. Tính $P(x) + Q(x)$:",
+              "options": [
+                "$10x^3 - x^2 + 4x + 3$",
+                "$-x^2 + 4x + 3$",
+                "$-x^2 + 10x + 3$",
+                "$-5x^2 + 4x + 3$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Nhóm các hạng tử cùng bậc: $(5x^3 - 5x^3) + (-3x^2 + 2x^2) + (7x - 3x) + (-2 + 5)$.",
+                "Bước 2: Thu gọn từng nhóm (chú ý $5x^3 - 5x^3 = 0$)."
+              ],
+              "explanation": "$P(x) + Q(x) = 0 - x^2 + 4x + 3 = -x^2 + 4x + 3$.",
+              "mistake_diagnosis": {
+                "0": "Con tính nhầm $5x^3 + (-5x^3) = 10x^3$ rồi! Hai số đối nhau cộng lại bằng $0$.",
+                "2": "Con tính nhầm $7x + (-3x) = 10x$ rồi ($7 - 3 = 4$).",
+                "3": "Con tính nhầm $-3 + 2 = -5$ rồi ($-3 + 2 = -1$)."
+              }
+            },
+            {
+              "q_id": "tb_27_2",
+              "source": "Bài 7.13 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho $A(x) = 4x^3 - 2x + 7$ và $B(x) = 2x^3 + 3x^2 - 2x - 1$. Hiệu $A(x) - B(x)$ bằng:",
+              "options": [
+                "$2x^3 + 3x^2 + 8$",
+                "$2x^3 - 3x^2 + 8$",
+                "$2x^3 - 3x^2 - 4x + 6$",
+                "$2x^3 - 3x^2 + 6$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Đổi dấu toàn bộ đa thức $B(x)$: $-B(x) = -2x^3 - 3x^2 + 2x + 1$.",
+                "Bước 2: Cộng $A(x)$ với $-B(x)$ theo từng bậc: $(4 - 2)x^3 - 3x^2 + (-2 + 2)x + (7 + 1)$."
+              ],
+              "explanation": "$A(x) - B(x) = (4x^3 - 2x^3) - 3x^2 + (-2x + 2x) + (7 + 1) = 2x^3 - 3x^2 + 8$.",
+              "mistake_diagnosis": {
+                "0": "Con quên đổi dấu $+3x^2$ của $B(x)$ thành $-3x^2$ khi thực hiện phép trừ rồi!",
+                "2": "Con quên đổi dấu $-2x$ và $-1$ của $B(x)$ khi bỏ ngoặc có dấu trừ đằng trước.",
+                "3": "Con tính nhầm $7 - (-1) = 6$ rồi ($7 - (-1) = 7 + 1 = 8$)."
+              }
+            },
+            {
+              "q_id": "tb_27_3",
+              "source": "Bài 7.15 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm đa thức $M(x)$ biết: $M(x) + (x^2 - 2x + 3) = 3x^2 + x - 1$.",
+              "options": [
+                "$M(x) = 4x^2 - x + 2$",
+                "$M(x) = 2x^2 + 3x - 4$",
+                "$M(x) = 2x^2 - x + 2$",
+                "$M(x) = 2x^2 + 3x + 2$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Chuyển vế: $M(x) = (3x^2 + x - 1) - (x^2 - 2x + 3)$.",
+                "Bước 2: Bỏ ngoặc đổi dấu: $M(x) = 3x^2 + x - 1 - x^2 + 2x - 3$.",
+                "Bước 3: Thu gọn các hạng tử cùng bậc."
+              ],
+              "explanation": "$M(x) = (3x^2 - x^2) + (x + 2x) + (-1 - 3) = 2x^2 + 3x - 4$.",
+              "mistake_diagnosis": {
+                "0": "Con cộng hai đa thức thay vì chuyển vế đổi dấu để trừ rồi!",
+                "2": "Khi bỏ ngoặc $-(x^2 - 2x + 3)$, con quên đổi dấu $-2x$ thành $+2x$ và $+3$ thành $-3$.",
+                "3": "Con tính nhầm $-1 - 3 = +2$ rồi ($-1 - 3 = -4$)."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c7_b28",
+          "lesson_number": 28,
+          "lesson_title": "Bài 28: Phép nhân đa thức một biến",
+          "reward_sticker_id": "hero_28",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Nhân đơn thức với đơn thức (Nhân số với số, mũ cộng mũ)",
+                "content": "• Muốn nhân hai đơn thức một biến: Ta nhân các **hệ số** với nhau và nhân các **lũy thừa của biến** với nhau (cộng hai số mũ).\\n• Công thức: $(a x^m) \\cdot (b x^n) = (a \\cdot b) x^{m+n}$.\\n• Ví dụ: $(-3x^2) \\cdot (4x^3) = (-3 \\cdot 4) x^{2+3} = -12x^5$.",
+                "tip": "Phân biệt cực rõ:\\n• Cộng đơn thức: $3x^2 + 4x^2 = 7x^2$ (giữ nguyên mũ).\\n• Nhân đơn thức: $3x^2 \\cdot 4x^2 = 12x^4$ (cộng hai số mũ)."
+              },
+              {
+                "title": "2. Nhân đơn thức với đa thức (Phân phối cho từng thành viên)",
+                "content": "• Muốn nhân một đơn thức với một đa thức, ta nhân đơn thức đó với **từng hạng tử** của đa thức rồi cộng các tích với nhau.\\n• Công thức: $A \\cdot (B + C - D) = A \\cdot B + A \\cdot C - A \\cdot D$.",
+                "tip": "Cẩn thận dấu âm ở đơn thức bên ngoài! Ví dụ: $-2x(x - 3) = (-2x) \\cdot x + (-2x) \\cdot (-3) = -2x^2 + 6x$ (âm nhân âm ra dương $+6x$)."
+              },
+              {
+                "title": "3. Nhân đa thức với đa thức (Bắt tay lần lượt không bỏ sót ai)",
+                "content": "• Muốn nhân một đa thức với một đa thức, ta nhân **mỗi hạng tử của đa thức này** với **từng hạng tử của đa thức kia**, rồi cộng các tích với nhau và thu gọn.\\n• Công thức: $(A + B)(C + D) = A \\cdot C + A \\cdot D + B \\cdot C + B \\cdot D$.",
+                "tip": "Mẹo kiểm tra không bị sót hạng tử: Nếu đa thức đầu có $2$ hạng tử, đa thức sau có $3$ hạng tử thì trước khi thu gọn, con phải có đủ $2 \\times 3 = 6$ tích trung gian!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_28_1",
+                "level": "Cơ bản (Đơn thức nhân đa thức)",
+                "problem": "Thực hiện phép tính: $-3x^2 (2x^2 - 5x + 1)$.",
+                "thinking_hint": "Lấy $-3x^2$ nhân lần lượt với $2x^2$, $-5x$ và $+1$. Chú ý quy tắc dấu.",
+                "steps": [
+                  {
+                    "step": "$= (-3x^2) \\cdot (2x^2) + (-3x^2) \\cdot (-5x) + (-3x^2) \\cdot 1$",
+                    "explanation": "Áp dụng tính chất phân phối của phép nhân đối với phép cộng."
+                  },
+                  {
+                    "step": "$= -6x^4 + 15x^3 - 3x^2$",
+                    "explanation": "Nhân hệ số với hệ số, cộng số mũ của $x$: $(-3)\\cdot 2 = -6$ và $x^2 \\cdot x^2 = x^4$; $(-3)\\cdot(-5) = +15$ và $x^2 \\cdot x^1 = x^3$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_28_2",
+                "level": "Trung bình (Đa thức nhân đa thức)",
+                "problem": "Tính tích: $(2x - 3)(x^2 + 4x - 1)$.",
+                "thinking_hint": "Lấy $2x$ nhân với cả đa thức sau, rồi lấy $-3$ nhân với cả đa thức sau, cuối cùng thu gọn.",
+                "steps": [
+                  {
+                    "step": "$= 2x(x^2 + 4x - 1) - 3(x^2 + 4x - 1)$",
+                    "explanation": "Tách từng hạng tử của đa thức thứ nhất nhân với đa thức thứ hai."
+                  },
+                  {
+                    "step": "$= (2x^3 + 8x^2 - 2x) + (-3x^2 - 12x + 3)$",
+                    "explanation": "Nhân phân phối từng ngoặc (đủ $6$ hạng tử)."
+                  },
+                  {
+                    "step": "$= 2x^3 + (8x^2 - 3x^2) + (-2x - 12x) + 3 = 2x^3 + 5x^2 - 14x + 3$",
+                    "explanation": "Nhóm các hạng tử cùng bậc và thu gọn."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_28_1",
+              "type": "multiple_choice",
+              "question": "Kết quả của phép nhân $(-2x^3) \\cdot (5x^4)$ là:",
+              "options": [
+                "$-10x^{12}$",
+                "$-10x^7$",
+                "$3x^7$",
+                "$10x^7$"
+              ],
+              "correct_index": 1,
+              "hint": "Hệ số nhân hệ số: $(-2) \\cdot 5$; Số mũ cộng số mũ: $3 + 4$.",
+              "explanation": "$(-2x^3) \\cdot (5x^4) = (-2 \\cdot 5)x^{3+4} = -10x^7$.",
+              "mistake_diagnosis": {
+                "0": "Con nhân hai số mũ ($3 \\times 4 = 12$) thay vì cộng hai số mũ ($3 + 4 = 7$) rồi!",
+                "2": "Con lấy $-2 + 5 = 3$ là cộng hệ số thay vì nhân hệ số mất rồi.",
+                "3": "Âm nhân dương phải ra kết quả ÂM ($-10x^7$)."
+              }
+            },
+            {
+              "q_id": "w_28_2",
+              "type": "multiple_choice",
+              "question": "Tính: $3x(2x - 5)$ ta được kết quả là:",
+              "options": [
+                "$6x^2 - 5$",
+                "$6x - 15x$",
+                "$6x^2 - 15x$",
+                "$5x^2 - 2x$"
+              ],
+              "correct_index": 2,
+              "hint": "Nhân $3x$ với cả $2x$ và $-5$: $3x \\cdot 2x - 3x \\cdot 5$.",
+              "explanation": "$3x(2x - 5) = 3x \\cdot 2x - 3x \\cdot 5 = 6x^2 - 15x$.",
+              "mistake_diagnosis": {
+                "0": "Con quên nhân $3x$ với số $-5$ ở cuối ngoặc rồi!",
+                "1": "Con quên nhân $x \\cdot x = x^2$ ở hạng tử đầu tiên rồi.",
+                "3": "Con cộng hệ số ($3 + 2 = 5$) thay vì nhân hệ số."
+              }
+            },
+            {
+              "q_id": "w_28_3",
+              "type": "multiple_choice",
+              "question": "Kết quả của phép tính $-2x(x - 4)$ là:",
+              "options": [
+                "$-2x^2 - 8x$",
+                "$-2x^2 + 8x$",
+                "$2x^2 - 8x$",
+                "$-2x^2 + 4$"
+              ],
+              "correct_index": 1,
+              "hint": "Chú ý dấu: $(-2x) \\cdot (-4)$ là âm nhân âm!",
+              "explanation": "$-2x(x - 4) = (-2x) \\cdot x + (-2x) \\cdot (-4) = -2x^2 + 8x$.",
+              "mistake_diagnosis": {
+                "0": "Con quên quy tắc âm nhân âm ra DƯƠNG: $(-2x) \\cdot (-4)$ phải bằng $+8x$, không phải $-8x$!",
+                "2": "Hạng tử đầu $(-2x) \\cdot x$ phải mang dấu âm ($-2x^2$).",
+                "3": "Con quên nhân $-2x$ vào số $-4$ rồi."
+              }
+            },
+            {
+              "q_id": "w_28_4",
+              "type": "multiple_choice",
+              "question": "Khai triển tích $(x + 2)(x + 3)$ ta được đa thức nào?",
+              "options": [
+                "$x^2 + 6$",
+                "$x^2 + 5x + 6$",
+                "$x^2 + 6x + 5$",
+                "$2x + 5$"
+              ],
+              "correct_index": 1,
+              "hint": "$(x + 2)(x + 3) = x^2 + 3x + 2x + 6$.",
+              "explanation": "$(x + 2)(x + 3) = x^2 + 3x + 2x + 6 = x^2 + 5x + 6$.",
+              "mistake_diagnosis": {
+                "0": "Sai lầm kinh điển: Con chỉ nhân đầu với đầu ($x^2$) và đuôi với đuôi ($6$) mà bỏ quên hai tích chéo $3x + 2x$!",
+                "2": "Con nhầm hệ số của $x$ ($2 + 3 = 5$) với hệ số tự do ($2 \\times 3 = 6$) rồi.",
+                "3": "Con cộng hai đa thức thay vì nhân hai đa thức rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_28_1",
+              "source": "Bài 7.19 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Thực hiện phép nhân: $(2x - 1)(3x^2 - 5x + 2)$",
+              "options": [
+                "$6x^3 - 13x^2 + 9x - 2$",
+                "$6x^3 - 7x^2 - x - 2$",
+                "$6x^3 - 13x^2 - x - 2$",
+                "$6x^3 + 13x^2 + 9x - 2$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Nhân $2x$ với từng hạng tử: $2x(3x^2 - 5x + 2) = 6x^3 - 10x^2 + 4x$.",
+                "Bước 2: Nhân $-1$ với từng hạng tử: $-1(3x^2 - 5x + 2) = -3x^2 + 5x - 2$.",
+                "Bước 3: Cộng và thu gọn: $6x^3 + (-10x^2 - 3x^2) + (4x + 5x) - 2$."
+              ],
+              "explanation": "$(2x - 1)(3x^2 - 5x + 2) = 6x^3 - 10x^2 + 4x - 3x^2 + 5x - 2 = 6x^3 - 13x^2 + 9x - 2$.",
+              "mistake_diagnosis": {
+                "1": "Khi nhân $-1$ với $-5x$, con quên đổi dấu thành $+5x$ nên tính nhầm hệ số của $x^2$ và $x$.",
+                "2": "Con tính nhầm $4x + 5x$ thành $4x - 5x = -x$ rồi.",
+                "3": "Con bị sai dấu ở hạng tử $-13x^2$ rồi ($-10 - 3 = -13$)."
+              }
+            },
+            {
+              "q_id": "tb_28_2",
+              "source": "Bài 7.21 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Rút gọn biểu thức: $B = x(2x - 3) - 2x(x + 1)$",
+              "options": [
+                "$-5x$",
+                "$-x$",
+                "$4x^2 - 5x$",
+                "$-5x^2$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Nhân đơn thức thứ nhất: $x(2x - 3) = 2x^2 - 3x$.",
+                "Bước 2: Nhân đơn thức thứ hai (kèm cả dấu trừ): $-2x(x + 1) = -2x^2 - 2x$.",
+                "Bước 3: Thu gọn $2x^2 - 3x - 2x^2 - 2x$."
+              ],
+              "explanation": "$B = 2x^2 - 3x - 2x^2 - 2x = (2x^2 - 2x^2) + (-3x - 2x) = -5x$.",
+              "mistake_diagnosis": {
+                "1": "Khi nhân $-2x$ với $+1$, con quên đổi dấu thành $-2x$ nên tính thành $-3x + 2x = -x$!",
+                "2": "Con quên dấu trừ trước $2x$ nên cộng thành $2x^2 + 2x^2 = 4x^2$.",
+                "3": "Con tính $-3x - 2x$ lại cộng luôn số mũ thành $-5x^2$ là sai quy tắc cộng đơn thức!"
+              }
+            },
+            {
+              "q_id": "tb_28_3",
+              "source": "Bài 7.22 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm $x$, biết: $(x + 2)(x - 3) - x^2 = 4$",
+              "options": [
+                "$x = -10$",
+                "$x = 10$",
+                "$x = -2$",
+                "$x = 2$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Khai triển $(x + 2)(x - 3) = x^2 - 3x + 2x - 6 = x^2 - x - 6$.",
+                "Bước 2: Thay vào phương trình: $(x^2 - x - 6) - x^2 = 4 \\Rightarrow -x - 6 = 4$.",
+                "Bước 3: Chuyển vế tìm $x$: $-x = 4 + 6 = 10 \\Rightarrow x = -10$."
+              ],
+              "explanation": "$(x^2 - x - 6) - x^2 = 4 \\Rightarrow -x - 6 = 4 \\Rightarrow -x = 10 \\Rightarrow x = -10$.",
+              "mistake_diagnosis": {
+                "1": "Con tìm ra $-x = 10$ nhưng quên bước cuối đổi dấu cả hai vế để ra $x = -10$!",
+                "2": "Khi chuyển $-6$ sang vế phải, con quên đổi dấu thành $+6$ nên tính thành $-x = 4 - 6 = -2 \\Rightarrow x = 2$ (hoặc $-2$).",
+                "3": "Con chuyển vế sai dấu ở số $-6$ rồi."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c7_b29",
+          "lesson_number": 29,
+          "lesson_title": "Bài 29: Phép chia đa thức một biến",
+          "reward_sticker_id": "hero_29",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Chia đơn thức cho đơn thức (Chia hệ số, trừ số mũ)",
+                "content": "• Muốn chia đơn thức $A$ cho đơn thức $B$ (với $B \\neq 0$, số mũ của biến trong $A$ lớn hơn hoặc bằng trong $B$): Ta chia **hệ số** cho hệ số và chia **lũy thừa của biến** cho nhau (**trừ** hai số mũ).\\n• Công thức: $(a x^m) : (b x^n) = \\left(\\frac{a}{b}\\right) x^{m-n}$ ($b \\neq 0, m \\ge n$).\\n• Ví dụ: $(-15x^5) : (3x^2) = (-15 : 3) x^{5-2} = -5x^3$.",
+                "tip": "Nhớ quy ước: $x^n : x^n = x^{n-n} = x^0 = 1$ (hai lũy thừa giống hệt nhau chia cho nhau thì mất biến, chỉ còn lại phần số!)."
+              },
+              {
+                "title": "2. Chia đa thức cho đơn thức (Chia từng hạng tử rồi cộng lại)",
+                "content": "• Muốn chia đa thức $A$ cho đơn thức $B$ (trường hợp mọi hạng tử của $A$ đều chia hết cho $B$), ta chia **mỗi hạng tử của $A$** cho $B$ rồi cộng các kết quả lại với nhau.\\n• Công thức: $(M + N - P) : B = (M : B) + (N : B) - (P : B)$.",
+                "tip": "Cẩn thận lỗi hay gặp nhất: Khi hạng tử cuối của đa thức giống hệt đơn thức chia (ví dụ $(4x^2 + 2x) : 2x$), kết quả của $2x : 2x$ là **$1$**, TUYỆT ĐỐI KHÔNG ĐƯỢC BỎ QUÊN SỐ $1$ NÀY!"
+              },
+              {
+                "title": "3. Chia đa thức cho đa thức (Đặt tính chia như chia số tự nhiên)",
+                "content": "• **Bước chuẩn bị:** Thu gọn và sắp xếp cả đa thức bị chia $A$ và đa thức chia $B$ theo **lũy thừa giảm dần của biến** (nếu $A$ khuyết bậc nào thì nên chừa khoảng trống ở bậc đó).\\n• **Vòng lặp 3 bước (Chia - Nhân - Trừ):**\\n  1. **Chia:** Lấy hạng tử bậc cao nhất của dư hiện tại chia cho hạng tử bậc cao nhất của đa thức chia $B$.\\n  2. **Nhân:** Lấy thương vừa tìm được nhân ngược lại với toàn bộ đa thức chia $B$.\\n  3. **Trừ:** Lấy đa thức bị chia trừ đi tích vừa nhân để ra dư mới. Lặp lại cho đến khi bậc của đa thức dư **nhỏ hơn** bậc của đa thức chia $B$.\\n• **Công thức tổng quát:** $A = B \\cdot Q + R$ (Nếu $R = 0$ thì là phép chia hết).",
+                "tip": "Khi thực hiện bước Trừ cột dọc, hãy đổi dấu từng hạng tử của tích bên dưới rồi cộng để tránh sai dấu!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_29_1",
+                "level": "Cơ bản (Chia đa thức cho đơn thức)",
+                "problem": "Thực hiện phép chia: $(12x^4 - 8x^3 + 4x^2) : (-4x^2)$.",
+                "thinking_hint": "Lấy từng hạng tử trong ngoặc chia cho $-4x^2$, chú ý dấu âm của đơn thức chia.",
+                "steps": [
+                  {
+                    "step": "$= [12x^4 : (-4x^2)] + [-8x^3 : (-4x^2)] + [4x^2 : (-4x^2)]$",
+                    "explanation": "Tách thành 3 phép chia đơn thức cho đơn thức."
+                  },
+                  {
+                    "step": "$= -3x^2 + 2x - 1$",
+                    "explanation": "$12 : (-4) = -3$ và $x^4 : x^2 = x^2$; $(-8) : (-4) = +2$ và $x^3 : x^2 = x$; $4x^2 : (-4x^2) = -1$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_29_2",
+                "level": "Trung bình (Chia đa thức cho đa thức)",
+                "problem": "Thực hiện phép chia: $(2x^2 + 5x - 3) : (x + 3)$.",
+                "thinking_hint": "Thực hiện vòng lặp: Chia hạng tử đầu $\\rightarrow$ Nhân ngược lại $\\rightarrow$ Trừ để tìm dư.",
+                "steps": [
+                  {
+                    "step": "Lần 1: Lấy $2x^2 : x = 2x$. Nhân ngược: $2x(x + 3) = 2x^2 + 6x$. Lấy $(2x^2 + 5x - 3) - (2x^2 + 6x) = -x - 3$.",
+                    "explanation": "Hạng tử bậc cao nhất $2x^2$ đã được triệt tiêu, đa thức dư còn lại là $-x - 3$."
+                  },
+                  {
+                    "step": "Lần 2: Lấy $-x : x = -1$. Nhân ngược: $-1(x + 3) = -x - 3$. Lấy $(-x - 3) - (-x - 3) = 0$.",
+                    "explanation": "Dư bằng $0$ nên đây là phép chia hết."
+                  },
+                  {
+                    "step": "Kết luận: $(2x^2 + 5x - 3) : (x + 3) = 2x - 1$.",
+                    "explanation": "Thử lại bằng cách nhân $(x + 3)(2x - 1) = 2x^2 - x + 6x - 3 = 2x^2 + 5x - 3$ (Chính xác!)."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_29_1",
+              "type": "multiple_choice",
+              "question": "Kết quả của phép chia $(-18x^5) : (6x^2)$ là:",
+              "options": [
+                "$-3x^3$",
+                "$-12x^3$",
+                "$-3x^{2,5}$",
+                "$3x^3$"
+              ],
+              "correct_index": 0,
+              "hint": "Chia hệ số: $(-18) : 6$; Trừ số mũ: $5 - 2$.",
+              "explanation": "$(-18x^5) : (6x^2) = (-18 : 6)x^{5-2} = -3x^3$.",
+              "mistake_diagnosis": {
+                "1": "Con lấy $-18 + 6 = -12$ là cộng hệ số thay vì chia hệ số rồi!",
+                "2": "Con chia hai số mũ ($5 : 2 = 2,5$) là sai quy tắc! Chia lũy thừa cùng cơ số phải TRỪ số mũ ($5 - 2 = 3$).",
+                "3": "Âm chia dương phải ra kết quả ÂM ($-3x^3$)."
+              }
+            },
+            {
+              "q_id": "w_29_2",
+              "type": "multiple_choice",
+              "question": "Tính: $(9x^3 - 6x^2 + 3x) : (3x)$ ta được:",
+              "options": [
+                "$3x^2 - 2x$",
+                "$3x^2 - 2x + 1$",
+                "$3x^3 - 2x^2 + x$",
+                "$6x^2 - 3x + 1$"
+              ],
+              "correct_index": 1,
+              "hint": "Đừng quên hạng tử cuối cùng: $3x : 3x = 1$!",
+              "explanation": "$(9x^3 : 3x) - (6x^2 : 3x) + (3x : 3x) = 3x^2 - 2x + 1$.",
+              "mistake_diagnosis": {
+                "0": "Sai lầm cực phổ biến: Con bỏ quên kết quả của $3x : 3x = 1$ ở cuối rồi!",
+                "2": "Con quên trừ đi $1$ đơn vị ở số mũ của $x$ khi chia cho $3x$.",
+                "3": "Con trừ hệ số ($9 - 3 = 6$) thay vì chia hệ số."
+              }
+            },
+            {
+              "q_id": "w_29_3",
+              "type": "multiple_choice",
+              "question": "Trong phép chia có dư của đa thức $A(x)$ cho đa thức $B(x)$ (với $B(x) \\neq 0$), điều kiện của bậc đa thức dư $R(x)$ là gì?",
+              "options": [
+                "Bậc của $R(x)$ bằng bậc của $B(x)$",
+                "Bậc của $R(x)$ lớn hơn bậc của $B(x)$",
+                "Bậc của $R(x)$ nhỏ hơn bậc của $B(x)$ (hoặc $R(x) = 0$)",
+                "Bậc của $R(x)$ luôn bằng $0$"
+              ],
+              "correct_index": 2,
+              "hint": "Giống như chia số tự nhiên, số dư bao giờ cũng phải nhỏ hơn số chia.",
+              "explanation": "Phép chia dừng lại khi đa thức dư $R(x) = 0$ hoặc bậc của $R(x)$ nhỏ hơn bậc của đa thức chia $B(x)$.",
+              "mistake_diagnosis": {
+                "0": "Nếu bậc của $R(x)$ còn bằng bậc của $B(x)$ thì ta vẫn chia tiếp được nữa!",
+                "1": "Nếu bậc của $R(x)$ lớn hơn bậc của $B(x)$ thì phép chia chưa kết thúc.",
+                "3": "Nếu đa thức chia $B(x)$ có bậc $3$ thì đa thức dư $R(x)$ có thể có bậc $2$, bậc $1$ hoặc bậc $0$."
+              }
+            },
+            {
+              "q_id": "w_29_4",
+              "type": "multiple_choice",
+              "question": "Thương của phép chia $(x^2 - 4) : (x - 2)$ là:",
+              "options": [
+                "$x - 2$",
+                "$x + 2$",
+                "$x + 4$",
+                "$x - 4$"
+              ],
+              "correct_index": 1,
+              "hint": "Con có thể thử ngược lại: Lấy $(x - 2)$ nhân với từng đáp án xem cái nào ra $x^2 - 4$!",
+              "explanation": "Đặt tính chia $(x^2 + 0x - 4) : (x - 2)$ ta được thương là $x + 2$ (vì $(x - 2)(x + 2) = x^2 + 2x - 2x - 4 = x^2 - 4$).",
+              "mistake_diagnosis": {
+                "0": "Nếu nhân $(x - 2)(x - 2)$ sẽ ra $x^2 - 4x + 4$, khác với $x^2 - 4$ con nhé.",
+                "2": "Con chưa chia hết hạng tử $-4$ cho $-2$ rồi ($-4 : (-2) = +2$).",
+                "3": "Con sai dấu ở hạng tử tự do rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_29_1",
+              "source": "Bài 7.25 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Thực hiện phép chia: $(6x^4 - 9x^3 + 12x^2) : (-3x^2)$",
+              "options": [
+                "$-2x^2 + 3x - 4$",
+                "$-2x^2 - 3x + 4$",
+                "$2x^2 - 3x + 4$",
+                "$-2x^2 + 3x - 4x$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Chia từng hạng tử cho $-3x^2$: $6x^4 : (-3x^2) = -2x^2$.",
+                "Bước 2: Hạng tử thứ hai: $(-9x^3) : (-3x^2) = +3x$ (âm chia âm ra dương).",
+                "Bước 3: Hạng tử thứ ba: $12x^2 : (-3x^2) = -4$."
+              ],
+              "explanation": "$(6x^4 - 9x^3 + 12x^2) : (-3x^2) = -2x^2 + 3x - 4$.",
+              "mistake_diagnosis": {
+                "1": "Con quên quy tắc dấu khi chia cho số âm $-3x^2$: $(-9) : (-3)$ phải ra $+3$, còn $12 : (-3)$ phải ra $-4$!",
+                "2": "Con chia cho $+3x^2$ thay vì $-3x^2$ rồi.",
+                "3": "Ở hạng tử cuối, $x^2 : x^2 = 1$ nên mất biến $x$, không còn $x$ ở số $-4$ nữa."
+              }
+            },
+            {
+              "q_id": "tb_29_2",
+              "source": "Bài 7.27 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính thương của phép chia đa thức: $(3x^2 + 7x + 2) : (x + 2)$",
+              "options": [
+                "$3x - 1$",
+                "$3x + 1$",
+                "$3x + 2$",
+                "$x + 1$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Lấy $3x^2 : x = 3x$. Nhân ngược: $3x(x + 2) = 3x^2 + 6x$.",
+                "Bước 2: Trừ tìm dư: $(3x^2 + 7x + 2) - (3x^2 + 6x) = x + 2$.",
+                "Bước 3: Lấy $(x + 2) : (x + 2) = 1$. Vậy thương là $3x + 1$."
+              ],
+              "explanation": "$(3x^2 + 7x + 2) : (x + 2) = 3x + 1$ (dư $0$).",
+              "mistake_diagnosis": {
+                "0": "Ở bước trừ $(7x + 2) - (6x) = x + 2$ mang dấu dương, nên chia cho $(x + 2)$ phải ra $+1$, không phải $-1$.",
+                "2": "Con lấy $2 : 1 = 2$ ở bước cuối mà quên mất đa thức chia là $x + 2$ ($2 : 2 = 1$).",
+                "3": "Con quên hệ số $3$ khi chia $3x^2 : x = 3x$ rồi."
+              }
+            },
+            {
+              "q_id": "tb_29_3",
+              "source": "Bài 7.28 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm đa thức dư $R(x)$ trong phép chia: $(2x^3 - 3x^2 + 4x + 5) : (x^2 + 1)$",
+              "options": [
+                "$R(x) = 2x + 8$",
+                "$R(x) = 2x + 2$",
+                "$R(x) = -2x + 8$",
+                "$R(x) = 0$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Lấy $2x^3 : x^2 = 2x$. Nhân ngược: $2x(x^2 + 1) = 2x^3 + 2x$.",
+                "Bước 2: Trừ tìm dư lần 1: $(2x^3 - 3x^2 + 4x + 5) - (2x^3 + 2x) = -3x^2 + 2x + 5$.",
+                "Bước 3: Lấy $-3x^2 : x^2 = -3$. Nhân ngược: $-3(x^2 + 1) = -3x^2 - 3$.",
+                "Bước 4: Trừ tìm dư cuối: $(-3x^2 + 2x + 5) - (-3x^2 - 3) = 2x + 8$."
+              ],
+              "explanation": "Thương là $2x - 3$ và đa thức dư cuối cùng là $R(x) = 2x + 8$ (có bậc $1 <$ bậc $2$ của đa thức chia nên dừng lại).",
+              "mistake_diagnosis": {
+                "1": "Ở bước trừ cuối cùng: $5 - (-3) = 5 + 3 = 8$, con tính nhầm thành $5 - 3 = 2$ rồi!",
+                "2": "Ở bước trừ đầu tiên: $4x - 2x = +2x$, con tính nhầm thành $-2x$ rồi.",
+                "3": "Đây là phép chia có dư với $R(x) = 2x + 8$, không phải phép chia hết."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

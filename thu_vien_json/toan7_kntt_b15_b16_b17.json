@@ -1,0 +1,289 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.3.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 15, 16, 17)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_16",
+      "name": "Isosceles Knight (Hiệp Sĩ Tam Giác Cân)",
+      "power": "Cân bằng hai cạnh bên & Đường trung trực",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 15 với điểm >= 80%",
+      "svg_color": "#9333EA"
+    },
+    {
+      "id": "hero_17",
+      "name": "Data Scout (Trinh Sát Dữ Liệu)",
+      "power": "Thu thập & Phân loại dữ liệu chuẩn xác",
+      "rarity": "Common",
+      "unlock_condition": "Hoàn thành Bài 16 với điểm >= 80%",
+      "svg_color": "#0D9488"
+    },
+    {
+      "id": "hero_18",
+      "name": "Pie Vision (Mắt Thần Biểu Đồ Tròn)",
+      "power": "Đọc vị tỉ lệ phần trăm hình quạt",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 17 với điểm >= 80%",
+      "svg_color": "#E11D48"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_4",
+      "chapter_number": 4,
+      "chapter_title": "Chương IV: Tam giác bằng nhau",
+      "lessons": [
+        {
+          "lesson_id": "c4_b15",
+          "lesson_number": 15,
+          "lesson_title": "Bài 15: Các trường hợp bằng nhau của tam giác vuông",
+          "reward_sticker_id": "hero_16",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Các trường hợp bằng nhau đặc biệt của tam giác vuông",
+                "content": "Ngoài 3 trường hợp c.c.c, c.g.c, g.c.g (áp dụng cho cạnh góc vuông), tam giác vuông còn có **2 vũ khí riêng** cực mạnh:\n1. **Cạnh huyền - góc nhọn:** Nếu cạnh huyền và một góc nhọn của tam giác vuông này bằng cạnh huyền và một góc nhọn của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.\n2. **Cạnh huyền - cạnh góc vuông:** Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.",
+                "tip": "Mẹo nhận diện: **Cạnh huyền** là cạnh dài nhất, nằm đối diện với góc vuông $90^\\circ$!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_15_1",
+                "level": "Cơ bản",
+                "problem": "Cho $\\triangle ABC$ vuông tại $A$ và $\\triangle DEF$ vuông tại $D$ có cạnh huyền $BC = EF$ và $\\widehat{B} = \\widehat{E}$. Hai tam giác vuông này bằng nhau theo trường hợp nào?",
+                "thinking_hint": "Xác định tên gọi của $BC, EF$ (cạnh huyền) và $\\widehat{B}, \\widehat{E}$ (góc nhọn).",
+                "steps": [
+                  { "step": "Hai tam giác vuông có cạnh huyền $BC = EF$ và góc nhọn $\\widehat{B} = \\widehat{E}$ nên $\\triangle ABC = \\triangle DEF$ theo trường hợp **cạnh huyền - góc nhọn**.", "explanation": "Áp dụng trực tiếp trường hợp bằng nhau đặc biệt của tam giác vuông." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_15_1",
+              "type": "multiple_choice",
+              "question": "Trong $\\triangle MNP$ vuông tại $M$, cạnh nào là **cạnh huyền**?",
+              "options": ["$MN$", "$MP$", "$NP$", "Cả $MN$ và $MP$"],
+              "correct_index": 2,
+              "hint": "Cạnh huyền nằm đối diện với đỉnh góc vuông $M$.",
+              "explanation": "Tam giác vuông tại $M$ nên hai cạnh $MN, MP$ là cạnh góc vuông, còn cạnh đối diện $NP$ là cạnh huyền.",
+              "mistake_diagnosis": {
+                "0": "$MN$ chứa đỉnh góc vuông $M$ nên là cạnh góc vuông.",
+                "1": "$MP$ chứa đỉnh góc vuông $M$ nên là cạnh góc vuông.",
+                "3": "Một tam giác vuông chỉ có duy nhất 1 cạnh huyền thôi."
+              }
+            },
+            {
+              "q_id": "w_15_2",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ vuông tại $A$ và $\\triangle A'B'C'$ vuông tại $A'$ có $BC = B'C'$ và $AB = A'B'$. Hai tam giác vuông này bằng nhau theo trường hợp:",
+              "options": ["Cạnh huyền - góc nhọn", "Cạnh huyền - cạnh góc vuông", "Hai cạnh góc vuông", "Cạnh góc vuông - góc nhọn kề"],
+              "correct_index": 1,
+              "hint": "$BC$ là cạnh huyền, $AB$ là cạnh góc vuông.",
+              "explanation": "Hai tam giác vuông có cạnh huyền $BC = B'C'$ và cạnh góc vuông $AB = A'B'$ nên bằng nhau theo trường hợp cạnh huyền - cạnh góc vuông.",
+              "mistake_diagnosis": {
+                "0": "Đề bài cho độ dài cạnh $AB = A'B'$ chứ không cho góc nhọn bằng nhau.",
+                "2": "$BC$ là cạnh huyền, không phải cạnh góc vuông.",
+                "3": "Không có dữ kiện về góc nhọn."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_15_1",
+              "source": "Bài 4.17 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho góc nhọn $\\widehat{xOy}$. Lấy điểm $M$ nằm trên tia phân giác $Oz$ của góc $\\widehat{xOy}$. Kẻ $MA \\perp Ox$ tại $A$, $MB \\perp Oy$ tại $B$. Khẳng định nào sau đây đúng?",
+              "options": [
+                "$\\triangle OMA = \\triangle OMB$ (cạnh huyền - góc nhọn) và $MA = MB$",
+                "$\\triangle OMA = \\triangle OMB$ (cạnh huyền - cạnh góc vuông)",
+                "$OA = AB$",
+                "$MA \\perp MB$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Hai tam giác vuông $\\triangle OMA$ (vuông tại $A$) và $\\triangle OMB$ (vuông tại $B$) có chung cạnh huyền $OM$.",
+                "Bước 2: Vì $Oz$ là tia phân giác nên $\\widehat{AOM} = \\widehat{BOM}$ (hai góc nhọn bằng nhau)."
+              ],
+              "explanation": "$\\triangle OMA = \\triangle OMB$ theo trường hợp cạnh huyền - góc nhọn, suy ra $MA = MB$ (hai cạnh tương ứng).",
+              "mistake_diagnosis": {
+                "1": "Ban đầu chưa biết $MA = MB$ hay $OA = OB$ nên phải dùng trường hợp cạnh huyền - góc nhọn trước.",
+                "2": "Không đủ cơ sở kết luận $OA = AB$.",
+                "3": "Góc $\\widehat{AMB}$ phụ thuộc vào số đo $\\widehat{xOy}$, không luôn bằng $90^\\circ$."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c4_b16",
+          "lesson_number": 16,
+          "lesson_title": "Bài 16: Tam giác cân. Đường trung trực của đoạn thẳng",
+          "reward_sticker_id": "hero_17",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Tam giác cân & Tam giác đều (Tính chất đối xứng hoàn hảo)",
+                "content": "• **Tam giác cân:** Là tam giác có **hai cạnh bằng nhau** (ví dụ $\\triangle ABC$ cân tại $A$ thì $AB = AC$).\n  - **Tính chất:** Trong một tam giác cân, **hai góc ở đáy bằng nhau** ($\\widehat{B} = \\widehat{C}$).\n  - **Dấu hiệu nhận biết:** Nếu một tam giác có hai góc bằng nhau thì tam giác đó là tam giác cân.\n• **Tam giác đều:** Là tam giác có **ba cạnh bằng nhau** và **ba góc bằng nhau** (mỗi góc luôn bằng **$60^\\circ$**).",
+                "tip": "Công thức tính góc siêu nhanh trong $\\triangle ABC$ cân tại $A$:\n• Biết góc ở đỉnh $\\widehat{A} \\Rightarrow \\widehat{B} = \\widehat{C} = \\frac{180^\\circ - \\widehat{A}}{2}$.\n• Biết góc ở đáy $\\widehat{B} \\Rightarrow \\widehat{A} = 180^\\circ - 2 \\cdot \\widehat{B}$."
+              },
+              {
+                "title": "2. Đường trung trực của một đoạn thẳng",
+                "content": "• **Định nghĩa:** Đường thẳng **vuông góc** với một đoạn thẳng tại **trung điểm** của nó được gọi là **đường trung trực** của đoạn thẳng ấy.\n• **Tính chất vàng:** Điểm nằm trên đường trung trực của một đoạn thẳng thì **cách đều hai mút** của đoạn thẳng đó ($MA = MB$).",
+                "tip": "Nhớ 2 yếu tố làm nên đường trung trực: **1. Vuông góc** + **2. Đi qua trung điểm**."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_16_1",
+                "level": "Cơ bản",
+                "problem": "Cho $\\triangle ABC$ cân tại $A$ có góc ở đỉnh $\\widehat{A} = 40^\\circ$. Tính số đo hai góc ở đáy $\\widehat{B}$ và $\\widehat{C}$.",
+                "thinking_hint": "Hai góc ở đáy bằng nhau, tổng ba góc bằng $180^\\circ$.",
+                "steps": [
+                  { "step": "Vì $\\triangle ABC$ cân tại $A$ nên $\\widehat{B} = \\widehat{C}$.", "explanation": "Tính chất tam giác cân." },
+                  { "step": "$\\widehat{B} = \\widehat{C} = \\frac{180^\\circ - 40^\\circ}{2} = \\frac{140^\\circ}{2} = 70^\\circ$.", "explanation": "Áp dụng công thức tính góc ở đáy." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_16_1",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle MNP$ cân tại $M$ có $\\widehat{N} = 65^\\circ$. Số đo góc ở đỉnh $\\widehat{M}$ bằng:",
+              "options": ["$65^\\circ$", "$50^\\circ$", "$115^\\circ$", "$57,5^\\circ$"],
+              "correct_index": 1,
+              "hint": "Tam giác cân tại $M$ nên hai góc ở đáy $\\widehat{N} = \\widehat{P} = 65^\\circ$.",
+              "explanation": "Ta có $\\widehat{P} = \\widehat{N} = 65^\\circ \\Rightarrow \\widehat{M} = 180^\\circ - (65^\\circ + 65^\\circ) = 50^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "$65^\\circ$ là số đo góc ở đáy $\\widehat{P}$, không phải góc ở đỉnh $\\widehat{M}$.",
+                "2": "Con mới trừ đi một góc đáy $65^\\circ$ mà quên trừ góc đáy còn lại!",
+                "3": "Con nhầm $\\widehat{N} = 65^\\circ$ là góc ở đỉnh rồi."
+              }
+            },
+            {
+              "q_id": "w_16_2",
+              "type": "multiple_choice",
+              "question": "Mỗi góc trong của một tam giác đều có số đo bằng:",
+              "options": ["$90^\\circ$", "$45^\\circ$", "$60^\\circ$", "$180^\\circ$"],
+              "correct_index": 2,
+              "hint": "Ba góc bằng nhau và có tổng bằng $180^\\circ$: $180^\\circ : 3$.",
+              "explanation": "Tam giác đều có 3 góc bằng nhau nên mỗi góc bằng $180^\\circ : 3 = 60^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "$90^\\circ$ là góc vuông.",
+                "1": "$45^\\circ$ là góc nhọn trong tam giác vuông cân.",
+                "3": "$180^\\circ$ là tổng cả 3 góc."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_16_1",
+              "source": "Bài 4.24 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho điểm $M$ nằm trên đường trung trực của đoạn thẳng $AB$. Biết $MA = 6\\text{ cm}$. Độ dài đoạn thẳng $MB$ là:",
+              "options": ["$3\\text{ cm}$", "$12\\text{ cm}$", "$6\\text{ cm}$", "Không tính được"],
+              "correct_index": 2,
+              "step_hints": [
+                "Bước 1: Áp dụng tính chất điểm nằm trên đường trung trực thì cách đều hai mút của đoạn thẳng."
+              ],
+              "explanation": "Vì $M$ thuộc đường trung trực của $AB$ nên $MB = MA = 6\\text{ cm}$.",
+              "mistake_diagnosis": {
+                "0": "Con nhầm đường trung trực chia đôi $MA$ rồi, đường trung trực đi qua trung điểm của $AB$ cơ.",
+                "1": "Con nhân đôi độ dài là sai tính chất.",
+                "3": "Hoàn toàn tính được nhờ tính chất đường trung trực."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "chap_5",
+      "chapter_number": 5,
+      "chapter_title": "Chương V: Thu thập và biểu diễn dữ liệu",
+      "lessons": [
+        {
+          "lesson_id": "c5_b17",
+          "lesson_number": 17,
+          "lesson_title": "Bài 17: Thu thập và phân loại dữ liệu",
+          "reward_sticker_id": "hero_18",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Phân loại dữ liệu (Số liệu vs Không phải số)",
+                "content": "• **Dữ liệu là số (Dữ liệu định lượng):** Biểu diễn bằng các con số (ví dụ: chiều cao, cân nặng, điểm kiểm tra, số học sinh).\n• **Dữ liệu không phải là số (Dữ liệu định tính):** Biểu diễn bằng từ ngữ, chữ cái, ký hiệu (ví dụ: xếp loại học lực Tốt/Khá, tên các môn thể thao, quê quán).",
+                "tip": "Chú ý: Có những dữ liệu không phải là số nhưng vẫn có thể sắp thứ tự được (ví dụ: Rất hài lòng > Hài lòng > Không hài lòng)."
+              },
+              {
+                "title": "2. Tính đại diện của dữ liệu",
+                "content": "• Để kết quả khảo sát phản ánh đúng thực tế của cả một tập thể lớn, mẫu dữ liệu thu thập phải đảm bảo **tính đại diện** (ngẫu nhiên, khách quan, đủ đối tượng).",
+                "tip": "Ví dụ: Muốn khảo sát môn thể thao yêu thích của học sinh toàn trường mà chỉ hỏi các bạn trong câu lạc bộ Bóng đá thì dữ liệu đó **KHÔNG có tính đại diện**!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_17_1",
+                "level": "Cơ bản",
+                "problem": "Trong các dữ liệu sau, dữ liệu nào là số liệu: (a) Tên các tỉnh giáp biển ở Việt Nam; (b) Số huy chương vàng của đoàn thể thao Việt Nam tại SEA Games?",
+                "thinking_hint": "Dữ liệu nào được ghi lại bằng các con số đo đếm được thì đó là số liệu.",
+                "steps": [
+                  { "step": "(a) Tên các tỉnh là dữ liệu không phải là số. (b) Số huy chương vàng là dữ liệu số (số liệu).", "explanation": "Phân biệt rõ chữ và số." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_17_1",
+              "type": "multiple_choice",
+              "question": "Dữ liệu nào sau đây là **dữ liệu số** (số liệu)?",
+              "options": [
+                "Tên các loài hoa trong vườn trường",
+                "Màu sắc yêu thích của các bạn tổ 1",
+                "Cân nặng (tính theo kg) của học sinh lớp 7A",
+                "Đánh giá chất lượng dịch vụ: Tốt, Khá, Trung bình"
+              ],
+              "correct_index": 2,
+              "hint": "Tìm dữ liệu được đo bằng con số.",
+              "explanation": "Cân nặng (kg) được biểu diễn bằng các con số nên là dữ liệu số.",
+              "mistake_diagnosis": {
+                "0": "Tên loài hoa là chữ (dữ liệu không phải là số).",
+                "1": "Màu sắc là chữ (dữ liệu không phải là số).",
+                "3": "Mức độ đánh giá bằng từ ngữ không phải là số."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_17_1",
+              "source": "Bài 5.3 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Để tìm hiểu về thời gian tự học ở nhà của học sinh khối 7, bạn An chỉ lấy ý kiến của các bạn trong đội tuyển học sinh giỏi Toán. Dữ liệu bạn An thu được có đảm bảo tính đại diện không?",
+              "options": [
+                "Có, vì các bạn học sinh giỏi rất chăm học",
+                "Không, vì mẫu khảo sát chỉ tập trung vào nhóm học sinh giỏi, chưa đại diện cho toàn bộ học sinh khối 7",
+                "Có, vì số lượng bạn trong đội tuyển rất đông",
+                "Không thể kết luận được"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Đối tượng cần khảo sát là toàn bộ học sinh khối 7 (gồm nhiều lực học khác nhau).",
+                "Bước 2: Nhóm học sinh giỏi thường tự học nhiều hơn mức trung bình nên sẽ làm sai lệch kết quả chung."
+              ],
+              "explanation": "Dữ liệu không có tính đại diện vì chỉ khảo sát nhóm học sinh giỏi Toán mà bỏ qua các nhóm học sinh khác trong khối 7.",
+              "mistake_diagnosis": {
+                "0": "Chính vì các bạn quá chăm học nên số liệu sẽ cao hơn thực tế của cả khối, gây mất tính khách quan!",
+                "2": "Đội tuyển học sinh giỏi chỉ chiếm số lượng rất nhỏ trong toàn khối.",
+                "3": "Dễ dàng nhận thấy sự thiếu khách quan trong cách chọn mẫu."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

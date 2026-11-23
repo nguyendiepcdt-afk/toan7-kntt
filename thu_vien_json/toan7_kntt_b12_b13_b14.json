@@ -1,0 +1,303 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.3.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 12, 13, 14)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_13",
+      "name": "Twin Blade (Song Kiếm Bằng Nhau)",
+      "power": "Nhận diện tam giác bằng nhau c.c.c",
+      "rarity": "Common",
+      "unlock_condition": "Hoàn thành Bài 12 với điểm >= 80%",
+      "svg_color": "#2563EB"
+    },
+    {
+      "id": "hero_14",
+      "name": "SAS Striker (Chiến Binh c.g.c)",
+      "power": "Khóa chặt hai cạnh và góc xen giữa",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 13 với điểm >= 80%",
+      "svg_color": "#D97706"
+    },
+    {
+      "id": "hero_15",
+      "name": "ASA Ranger (Xạ Thủ g.c.g)",
+      "power": "Bắn hạ mọi bài toán hai góc kề cạnh",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 14 với điểm >= 80%",
+      "svg_color": "#DC2626"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_4",
+      "chapter_number": 4,
+      "chapter_title": "Chương IV: Tam giác bằng nhau",
+      "lessons": [
+        {
+          "lesson_id": "c4_b12",
+          "lesson_number": 12,
+          "lesson_title": "Bài 12: Tổng các góc trong một tam giác",
+          "reward_sticker_id": "hero_13",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Định lí tổng ba góc của một tam giác (Bất biến mọi tam giác)",
+                "content": "• Tổng ba góc trong của một tam giác luôn bằng **$180^\\circ$**:\n  $$\\widehat{A} + \\widehat{B} + \\widehat{C} = 180^\\circ$$\n• **Hệ quả cho tam giác vuông:** Trong một tam giác vuông, hai góc nhọn phụ nhau (tổng bằng **$90^\\circ$**). Ví dụ $\\triangle ABC$ vuông tại $A$ thì $\\widehat{B} + \\widehat{C} = 90^\\circ$.",
+                "tip": "Bất kể tam giác to khổng lồ hay nhỏ xíu, nhọn hay tù, cộng 3 góc bên trong lại LUÔN BẰNG $180^\\circ$!"
+              },
+              {
+                "title": "2. Góc ngoài của tam giác (Tính nhanh không cần kề bù)",
+                "content": "• **Định nghĩa:** Góc ngoài của một tam giác là góc kề bù với một góc của tam giác ấy.\n• **Định lí góc ngoài:** Mỗi góc ngoài của một tam giác bằng **tổng của hai góc trong không kề với nó**. Ví dụ góc ngoài tại đỉnh $C$ là $\\widehat{ACx} = \\widehat{A} + \\widehat{B}$.",
+                "tip": "Góc ngoài của tam giác luôn lớn hơn mỗi góc trong không kề với nó."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_12_1",
+                "level": "Cơ bản",
+                "problem": "Cho $\\triangle ABC$ có $\\widehat{A} = 55^\\circ$, $\\widehat{B} = 75^\\circ$. Tính số đo góc $\\widehat{C}$.",
+                "thinking_hint": "Lấy $180^\\circ$ trừ đi tổng hai góc đã biết.",
+                "steps": [
+                  { "step": "Xét $\\triangle ABC$ có: $\\widehat{A} + \\widehat{B} + \\widehat{C} = 180^\\circ$", "explanation": "Định lí tổng ba góc trong một tam giác." },
+                  { "step": "$\\widehat{C} = 180^\\circ - (55^\\circ + 75^\\circ) = 180^\\circ - 130^\\circ = 50^\\circ$.", "explanation": "Thay số và tính kết quả." }
+                ]
+              },
+              {
+                "example_id": "ex_12_2",
+                "level": "Trung bình (Góc ngoài)",
+                "problem": "Cho $\\triangle MNP$ có $\\widehat{M} = 40^\\circ$, $\\widehat{N} = 65^\\circ$. Tính số đo góc ngoài tại đỉnh $P$ của tam giác đó.",
+                "thinking_hint": "Góc ngoài tại đỉnh $P$ bằng tổng hai góc trong không kề với nó ($\\widehat{M} + \\widehat{N}$).",
+                "steps": [
+                  { "step": "Góc ngoài tại đỉnh $P$ bằng $\\widehat{M} + \\widehat{N} = 40^\\circ + 65^\\circ = 105^\\circ$.", "explanation": "Áp dụng trực tiếp định lí góc ngoài của tam giác." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_12_1",
+              "type": "multiple_choice",
+              "question": "Tổng ba góc trong của một tam giác bằng:",
+              "options": ["$90^\\circ$", "$180^\\circ$", "$360^\\circ$", "$100^\\circ$"],
+              "correct_index": 1,
+              "hint": "Định lí cơ bản nhất về tam giác.",
+              "explanation": "Tổng ba góc trong một tam giác luôn bằng $180^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "$90^\\circ$ là tổng hai góc nhọn trong tam giác vuông.",
+                "2": "$360^\\circ$ là tổng bốn góc của một tứ giác.",
+                "3": "Sai đơn vị đo độ."
+              }
+            },
+            {
+              "q_id": "w_12_2",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle DEF$ vuông tại $D$ có $\\widehat{E} = 32^\\circ$. Số đo góc $\\widehat{F}$ bằng:",
+              "options": ["$148^\\circ$", "$58^\\circ$", "$68^\\circ$", "$90^\\circ$"],
+              "correct_index": 1,
+              "hint": "Trong tam giác vuông, tổng hai góc nhọn bằng $90^\\circ$: $\\widehat{E} + \\widehat{F} = 90^\\circ$.",
+              "explanation": "$\\widehat{F} = 90^\\circ - 32^\\circ = 58^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "Con lấy $180^\\circ - 32^\\circ$ mà quên trừ đi góc vuông $\\widehat{D} = 90^\\circ$ rồi!",
+                "2": "Con đặt tính trừ nhầm hàng chục ($90 - 32 = 58$, không phải $68$).",
+                "3": "$90^\\circ$ là số đo góc vuông $\\widehat{D}$."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_12_1",
+              "source": "Bài 4.1 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính số đo góc $x$ trong tam giác có ba góc lần lượt là $x$, $2x$ và $3x$.",
+              "options": ["$x = 60^\\circ$", "$x = 30^\\circ$", "$x = 45^\\circ$", "$x = 90^\\circ$"],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Cộng ba góc lại bằng $180^\\circ$: $x + 2x + 3x = 180^\\circ$.",
+                "Bước 2: Thu gọn $6x = 180^\\circ \\Rightarrow x = 180^\\circ : 6$."
+              ],
+              "explanation": "Ta có $x + 2x + 3x = 180^\\circ \\Rightarrow 6x = 180^\\circ \\Rightarrow x = 30^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "Con chia nhầm $180^\\circ : 3 = 60^\\circ$ (quên cộng hệ số $1 + 2 + 3 = 6$).",
+                "2": "Con chia cho $4$ thay vì chia cho $6$ rồi.",
+                "3": "$90^\\circ$ là góc lớn nhất ($3x = 90^\\circ$), còn đề hỏi $x$."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c4_b13",
+          "lesson_number": 13,
+          "lesson_title": "Bài 13: Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+          "reward_sticker_id": "hero_14",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Định nghĩa hai tam giác bằng nhau (Viết đúng thứ tự đỉnh!)",
+                "content": "• Hai tam giác bằng nhau là hai tam giác có **các cạnh tương ứng bằng nhau** và **các góc tương ứng bằng nhau**.\n• Ký hiệu: $\\triangle ABC = \\triangle A'B'C'$ (các đỉnh tương ứng phải viết theo đúng thứ tự: $A$ ứng với $A'$, $B$ ứng với $B'$, $C$ ứng với $C'$).",
+                "tip": "Từ ký hiệu $\\triangle ABC = \\triangle MNP$, nhìn vào vị trí chữ cái ta đọc ngay được: $AB = MN$, $BC = NP$, $AC = MP$ và $\\widehat{A} = \\widehat{M}$, $\\widehat{B} = \\widehat{N}$, $\\widehat{C} = \\widehat{P}$."
+              },
+              {
+                "title": "2. Trường hợp bằng nhau thứ nhất: Cạnh - Cạnh - Cạnh (c.c.c)",
+                "content": "• **Định lí:** Nếu **ba cạnh** của tam giác này bằng **ba cạnh** của tam giác kia thì hai tam giác đó bằng nhau.\n• Sơ đồ xét $\\triangle ABC$ và $\\triangle A'B'C'$:\n  $\\begin{cases} AB = A'B' \\\\ BC = B'C' \\\\ AC = A'C' \\end{cases} \\Rightarrow \\triangle ABC = \\triangle A'B'C'\\text{ (c.c.c)}$",
+                "tip": "Khi hai tam giác dính liền nhau qua một đường chéo (ví dụ $AC$), đừng quên khai thác dữ kiện ẩn: **'$AC$ là cạnh chung'**!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_13_1",
+                "level": "Cơ bản",
+                "problem": "Cho $\\triangle ABC = \\triangle DEF$. Biết $AB = 5\\text{ cm}$, $\\widehat{E} = 60^\\circ$. Tính độ dài cạnh $DE$ và số đo góc $\\widehat{B}$.",
+                "thinking_hint": "Đối chiếu đúng vị trí đỉnh tương ứng trong ký hiệu $\\triangle ABC = \\triangle DEF$.",
+                "steps": [
+                  { "step": "Vì $\\triangle ABC = \\triangle DEF$ nên $DE = AB = 5\\text{ cm}$", "explanation": "Hai cạnh tương ứng (vị trí đỉnh 1-2)." },
+                  { "step": "Và $\\widehat{B} = \\widehat{E} = 60^\\circ$.", "explanation": "Hai góc tương ứng (vị trí đỉnh thứ 2)." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_13_1",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle MNP = \\triangle HIK$. Cạnh tương ứng với cạnh $NP$ là:",
+              "options": ["$HI$", "$IK$", "$HK$", "$MN$"],
+              "correct_index": 1,
+              "hint": "Chữ cái $N, P$ ở vị trí thứ 2 và thứ 3 của tên tam giác.",
+              "explanation": "Vị trí 2-3 của $\\triangle MNP$ là $NP$, tương ứng với vị trí 2-3 của $\\triangle HIK$ là $IK$.",
+              "mistake_diagnosis": {
+                "0": "$HI$ ở vị trí 1-2 (tương ứng với $MN$).",
+                "2": "$HK$ ở vị trí 1-3 (tương ứng với $MP$).",
+                "3": "$MN$ nằm cùng tam giác với $NP$ rồi."
+              }
+            },
+            {
+              "q_id": "w_13_2",
+              "type": "multiple_choice",
+              "question": "Cho tứ giác $ABCD$ có $AB = CD$ và $AD = CB$. Xét $\\triangle ABD$ và $\\triangle CDB$, ta có $\\triangle ABD = \\triangle CDB$ theo trường hợp nào?",
+              "options": ["Cạnh - góc - cạnh", "Cạnh - cạnh - cạnh", "Góc - cạnh - góc", "Cạnh huyền - góc nhọn"],
+              "correct_index": 1,
+              "hint": "Ngoài hai cặp cạnh đề cho bằng nhau, hai tam giác này có chung cạnh nào?",
+              "explanation": "Hai tam giác có $AB = CD$, $AD = CB$ và cạnh $BD$ chung nên bằng nhau theo trường hợp cạnh - cạnh - cạnh (c.c.c).",
+              "mistake_diagnosis": {
+                "0": "Đề bài chưa cho dữ kiện nào về góc nên không dùng c.g.c.",
+                "2": "Đề bài chưa cho góc bằng nhau.",
+                "3": "Chưa biết có góc vuông hay không."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_13_1",
+              "source": "Bài 4.4 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ và $\\triangle DEF$ có $AB = DE$, $BC = EF$, $AC = DF$. Biết $\\widehat{A} = 70^\\circ$, $\\widehat{B} = 50^\\circ$. Số đo góc $\\widehat{F}$ bằng:",
+              "options": ["$70^\\circ$", "$50^\\circ$", "$60^\\circ$", "$120^\\circ$"],
+              "correct_index": 2,
+              "step_hints": [
+                "Bước 1: Chứng minh $\\triangle ABC = \\triangle DEF$ (c.c.c) $\\Rightarrow \\widehat{F} = \\widehat{C}$.",
+                "Bước 2: Tính góc $\\widehat{C}$ trong $\\triangle ABC$: $\\widehat{C} = 180^\\circ - (70^\\circ + 50^\\circ)$."
+              ],
+              "explanation": "Ta có $\\triangle ABC = \\triangle DEF$ (c.c.c) nên $\\widehat{F} = \\widehat{C} = 180^\\circ - (70^\\circ + 50^\\circ) = 60^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "$70^\\circ$ là số đo góc $\\widehat{D}$ (tương ứng với $\\widehat{A}$).",
+                "1": "$50^\\circ$ là số đo góc $\\widehat{E}$ (tương ứng với $\\widehat{B}$).",
+                "3": "$120^\\circ$ là tổng hai góc $\\widehat{A} + \\widehat{B}$, chưa lấy $180^\\circ$ trừ đi."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c4_b14",
+          "lesson_number": 14,
+          "lesson_title": "Bài 14: Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+          "reward_sticker_id": "hero_15",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Trường hợp thứ hai: Cạnh - Góc - Cạnh (c.g.c)",
+                "content": "• **Định lí:** Nếu **hai cạnh** và **góc xen giữa** của tam giác này bằng **hai cạnh** và **góc xen giữa** của tam giác kia thì hai tam giác đó bằng nhau.\n• **Bắt buộc:** Góc bằng nhau PHẢI nằm kẹp giữa hai cạnh bằng nhau (ví dụ cạnh $AB, AC$ thì góc xen giữa là $\\widehat{A}$).",
+                "tip": "Cẩn thận bẫy c.c.g: Hai cạnh bằng nhau nhưng góc bằng nhau lại KHÔNG nằm xen giữa thì hai tam giác chưa chắc bằng nhau!"
+              },
+              {
+                "title": "2. Trường hợp thứ ba: Góc - Cạnh - Góc (g.c.g)",
+                "content": "• **Định lí:** Nếu **một cạnh** và **hai góc kề** của tam giác này bằng **một cạnh** và **hai góc kề** của tam giác kia thì hai tam giác đó bằng nhau.\n• **Bắt buộc:** Cạnh bằng nhau PHẢI nằm kẹp giữa hai góc bằng nhau (ví dụ cạnh $BC$ thì hai góc kề là $\\widehat{B}$ và $\\widehat{C}$).",
+                "tip": "Áp dụng cho tam giác vuông: Hai tam giác vuông có hai cạnh góc vuông bằng nhau thì bằng nhau (theo c.g.c); có một cạnh góc vuông và một góc nhọn kề bằng nhau thì bằng nhau (theo g.c.g)."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_14_1",
+                "level": "Cơ bản",
+                "problem": "Cho $\\triangle ABC$ và $\\triangle MNP$ có $AB = MN$, $AC = MP$. Cần bổ sung thêm điều kiện gì về góc để hai tam giác bằng nhau theo trường hợp cạnh - góc - cạnh (c.g.c)?",
+                "thinking_hint": "Xác định góc nằm xen giữa hai cạnh $AB, AC$ và góc xen giữa hai cạnh $MN, MP$.",
+                "steps": [
+                  { "step": "Góc xen giữa hai cạnh $AB$ và $AC$ là $\\widehat{A}$. Góc xen giữa hai cạnh $MN$ và $MP$ là $\\widehat{M}$.", "explanation": "Đỉnh chung của hai cạnh chính là đỉnh của góc xen giữa." },
+                  { "step": "Vậy cần bổ sung điều kiện: $\\widehat{A} = \\widehat{M}$.", "explanation": "Đảm bảo đúng thứ tự Cạnh - Góc - Cạnh." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_14_1",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ và $\\triangle DEF$ có $BC = EF$, $\\widehat{B} = \\widehat{E}$. Để $\\triangle ABC = \\triangle DEF$ theo trường hợp **góc - cạnh - góc (g.c.g)** thì cần thêm điều kiện nào?",
+              "options": ["$AB = DE$", "$AC = DF$", "$\\widehat{C} = \\widehat{F}$", "$\\widehat{A} = \\widehat{D}$"],
+              "correct_index": 2,
+              "hint": "Cạnh $BC$ phải nằm kẹp giữa hai góc $\\widehat{B}$ và góc nào nữa?",
+              "explanation": "Hai góc kề cạnh $BC$ là $\\widehat{B}$ và $\\widehat{C}$. Đã có $\\widehat{B} = \\widehat{E}$ nên cần thêm $\\widehat{C} = \\widehat{F}$.",
+              "mistake_diagnosis": {
+                "0": "Nếu thêm $AB = DE$ thì hai tam giác bằng nhau theo trường hợp c.g.c, không phải g.c.g.",
+                "1": "Thêm $AC = DF$ rơi vào trường hợp c.c.g (không bằng nhau được).",
+                "3": "Góc $\\widehat{A}$ đối diện cạnh $BC$, không phải góc kề cạnh $BC$."
+              }
+            },
+            {
+              "q_id": "w_14_2",
+              "type": "multiple_choice",
+              "question": "Hai đoạn thẳng $AB$ và $CD$ cắt nhau tại trung điểm $O$ của mỗi đoạn. Khi đó $\\triangle OAC = \\triangle OBD$ theo trường hợp nào?",
+              "options": ["c.c.c", "c.g.c", "g.c.g", "Cạnh huyền - cạnh góc vuông"],
+              "correct_index": 1,
+              "hint": "$O$ là trung điểm nên $OA = OB$, $OC = OD$. Còn hai góc tại đỉnh $O$ có quan hệ gì?",
+              "explanation": "Ta có $OA = OB$, $\\widehat{AOC} = \\widehat{BOD}$ (đối đỉnh), $OC = OD$ nên $\\triangle OAC = \\triangle OBD$ (c.g.c).",
+              "mistake_diagnosis": {
+                "0": "Chưa biết $AC$ có bằng $BD$ hay không nên chưa dùng được c.c.c.",
+                "2": "Mới chỉ có 1 cặp góc đối đỉnh tại $O$, chưa có cặp góc thứ hai.",
+                "3": "Hai đường thẳng cắt nhau bất kỳ chưa chắc vuông góc."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_14_1",
+              "source": "Bài 4.13 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho góc $\\widehat{xOy}$. Trên tia $Ox$ lấy điểm $A$, trên tia $Oy$ lấy điểm $B$ sao cho $OA = OB$. Tia phân giác $Oz$ của góc $\\widehat{xOy}$ cắt $AB$ tại $M$. Khẳng định nào sau đây **SAI**?",
+              "options": [
+                "$\\triangle OAM = \\triangle OBM$ (c.g.c)",
+                "$MA = MB$",
+                "$OM \\perp AB$",
+                "$OA = AB$"
+              ],
+              "correct_index": 3,
+              "step_hints": [
+                "Bước 1: Xét $\\triangle OAM$ và $\\triangle OBM$ có $OA = OB$, $\\widehat{AOM} = \\widehat{BOM}$ (do $Oz$ phân giác) và $OM$ chung $\\Rightarrow \\triangle OAM = \\triangle OBM$ (c.g.c).",
+                "Bước 2: Suy ra $MA = MB$ và $\\widehat{OMA} = \\widehat{OMB} = 180^\\circ : 2 = 90^\\circ \\Rightarrow OM \\perp AB$."
+              ],
+              "explanation": "Ta chứng minh được $\\triangle OAM = \\triangle OBM$ (c.g.c), từ đó suy ra $MA = MB$ và $OM \\perp AB$. Còn $OA$ không nhất thiết bằng $AB$ (chỉ bằng khi $\\widehat{xOy} = 60^\\circ$).",
+              "mistake_diagnosis": {
+                "0": "Khẳng định này ĐÚNG theo trường hợp c.g.c.",
+                "1": "Khẳng định này ĐÚNG vì là hai cạnh tương ứng.",
+                "2": "Khẳng định này ĐÚNG vì hai góc kề bù tại $M$ bằng nhau nên mỗi góc bằng $90^\\circ$."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

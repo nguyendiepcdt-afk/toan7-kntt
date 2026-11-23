@@ -1,0 +1,406 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.6.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 36, 37 - Chương X)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_36",
+      "name": "Prism Titan (Khổng Lồ Lăng Trụ)",
+      "power": "Dựng hình hộp chữ nhật, lập phương & Tính thể tích trong nháy mắt",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 36 với điểm >= 80%",
+      "svg_color": "#0284C7"
+    },
+    {
+      "id": "hero_37",
+      "name": "Geo Architect (Kiến Trúc Sư Lăng Trụ Đứng)",
+      "power": "Bậc thầy diện tích xung quanh & Thể tích lăng trụ đứng tam giác, tứ giác",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 37 (Hoàn tất Chương X) với điểm >= 80%",
+      "svg_color": "#7C3AED"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_10",
+      "chapter_number": 10,
+      "chapter_title": "Chương X: Một số hình khối trong thực tiễn",
+      "lessons": [
+        {
+          "lesson_id": "c10_b36",
+          "lesson_number": 36,
+          "lesson_title": "Bài 36: Hình hộp chữ nhật và hình lập phương",
+          "reward_sticker_id": "hero_36",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Đặc điểm nhận diện Hình hộp chữ nhật & Hình lập phương",
+                "content": "• **Hình hộp chữ nhật** (như viên gạch, hộp sữa, bao diêm): Có **$6$ mặt** là hình chữ nhật, **$8$ đỉnh**, **$12$ cạnh** (các cạnh bên song song và bằng nhau) và **$4$ đường chéo** cắt nhau tại một điểm.\\n• **Hình lập phương** (như khối Rubik, viên xúc xắc): Là hình hộp chữ nhật đặc biệt có **$6$ mặt đều là hình vuông** bằng nhau và **$12$ cạnh bằng nhau**.",
+                "svg_diagram": "<svg viewBox='0 0 420 165' xmlns='http://www.w3.org/2000/svg'><polygon points='50,55 140,55 140,125 50,125' fill='#E0F2FE' stroke='#0284C7' stroke-width='2'/><polygon points='80,30 170,30 170,100 80,100' fill='none' stroke='#0284C7' stroke-width='1.5' stroke-dasharray='4'/><line x1='50' y1='55' x2='80' y2='30' stroke='#0284C7' stroke-width='2'/><line x1='140' y1='55' x2='170' y2='30' stroke='#0284C7' stroke-width='2'/><line x1='140' y1='125' x2='170' y2='100' stroke='#0284C7' stroke-width='2'/><line x1='50' y1='125' x2='80' y2='100' stroke='#0284C7' stroke-width='1.5' stroke-dasharray='4'/><text x='90' y='140' font-size='12' fill='#0F172A'>a</text><text x='160' y='118' font-size='12' fill='#0F172A'>b</text><text x='35' y='92' font-size='12' fill='#0F172A'>h</text><text x='45' y='156' font-size='12' font-weight='bold' fill='#0284C7'>Hình hộp chữ nhật</text><polygon points='250,50 320,50 320,120 250,120' fill='#EDE9FE' stroke='#7C3AED' stroke-width='2'/><polygon points='275,28 345,28 345,98 275,98' fill='none' stroke='#7C3AED' stroke-width='1.5' stroke-dasharray='4'/><line x1='250' y1='50' x2='275' y2='28' stroke='#7C3AED' stroke-width='2'/><line x1='320' y1='50' x2='345' y2='28' stroke='#7C3AED' stroke-width='2'/><line x1='320' y1='120' x2='345' y2='98' stroke='#7C3AED' stroke-width='2'/><line x1='250' y1='120' x2='275' y2='98' stroke='#7C3AED' stroke-width='1.5' stroke-dasharray='4'/><text x='280' y='136' font-size='12' fill='#0F172A'>a</text><text x='235' y='88' font-size='12' fill='#0F172A'>a</text><text x='245' y='156' font-size='12' font-weight='bold' fill='#7C3AED'>Hình lập phương (6 mặt vuông)</text></svg>",
+                "tip": "Bộ số huyền thoại '6 - 8 - 12': Cả hình hộp chữ nhật và hình lập phương đều có **6 mặt, 8 đỉnh, 12 cạnh**!"
+              },
+              {
+                "title": "2. Công thức Diện tích xung quanh & Thể tích (Bắt buộc thuộc lòng)",
+                "content": "• **Hình hộp chữ nhật** (chiều dài $a$, chiều rộng $b$, chiều cao $h$ cùng đơn vị đo):\\n  - Diện tích xung quanh (4 mặt bên): $S_{xq} = 2(a + b) \\cdot h$ (Chu vi đáy nhân chiều cao).\\n  - Diện tích toàn phần (6 mặt): $S_{tp} = S_{xq} + 2ab$.\\n  - Thể tích: $V = a \\cdot b \\cdot h$ (Dài $\\times$ Rộng $\\times$ Cao).\\n• **Hình lập phương** (cạnh $a$):\\n  - Diện tích xung quanh (4 mặt vuông): $S_{xq} = 4a^2$.\\n  - Diện tích toàn phần (6 mặt vuông): $S_{tp} = 6a^2$.\\n  - Thể tích: $V = a^3 = a \\cdot a \\cdot a$.",
+                "tip": "Cẩn thận bẫy thực tế: Khi tính diện tích sơn tường phòng học (không sơn sàn) hoặc làm bể cá không nắp, chỉ cộng thêm **$1$ mặt đáy** ($S_{xq} + ab$), KHÔNG nhân $2$ mặt đáy!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_36_1",
+                "level": "Cơ bản (Hình hộp chữ nhật)",
+                "problem": "Một bể cá dạng hình hộp chữ nhật bằng kính (không có nắp) có chiều dài $80\\text{ cm}$, chiều rộng $50\\text{ cm}$ và chiều cao $45\\text{ cm}$. Tính diện tích kính dùng để làm bể cá đó và thể tích tối đa của bể.",
+                "thinking_hint": "Vì bể cá KHÔNG CÓ NẮP nên diện tích kính bằng diện tích xung quanh cộng với diện tích 1 mặt đáy.",
+                "steps": [
+                  {
+                    "step": "Diện tích xung quanh của bể cá là: $S_{xq} = 2 \\cdot (80 + 50) \\cdot 45 = 2 \\cdot 130 \\cdot 45 = 11\\,700\\text{ (cm}^2\\text{)}$.",
+                    "explanation": "Áp dụng công thức $S_{xq} = 2(a + b)h$."
+                  },
+                  {
+                    "step": "Diện tích kính làm bể cá (không nắp) là: $S = 11\\,700 + 80 \\cdot 50 = 11\\,700 + 4\\,000 = 15\\,700\\text{ (cm}^2\\text{)}$.",
+                    "explanation": "Cộng thêm diện tích $1$ mặt đáy ($80 \\cdot 50 = 4\\,000\\text{ cm}^2$)."
+                  },
+                  {
+                    "step": "Thể tích của bể cá là: $V = 80 \\cdot 50 \\cdot 45 = 180\\,000\\text{ (cm}^3\\text{)} = 180\\text{ lít}$.",
+                    "explanation": "Lưu ý quy đổi: $1\\text{ lít} = 1\\text{ dm}^3 = 1\\,000\\text{ cm}^3$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_36_2",
+                "level": "Trung bình (Hình lập phương)",
+                "problem": "Một hộp quà hình lập phương có diện tích toàn phần bằng $150\\text{ cm}^2$. Tính độ dài cạnh và thể tích của hộp quà đó.",
+                "thinking_hint": "Hình lập phương có $6$ mặt vuông bằng nhau nên diện tích $1$ mặt bằng $S_{tp} : 6$.",
+                "steps": [
+                  {
+                    "step": "Diện tích một mặt của hình lập phương là: $a^2 = 150 : 6 = 25\\text{ (cm}^2\\text{)}$.",
+                    "explanation": "Từ công thức $S_{tp} = 6a^2$, suy ra $a^2 = S_{tp} : 6$."
+                  },
+                  {
+                    "step": "Vì $5^2 = 25$ nên độ dài cạnh hình lập phương là $a = 5\\text{ cm}$.",
+                    "explanation": "Tìm cạnh từ diện tích hình vuông."
+                  },
+                  {
+                    "step": "Thể tích hộp quà là: $V = 5^3 = 5 \\cdot 5 \\cdot 5 = 125\\text{ (cm}^3\\text{)}$.",
+                    "explanation": "Áp dụng công thức $V = a^3$."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_36_1",
+              "type": "multiple_choice",
+              "question": "Hình hộp chữ nhật có bao nhiêu mặt, bao nhiêu đỉnh và bao nhiêu cạnh?",
+              "options": [
+                "$6$ mặt, $8$ đỉnh, $12$ cạnh",
+                "$4$ mặt, $8$ đỉnh, $12$ cạnh",
+                "$6$ mặt, $12$ đỉnh, $8$ cạnh",
+                "$8$ mặt, $6$ đỉnh, $12$ cạnh"
+              ],
+              "correct_index": 0,
+              "hint": "Nhớ bộ ba số huyền thoại '6 - 8 - 12'.",
+              "explanation": "Hình hộp chữ nhật (và hình lập phương) có $6$ mặt (4 mặt bên + 2 đáy), $8$ đỉnh và $12$ cạnh.",
+              "mistake_diagnosis": {
+                "1": "Con quên đếm $2$ mặt đáy (trên và dưới) rồi, tổng cộng có $6$ mặt nhé!",
+                "2": "Con đảo ngược số đỉnh ($8$) và số cạnh ($12$) cho nhau rồi.",
+                "3": "Con đảo ngược số mặt ($6$) và số đỉnh ($8$) cho nhau rồi."
+              }
+            },
+            {
+              "q_id": "w_36_2",
+              "type": "multiple_choice",
+              "question": "Một hình lập phương có cạnh bằng $4\\text{ cm}$. Diện tích xung quanh và thể tích của hình lập phương đó lần lượt là:",
+              "options": [
+                "$64\\text{ cm}^2$ và $64\\text{ cm}^3$",
+                "$96\\text{ cm}^2$ và $64\\text{ cm}^3$",
+                "$64\\text{ cm}^2$ và $12\\text{ cm}^3$",
+                "$16\\text{ cm}^2$ và $64\\text{ cm}^3$"
+              ],
+              "correct_index": 0,
+              "hint": "Diện tích xung quanh gồm $4$ mặt vuông ($S_{xq} = 4a^2$), thể tích là $V = a^3$.",
+              "explanation": "$S_{xq} = 4 \\cdot 4^2 = 4 \\cdot 16 = 64\\text{ (cm}^2\\text{)}$ và $V = 4^3 = 64\\text{ (cm}^3\\text{)}$.",
+              "mistake_diagnosis": {
+                "1": "$96\\text{ cm}^2$ là diện tích TOÀN PHẦN ($6 \\cdot 4^2$), đề bài hỏi diện tích XUNG QUANH ($4 \\cdot 4^2$) con nhé!",
+                "2": "Con tính thể tích $4^3$ nhầm thành $4 \\times 3 = 12$ rồi ($4^3 = 4 \\cdot 4 \\cdot 4 = 64$).",
+                "3": "$16\\text{ cm}^2$ mới là diện tích của $1$ mặt thôi, xung quanh có $4$ mặt cơ."
+              }
+            },
+            {
+              "q_id": "w_36_3",
+              "type": "multiple_choice",
+              "question": "Tính diện tích xung quanh của hình hộp chữ nhật có chiều dài $6\\text{ cm}$, chiều rộng $4\\text{ cm}$ và chiều cao $5\\text{ cm}$.",
+              "options": [
+                "$120\\text{ cm}^2$",
+                "$100\\text{ cm}^2$",
+                "$50\\text{ cm}^2$",
+                "$148\\text{ cm}^2$"
+              ],
+              "correct_index": 1,
+              "hint": "Diện tích xung quanh bằng Chu vi đáy nhân chiều cao: $S_{xq} = 2 \\cdot (6 + 4) \\cdot 5$.",
+              "explanation": "$S_{xq} = 2 \\cdot (6 + 4) \\cdot 5 = 2 \\cdot 10 \\cdot 5 = 100\\text{ (cm}^2\\text{)}$.",
+              "mistake_diagnosis": {
+                "0": "$120\\text{ cm}^3$ là THỂ TÍCH ($6 \\cdot 4 \\cdot 5$), đề bài hỏi diện tích xung quanh con nhé!",
+                "2": "Con quên nhân $2$ trong công thức tính chu vi đáy $2(a + b)$ rồi!",
+                "3": "$148\\text{ cm}^2$ là diện tích TOÀN PHẦN ($100 + 2 \\cdot 6 \\cdot 4$), đề chỉ hỏi diện tích xung quanh thôi."
+              }
+            },
+            {
+              "q_id": "w_36_4",
+              "type": "multiple_choice",
+              "question": "Nếu tăng độ dài cạnh của một hình lập phương lên gấp $2$ lần thì thể tích của nó tăng lên gấp mấy lần?",
+              "options": [
+                "$2$ lần",
+                "$4$ lần",
+                "$6$ lần",
+                "$8$ lần"
+              ],
+              "correct_index": 3,
+              "hint": "Thể tích tỉ lệ với lập phương cạnh: $(2a)^3 = 2^3 \\cdot a^3$.",
+              "explanation": "Khi cạnh mới là $2a$, thể tích mới là $V' = (2a)^3 = 8a^3 = 8V$. Vậy thể tích tăng lên gấp $8$ lần.",
+              "mistake_diagnosis": {
+                "0": "Chiều dài tăng $2$ lần thì thể tích (3 chiều: dài $\\times$ rộng $\\times$ cao) phải tăng $2 \\times 2 \\times 2 = 8$ lần!",
+                "1": "$4$ lần ($2^2$) là mức tăng của diện tích xung quanh/toàn phần, còn thể tích phải mũ $3$.",
+                "2": "Con tính nhầm $2 \\times 3 = 6$ thay vì $2^3 = 8$ rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_36_1",
+              "source": "Bài 10.2 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Một căn phòng hình hộp chữ nhật có chiều dài $6\\text{ m}$, chiều rộng $4\\text{ m}$ và chiều cao $3,5\\text{ m}$. Người ta muốn quét vôi tường xung quanh và trần nhà (không quét vôi sàn nhà). Biết tổng diện tích các cửa là $8\\text{ m}^2$. Tính diện tích cần quét vôi.",
+              "options": [
+                "$70\\text{ m}^2$",
+                "$86\\text{ m}^2$",
+                "$94\\text{ m}^2$",
+                "$110\\text{ m}^2$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Tính diện tích 4 bức tường xung quanh: $S_{xq} = 2 \\cdot (6 + 4) \\cdot 3,5 = 70\\text{ m}^2$.",
+                "Bước 2: Cộng thêm diện tích trần nhà ($6 \\cdot 4 = 24\\text{ m}^2$) và trừ đi diện tích các cửa ($8\\text{ m}^2$)."
+              ],
+              "explanation": "Diện tích xung quanh là $2 \\cdot (6 + 4) \\cdot 3,5 = 70\\text{ (m}^2\\text{)}$. Diện tích trần nhà là $6 \\cdot 4 = 24\\text{ (m}^2\\text{)}$. Diện tích cần quét vôi là: $70 + 24 - 8 = 86\\text{ (m}^2\\text{)}$.",
+              "mistake_diagnosis": {
+                "0": "$70\\text{ m}^2$ mới là diện tích 4 bức tường xung quanh, con quên cộng diện tích trần nhà và trừ diện tích cửa rồi!",
+                "2": "Con cộng trần nhà đúng ra $94\\text{ m}^2$ nhưng quên trừ đi $8\\text{ m}^2$ diện tích các cửa (cửa thì không quét vôi tường)!",
+                "3": "Con cộng cả sàn nhà ($24\\text{ m}^2$) vào rồi, đề bài ghi rõ không quét vôi sàn nhà."
+              }
+            },
+            {
+              "q_id": "tb_36_2",
+              "source": "Bài 10.4 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Một thùng đựng hàng hình lập phương có diện tích xung quanh là $324\\text{ dm}^2$. Hỏi thùng đó chứa được tối đa bao nhiêu lít nước (biết $1\\text{ dm}^3 = 1\\text{ lít}$ và bề dày thành thùng không đáng kể)?",
+              "options": [
+                "$729\\text{ lít}$",
+                "$216\\text{ lít}$",
+                "$81\\text{ lít}$",
+                "$512\\text{ lít}$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Từ $S_{xq} = 4a^2 = 324$, tìm diện tích 1 mặt: $a^2 = 324 : 4 = 81\\text{ dm}^2$.",
+                "Bước 2: Suy ra cạnh hình lập phương $a = 9\\text{ dm}$.",
+                "Bước 3: Tính thể tích $V = a^3 = 9^3$."
+              ],
+              "explanation": "Diện tích 1 mặt là $324 : 4 = 81\\text{ (dm}^2\\text{)} \\Rightarrow$ Cạnh thùng là $a = 9\\text{ dm}$. Thể tích thùng là $V = 9^3 = 729\\text{ (dm}^3\\text{)} = 729\\text{ lít}$.",
+              "mistake_diagnosis": {
+                "1": "Con chia $324$ cho $6$ (nhầm sang diện tích toàn phần) ra $54$ rồi đoán nhầm cạnh bằng $6$ ($6^3 = 216$). Đề bài cho diện tích XUNG QUANH nên phải chia cho $4$!",
+                "2": "$81$ mới là diện tích $1$ mặt ($a^2$), chưa phải thể tích ($a^3$).",
+                "3": "$512 = 8^3$, con tính nhầm căn bậc hai của $81$ thành $8$ rồi ($\\sqrt{81} = 9$)."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c10_b37",
+          "lesson_number": 37,
+          "lesson_title": "Bài 37: Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+          "reward_sticker_id": "hero_37",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Hình lăng trụ đứng tam giác & tứ giác là gì?",
+                "content": "• **Đặc điểm cấu tạo:** Có **$2$ mặt đáy** song song và bằng nhau (là hình tam giác đối với lăng trụ đứng tam giác; là hình tứ giác đối với lăng trụ đứng tứ giác).\\n• **Các mặt bên:** Đều là **hình chữ nhật** và vuông góc với hai mặt đáy.\\n• **Các cạnh bên:** Song song và bằng nhau, độ dài cạnh bên chính là **chiều cao $h$** của hình lăng trụ đứng.",
+                "svg_diagram": "<svg viewBox='0 0 420 165' xmlns='http://www.w3.org/2000/svg'><polygon points='60,125 160,125 110,85' fill='#F1F5F9' stroke='#7C3AED' stroke-width='1.5' stroke-dasharray='4'/><polygon points='60,45 160,45 110,15' fill='#EDE9FE' stroke='#7C3AED' stroke-width='2'/><line x1='60' y1='45' x2='60' y2='125' stroke='#7C3AED' stroke-width='2'/><line x1='160' y1='45' x2='160' y2='125' stroke='#7C3AED' stroke-width='2'/><line x1='110' y1='15' x2='110' y2='85' stroke='#7C3AED' stroke-width='1.5' stroke-dasharray='4'/><text x='166' y='88' font-size='12' font-weight='bold' fill='#7C3AED'>h</text><text x='42' y='152' font-size='12' font-weight='bold' fill='#7C3AED'>Lăng trụ đứng tam giác</text><text x='215' y='45' font-size='12' font-weight='bold' fill='#0F172A'>Công thức chung cho mọi Lăng trụ đứng:</text><text x='215' y='72' font-size='12' fill='#0284C7'>• S_xq = C_đáy · h</text><text x='215' y='94' font-size='11' fill='#64748B'>(Chu vi đáy × Chiều cao)</text><text x='215' y='120' font-size='12' fill='#059669'>• V = S_đáy · h</text><text x='215' y='142' font-size='11' fill='#64748B'>(Diện tích đáy × Chiều cao)</text></svg>",
+                "tip": "Hình hộp chữ nhật thực chất cũng là một hình lăng trụ đứng tứ giác đặc biệt (có đáy là hình chữ nhật)!"
+              },
+              {
+                "title": "2. Công thức Diện tích xung quanh & Thể tích (Siêu gọn)",
+                "content": "• **Diện tích xung quanh:** Bằng chu vi đáy nhân với chiều cao:\\n  $$S_{xq} = C_{\\text{đáy}} \\cdot h$$\\n  (Với đáy tam giác có 3 cạnh $a, b, c$: $C_{\\text{đáy}} = a + b + c$. Với đáy tứ giác có 4 cạnh: $C_{\\text{đáy}} = a + b + c + d$).\\n• **Thể tích:** Bằng diện tích một đáy nhân với chiều cao:\\n  $$V = S_{\\text{đáy}} \\cdot h$$",
+                "tip": "Nhắc lại công thức tính $S_{\\text{đáy}}$ hay dùng:\\n• Đáy là **tam giác vuông** có hai cạnh góc vuông $a, b$: $S_{\\text{đáy}} = \\frac{1}{2} a \\cdot b$.\\n• Đáy là **tam giác thường** có cạnh đáy $a$ và chiều cao đáy $h_a$: $S_{\\text{đáy}} = \\frac{1}{2} a \\cdot h_a$.\\n• Đáy là **hình thang** có hai đáy $a, b$ và chiều cao hình thang $h_{ht}$: $S_{\\text{đáy}} = \\frac{(a + b) \\cdot h_{ht}}{2}$."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_37_1",
+                "level": "Cơ bản (Lăng trụ đứng tam giác vuông)",
+                "problem": "Một hình lăng trụ đứng tam giác có đáy là tam giác vuông với hai cạnh góc vuông dài $3\\text{ cm}$ và $4\\text{ cm}$, cạnh huyền dài $5\\text{ cm}$. Chiều cao của hình lăng trụ đứng là $10\\text{ cm}$. Tính diện tích xung quanh và thể tích của hình lăng trụ đứng đó.",
+                "thinking_hint": "Tính chu vi đáy $C_{\\text{đáy}}$ và diện tích đáy $S_{\\text{đáy}}$ trước, sau đó nhân với chiều cao $h = 10\\text{ cm}$.",
+                "steps": [
+                  {
+                    "step": "Chu vi đáy tam giác là: $C_{\\text{đáy}} = 3 + 4 + 5 = 12\\text{ (cm)}$.\\nDiện tích xung quanh lăng trụ là: $S_{xq} = C_{\\text{đáy}} \\cdot h = 12 \\cdot 10 = 120\\text{ (cm}^2\\text{)}$.",
+                    "explanation": "Áp dụng công thức $S_{xq} = C_{\\text{đáy}} \\cdot h$."
+                  },
+                  {
+                    "step": "Diện tích đáy (tam giác vuông) là: $S_{\\text{đáy}} = \\frac{1}{2} \\cdot 3 \\cdot 4 = 6\\text{ (cm}^2\\text{)}$.\\nThể tích hình lăng trụ là: $V = S_{\\text{đáy}} \\cdot h = 6 \\cdot 10 = 60\\text{ (cm}^3\\text{)}$.",
+                    "explanation": "Lưu ý: Khi tính diện tích tam giác vuông chỉ nhân hai cạnh góc vuông ($3$ và $4$) rồi chia $2$, KHÔNG dùng cạnh huyền $5$!"
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_37_2",
+                "level": "Vận dụng (Lăng trụ nằm ngang - Lều trại)",
+                "problem": "Một chiếc lều trại có dạng hình lăng trụ đứng tam giác nằm ngang (hai cửa lều ở trước và sau là hai mặt đáy tam giác). Biết cửa lều hình tam giác có cạnh đáy $2\\text{ m}$, chiều cao cửa lều $1,5\\text{ m}$ và chiều dài của lều là $3\\text{ m}$. Tính thể tích không gian bên trong lều.",
+                "thinking_hint": "Khi lăng trụ nằm ngang, chiều dài của lều ($3\\text{ m}$) chính là chiều cao $h$ của hình lăng trụ đứng, còn cửa lều tam giác chính là mặt đáy!",
+                "steps": [
+                  {
+                    "step": "Diện tích mặt đáy (cửa lều hình tam giác) là: $S_{\\text{đáy}} = \\frac{1}{2} \\cdot 2 \\cdot 1,5 = 1,5\\text{ (m}^2\\text{)}$.",
+                    "explanation": "Tính diện tích tam giác có đáy $2\\text{ m}$ và chiều cao $1,5\\text{ m}$."
+                  },
+                  {
+                    "step": "Thể tích không gian bên trong lều là: $V = S_{\\text{đáy}} \\cdot h = 1,5 \\cdot 3 = 4,5\\text{ (m}^3\\text{)}$.",
+                    "explanation": "Nhân diện tích đáy với chiều dài lều ($h = 3\\text{ m}$)."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_37_1",
+              "type": "multiple_choice",
+              "question": "Các mặt bên của hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác đều là hình gì?",
+              "options": [
+                "Hình tam giác",
+                "Hình chữ nhật",
+                "Hình thang cân",
+                "Hình thoi"
+              ],
+              "correct_index": 1,
+              "hint": "Cạnh bên của lăng trụ đứng luôn vuông góc với hai mặt đáy song song.",
+              "explanation": "Trong mọi hình lăng trụ đứng, các mặt bên đều là **hình chữ nhật**.",
+              "mistake_diagnosis": {
+                "0": "Hình tam giác là mặt ĐÁY của lăng trụ đứng tam giác, không phải mặt bên.",
+                "2": "Hình thang cân là mặt bên của hình chóp cụt (sẽ học ở lớp trên).",
+                "3": "Mặt bên của lăng trụ đứng có 4 góc vuông nên luôn là hình chữ nhật."
+              }
+            },
+            {
+              "q_id": "w_37_2",
+              "type": "multiple_choice",
+              "question": "Hình lăng trụ đứng tam giác có bao nhiêu mặt, bao nhiêu đỉnh và bao nhiêu cạnh?",
+              "options": [
+                "$5$ mặt, $6$ đỉnh, $9$ cạnh",
+                "$6$ mặt, $8$ đỉnh, $12$ cạnh",
+                "$4$ mặt, $6$ đỉnh, $9$ cạnh",
+                "$5$ mặt, $9$ đỉnh, $6$ cạnh"
+              ],
+              "correct_index": 0,
+              "hint": "Đáy là tam giác có $3$ đỉnh: $2$ đáy có $3 \\times 2 = 6$ đỉnh; $3$ mặt bên + $2$ mặt đáy = $5$ mặt.",
+              "explanation": "Hình lăng trụ đứng tam giác có $5$ mặt ($2$ đáy tam giác + $3$ mặt bên chữ nhật), $6$ đỉnh và $9$ cạnh ($3$ cạnh đáy trên + $3$ cạnh đáy dưới + $3$ cạnh bên).",
+              "mistake_diagnosis": {
+                "1": "Bộ '6 - 8 - 12' là của hình lăng trụ đứng TỨ GIÁC (như hình hộp chữ nhật), đề hỏi lăng trụ đứng TAM GIÁC!",
+                "2": "Con đếm thiếu mất $1$ mặt rồi ($2$ mặt đáy + $3$ mặt bên = $5$ mặt).",
+                "3": "Con đảo ngược số đỉnh ($6$) và số cạnh ($9$) cho nhau rồi."
+              }
+            },
+            {
+              "q_id": "w_37_3",
+              "type": "multiple_choice",
+              "question": "Tính diện tích xung quanh của một hình lăng trụ đứng tứ giác có chu vi đáy bằng $24\\text{ cm}$ và chiều cao bằng $7\\text{ cm}$.",
+              "options": [
+                "$84\\text{ cm}^2$",
+                "$168\\text{ cm}^2$",
+                "$31\\text{ cm}^2$",
+                "$336\\text{ cm}^2$"
+              ],
+              "correct_index": 1,
+              "hint": "Áp dụng trực tiếp công thức: $S_{xq} = C_{\\text{đáy}} \\cdot h$.",
+              "explanation": "$S_{xq} = C_{\\text{đáy}} \\cdot h = 24 \\cdot 7 = 168\\text{ (cm}^2\\text{)}$.",
+              "mistake_diagnosis": {
+                "0": "Con đem chia đôi ($24 \\cdot 7 : 2 = 84$) là nhầm sang công thức tính diện tích tam giác rồi!",
+                "2": "Con lấy $24 + 7 = 31$ là cộng thay vì nhân mất rồi.",
+                "3": "Con nhân đôi kết quả lên là bị thừa số $2$ rồi ($C_{\\text{đáy}}$ đã là chu vi cả đáy rồi)."
+              }
+            },
+            {
+              "q_id": "w_37_4",
+              "type": "multiple_choice",
+              "question": "Một hình lăng trụ đứng tam giác có diện tích đáy bằng $15\\text{ cm}^2$ và chiều cao bằng $8\\text{ cm}$. Thể tích của hình lăng trụ đứng đó là:",
+              "options": [
+                "$60\\text{ cm}^3$",
+                "$120\\text{ cm}^3$",
+                "$240\\text{ cm}^3$",
+                "$23\\text{ cm}^3$"
+              ],
+              "correct_index": 1,
+              "hint": "Thể tích lăng trụ đứng bằng Diện tích đáy nhân chiều cao: $V = S_{\\text{đáy}} \\cdot h$.",
+              "explanation": "$V = S_{\\text{đáy}} \\cdot h = 15 \\cdot 8 = 120\\text{ (cm}^3\\text{)}$.",
+              "mistake_diagnosis": {
+                "0": "Đề bài đã cho sẵn DIỆN TÍCH đáy $S_{\\text{đáy}} = 15\\text{ cm}^2$ rồi nên không chia đôi nữa ($15 \\cdot 8 = 120$)!",
+                "2": "Con nhân đôi $120$ lên là sai công thức thể tích lăng trụ.",
+                "3": "Con cộng $15 + 8 = 23$ thay vì nhân rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_37_1",
+              "source": "Bài 10.8 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Một hình lăng trụ đứng tam giác có đáy là tam giác vuông với độ dài hai cạnh góc vuông là $6\\text{ cm}$ và $8\\text{ cm}$, cạnh huyền là $10\\text{ cm}$. Biết chiều cao của hình lăng trụ là $12\\text{ cm}$. Tính thể tích của hình lăng trụ đứng đó.",
+              "options": [
+                "$288\\text{ cm}^3$",
+                "$576\\text{ cm}^3$",
+                "$360\\text{ cm}^3$",
+                "$480\\text{ cm}^3$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Tính diện tích đáy (tam giác vuông): $S_{\\text{đáy}} = \\frac{1}{2} \\cdot 6 \\cdot 8 = 24\\text{ cm}^2$.",
+                "Bước 2: Nhân diện tích đáy với chiều cao $h = 12\\text{ cm}$ để ra thể tích."
+              ],
+              "explanation": "Diện tích đáy tam giác vuông là $S_{\\text{đáy}} = \\frac{1}{2} \\cdot 6 \\cdot 8 = 24\\text{ (cm}^2\\text{)}$. Thể tích lăng trụ là $V = 24 \\cdot 12 = 288\\text{ (cm}^3\\text{)}$.",
+              "mistake_diagnosis": {
+                "1": "Con quên chia $2$ khi tính diện tích đáy tam giác vuông ($6 \\cdot 8 \\cdot 12 = 576$) rồi!",
+                "2": "Con dùng nhầm cạnh huyền $10\\text{ cm}$ để tính diện tích tam giác vuông thay vì hai cạnh góc vuông $6\\text{ cm}$ và $8\\text{ cm}$.",
+                "3": "Con dùng nhầm cạnh huyền $10\\text{ cm}$ nhân với $8\\text{ cm}$ rồi."
+              }
+            },
+            {
+              "q_id": "tb_37_2",
+              "source": "Bài 10.10 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Một con mương dẫn nước có dạng hình lăng trụ đứng tứ giác nằm ngang, mặt cắt ngang (mặt đáy) là một hình thang cân có đáy lớn $2,4\\text{ m}$, đáy nhỏ $1,2\\text{ m}$ và chiều cao hình thang là $1\\text{ m}$. Biết chiều dài đoạn mương là $50\\text{ m}$. Tính thể tích nước tối đa đoạn mương đó chứa được.",
+              "options": [
+                "$90\\text{ m}^3$",
+                "$180\\text{ m}^3$",
+                "$120\\text{ m}^3$",
+                "$60\\text{ m}^3$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Tính diện tích mặt đáy (hình thang): $S_{\\text{đáy}} = \\frac{(2,4 + 1,2) \\cdot 1}{2} = 1,8\\text{ m}^2$.",
+                "Bước 2: Chiều dài đoạn mương $50\\text{ m}$ chính là chiều cao $h$ của lăng trụ $\\Rightarrow V = S_{\\text{đáy}} \\cdot 50$."
+              ],
+              "explanation": "Diện tích mặt cắt ngang hình thang là $S_{\\text{đáy}} = \\frac{(2,4 + 1,2) \\cdot 1}{2} = 1,8\\text{ (m}^2\\text{)}$. Thể tích nước tối đa là $V = 1,8 \\cdot 50 = 90\\text{ (m}^3\\text{)}$.",
+              "mistake_diagnosis": {
+                "1": "Con quên chia $2$ trong công thức tính diện tích hình thang $\\frac{(a+b)h}{2}$ nên kết quả bị gấp đôi thành $180\\text{ m}^3$!",
+                "2": "Con chỉ lấy mỗi đáy lớn $2,4 \\cdot 1 \\cdot 50 = 120$ mà quên cộng đáy nhỏ $1,2$ rồi chia $2$.",
+                "3": "Con chỉ lấy mỗi đáy nhỏ $1,2 \\cdot 1 \\cdot 50 = 60$ rồi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

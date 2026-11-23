@@ -1,0 +1,384 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.3.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 9, 10, 11)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_10",
+      "name": "Parallel Guardian (Vệ Thần Song Song)",
+      "power": "So le trong bằng nhau & Đồng vị chuẩn xác",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 9 với điểm >= 80%",
+      "svg_color": "#0284C7"
+    },
+    {
+      "id": "hero_11",
+      "name": "Theorem Master (Bậc Thầy Định Lí)",
+      "power": "Suy luận Giả thiết - Kết luận sắc bén",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 10 với điểm >= 80%",
+      "svg_color": "#7C3AED"
+    },
+    {
+      "id": "hero_12",
+      "name": "Triangle Shield (Lá Chắn Tam Giác)",
+      "power": "Tổng 3 góc 180° & Góc ngoài thần tốc",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 11 với điểm >= 80%",
+      "svg_color": "#059669"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_3",
+      "chapter_number": 3,
+      "chapter_title": "Chương III: Góc và đường thẳng song song",
+      "lessons": [
+        {
+          "lesson_id": "c3_b9",
+          "lesson_number": 9,
+          "lesson_title": "Bài 9: Hai đường thẳng song song và dấu hiệu nhận biết",
+          "reward_sticker_id": "hero_10",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Nhận diện cặp góc So le trong & Đồng vị (Hình chữ Z và chữ F)",
+                "content": "Khi một đường thẳng $c$ cắt hai đường thẳng $a$ và $b$ tạo thành 8 góc:\n• **Cặp góc so le trong (Hình chữ Z):** Nằm ở miền trong giữa hai đường thẳng $a, b$ và nằm ở hai phía khác nhau của đường thẳng $c$ (ví dụ $\\widehat{A_3}$ và $\\widehat{B_1}$).\n• **Cặp góc đồng vị (Hình chữ F):** Nằm ở cùng một phía của đường thẳng $c$ và ở vị trí tương ứng (ví dụ cùng phía trên bên phải: $\\widehat{A_1}$ và $\\widehat{B_1}$).",
+                "svg_diagram": "<svg viewBox='0 0 420 150' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='45' x2='360' y2='45' stroke='#0284C7' stroke-width='2.5'/><line x1='40' y1='105' x2='360' y2='105' stroke='#0284C7' stroke-width='2.5'/><line x1='130' y1='15' x2='270' y2='135' stroke='#334155' stroke-width='2'/><text x='368' y='49' font-size='13' font-weight='bold' fill='#0284C7'>a</text><text x='368' y='109' font-size='13' font-weight='bold' fill='#0284C7'>b</text><text x='275' y='135' font-size='13' font-weight='bold'>c</text><circle cx='165' cy='45' r='3' fill='#0F172A'/><text x='150' y='38' font-size='12' font-weight='bold'>A</text><circle cx='235' cy='105' r='3' fill='#0F172A'/><text x='242' y='122' font-size='12' font-weight='bold'>B</text><path d='M 150,45 A 16,16 0 0,0 177,55' fill='none' stroke='#E11D48' stroke-width='2'/><text x='136' y='66' font-size='11' font-weight='bold' fill='#E11D48'>A₃</text><path d='M 250,105 A 16,16 0 0,0 223,95' fill='none' stroke='#E11D48' stroke-width='2'/><text x='246' y='96' font-size='11' font-weight='bold' fill='#E11D48'>B₁</text><text x='70' y='142' font-size='12' fill='#334155'>Góc so le trong A₃ = B₁ ⇒ a // b</text></svg>",
+                "tip": "Mẹo nhìn nhanh: So le trong tạo thành nét chữ **Z** (hoặc Z ngược). Đồng vị tạo thành nét chữ **F** (hoặc F lật)."
+              },
+              {
+                "title": "2. Dấu hiệu nhận biết hai đường thẳng song song",
+                "content": "Nếu đường thẳng $c$ cắt hai đường thẳng $a, b$ và trong các góc tạo thành có:\n• Một cặp góc **so le trong bằng nhau**, HOẶC\n• Một cặp góc **đồng vị bằng nhau**\nthì hai đường thẳng $a$ và $b$ **song song** với nhau (ký hiệu: $a // b$).",
+                "tip": "Cộng thêm tính chất bắc cầu hay dùng: Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì chúng song song với nhau ($a \\perp c$ và $b \\perp c \\Rightarrow a // b$)."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_9_1",
+                "level": "Cơ bản",
+                "problem": "Đường thẳng $c$ cắt hai đường thẳng $a$ và $b$ lần lượt tại $A$ và $B$. Biết góc so le trong $\\widehat{A_3} = 65^\\circ$ và $\\widehat{B_1} = 65^\\circ$. Hai đường thẳng $a$ và $b$ có song song với nhau không? Vì sao?",
+                "thinking_hint": "Kiểm tra xem hai góc đã cho ở vị trí gì và có bằng nhau không.",
+                "steps": [
+                  { "step": "Ta có $\\widehat{A_3} = \\widehat{B_1} = 65^\\circ$", "explanation": "Theo giả thiết đề bài." },
+                  { "step": "Mà $\\widehat{A_3}$ và $\\widehat{B_1}$ là hai góc ở vị trí so le trong nên $a // b$.", "explanation": "Áp dụng dấu hiệu nhận biết hai đường thẳng song song." }
+                ]
+              },
+              {
+                "example_id": "ex_9_2",
+                "level": "Trung bình (Kết hợp kề bù)",
+                "problem": "Cho đường thẳng $c$ cắt $a$ tại $A$ và cắt $b$ tại $B$. Biết $\\widehat{A_1} = 110^\\circ$ và $\\widehat{B_1} = 70^\\circ$ (trong đó $\\widehat{A_1}$ và $\\widehat{A_2}$ kề bù; $\\widehat{A_2}$ và $\\widehat{B_1}$ là cặp góc đồng vị). Chứng minh $a // b$.",
+                "thinking_hint": "Tính góc $\\widehat{A_2}$ kề bù với $\\widehat{A_1}$, sau đó so sánh $\\widehat{A_2}$ với góc đồng vị $\\widehat{B_1}$.",
+                "steps": [
+                  { "step": "Vì $\\widehat{A_1}$ và $\\widehat{A_2}$ kề bù nên: $\\widehat{A_2} = 180^\\circ - 110^\\circ = 70^\\circ$", "explanation": "Tổng hai góc kề bù bằng $180^\\circ$." },
+                  { "step": "Suy ra $\\widehat{A_2} = \\widehat{B_1} = 70^\\circ$. Mà hai góc này ở vị trí đồng vị nên $a // b$.", "explanation": "Hai góc đồng vị bằng nhau thì hai đường thẳng song song." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_9_1",
+              "type": "multiple_choice",
+              "question": "Nếu đường thẳng $c$ cắt hai đường thẳng $a$ và $b$ tạo thành một cặp góc so le trong bằng nhau thì:",
+              "options": ["$a$ vuông góc với $b$", "$a$ song song với $b$", "$a$ cắt $b$ tại một điểm", "$a$ trùng với $b$"],
+              "correct_index": 1,
+              "hint": "Dấu hiệu nhận biết hai đường thẳng song song.",
+              "explanation": "Có một cặp góc so le trong bằng nhau thì $a // b$.",
+              "mistake_diagnosis": {
+                "0": "Vuông góc là khi góc tạo thành bằng $90^\\circ$, còn so le trong bằng nhau bất kỳ thì hai đường thẳng song song.",
+                "2": "Hai đường thẳng song song không bao giờ cắt nhau.",
+                "3": "Hai đường thẳng phân biệt song song không trùng nhau."
+              }
+            },
+            {
+              "q_id": "w_9_2",
+              "type": "multiple_choice",
+              "question": "Cho hai đường thẳng phân biệt $a$ và $b$ cùng vuông góc với đường thẳng $c$. Khi đó:",
+              "options": ["$a \\perp b$", "$a // b$", "$a$ cắt $b$", "Không kết luận được"],
+              "correct_index": 1,
+              "hint": "Khi $a \\perp c$ và $b \\perp c$, các góc tạo thành đều bằng $90^\\circ$ (cặp góc đồng vị bằng $90^\\circ$).",
+              "explanation": "Hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ ba thì song song với nhau ($a // b$).",
+              "mistake_diagnosis": {
+                "0": "Hai đường thẳng cùng vuông góc với đường thứ ba thì song song với nhau, không vuông góc với nhau.",
+                "2": "Chúng song song nên không cắt nhau.",
+                "3": "Đây là tính chất cơ bản trong SGK, hoàn toàn kết luận được $a // b$."
+              }
+            },
+            {
+              "q_id": "w_9_3",
+              "type": "multiple_choice",
+              "question": "Góc $\\widehat{M_1}$ và góc $\\widehat{N_1}$ ở vị trí đồng vị. Biết $\\widehat{M_1} = 55^\\circ$. Để hai đường thẳng đi qua $M$ và $N$ song song với nhau thì $\\widehat{N_1}$ phải bằng:",
+              "options": ["$125^\\circ$", "$35^\\circ$", "$55^\\circ$", "$180^\\circ$"],
+              "correct_index": 2,
+              "hint": "Cặp góc đồng vị phải BẰNG NHAU.",
+              "explanation": "Để hai đường thẳng song song thì cặp góc đồng vị bằng nhau: $\\widehat{N_1} = \\widehat{M_1} = 55^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "Con lấy $180^\\circ - 55^\\circ = 125^\\circ$ là nhầm sang hai góc trong cùng phía bù nhau rồi!",
+                "1": "Con lấy $90^\\circ - 55^\\circ$ là sai quy tắc.",
+                "3": "Góc $180^\\circ$ là góc bẹt mất rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_9_1",
+              "source": "Bài 3.9 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho hình vẽ có đường thẳng $xy$ cắt hai đường thẳng $AB$ và $CD$ lần lượt tại $M$ và $N$. Biết $\\widehat{AMN} = 75^\\circ$ và $\\widehat{MND} = 75^\\circ$ (hai góc ở vị trí so le trong). Khẳng định nào sau đây đúng?",
+              "options": ["$AB \\perp CD$", "$AB // CD$", "$xy // AB$", "$xy \\perp CD$"],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Nhận xét vị trí của hai góc $\\widehat{AMN}$ và $\\widehat{MND}$ (so le trong).",
+                "Bước 2: So sánh số đo của chúng ($75^\\circ = 75^\\circ$)."
+              ],
+              "explanation": "Vì $\\widehat{AMN} = \\widehat{MND} = 75^\\circ$ và hai góc này ở vị trí so le trong nên $AB // CD$.",
+              "mistake_diagnosis": {
+                "0": "Số đo góc là $75^\\circ$ chứ không phải $90^\\circ$ nên không vuông góc.",
+                "2": "Đường thẳng $xy$ cắt $AB$ tại $M$ nên không thể song song với $AB$.",
+                "3": "Đường thẳng $xy$ cắt $CD$ tạo góc $75^\\circ$ nên không vuông góc."
+              }
+            },
+            {
+              "q_id": "tb_9_2",
+              "source": "Bài 3.11 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho tam giác $ABC$. Vẽ tia $Ax$ là tia đối của tia $AB$. Trên nửa mặt phẳng bờ $AB$ chứa điểm $C$, vẽ tia $Ay$ sao cho $\\widehat{xAy} = \\widehat{ABC}$. Khi đó tia $Ay$ song song với đường thẳng nào?",
+              "options": ["$AB$", "$AC$", "$BC$", "Không song song với đường nào"],
+              "correct_index": 2,
+              "step_hints": [
+                "Bước 1: Hai góc $\\widehat{xAy}$ và $\\widehat{ABC}$ cùng nằm một phía đối với đường thẳng $AB$.",
+                "Bước 2: Chúng ở vị trí đồng vị và bằng nhau nên hai cạnh $Ay$ và $BC$ song song với nhau."
+              ],
+              "explanation": "Hai góc $\\widehat{xAy}$ và $\\widehat{ABC}$ ở vị trí đồng vị và bằng nhau nên $Ay // BC$.",
+              "mistake_diagnosis": {
+                "0": "Tia $Ay$ chung gốc $A$ với $AB$ nên cắt $AB$ tại $A$.",
+                "1": "Tia $Ay$ chung gốc $A$ với $AC$ nên cắt $AC$ tại $A$.",
+                "3": "Áp dụng dấu hiệu góc đồng vị bằng nhau ta có ngay $Ay // BC$."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c3_b10",
+          "lesson_number": 10,
+          "lesson_title": "Bài 10: Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+          "reward_sticker_id": "hero_11",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Tiên đề Euclid về đường thẳng song song",
+                "content": "• **Nội dung:** Qua một điểm ở ngoài một đường thẳng, **chỉ có một** đường thẳng song song với đường thẳng đó.\n• **Hệ quả:** Nếu một đường thẳng cắt một trong hai đường thẳng song song thì nó cũng cắt đường thẳng kia.",
+                "tip": "Từ khóa quan trọng nhất của Tiên đề Euclid là chữ **'CHỈ CÓ MỘT'** (duy nhất 1 đường thẳng)."
+              },
+              {
+                "title": "2. Tính chất của hai đường thẳng song song (Ngược lại của dấu hiệu)",
+                "content": "Nếu một đường thẳng cắt **hai đường thẳng song song** ($a // b$) thì:\n1. Hai góc **so le trong bằng nhau**.\n2. Hai góc **đồng vị bằng nhau**.\n(Mở rộng hay dùng: Hai góc **trong cùng phía bù nhau**, tức tổng bằng $180^\\circ$).",
+                "tip": "Phân biệt Bài 9 và Bài 10:\n• Bài 9 (Dấu hiệu): Có góc bằng nhau $\\Rightarrow$ Suy ra $a // b$.\n• Bài 10 (Tính chất): Đề đã cho sẵn $a // b$ $\\Rightarrow$ Suy ra các góc so le trong/đồng vị bằng nhau!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_10_1",
+                "level": "Cơ bản",
+                "problem": "Cho hai đường thẳng song song $a$ và $b$. Đường thẳng $c$ cắt $a$ tại $A$ và cắt $b$ tại $B$. Biết $\\widehat{A_1} = 115^\\circ$. Tính số đo góc đồng vị $\\widehat{B_1}$ và góc so le trong $\\widehat{B_3}$.",
+                "thinking_hint": "Vì đã có sẵn $a // b$ nên ta được quyền dùng ngay tính chất: Đồng vị bằng nhau, so le trong bằng nhau.",
+                "steps": [
+                  { "step": "Vì $a // b$ nên $\\widehat{B_1} = \\widehat{A_1} = 115^\\circ$", "explanation": "Hai góc ở vị trí đồng vị." },
+                  { "step": "Vì $\\widehat{B_3}$ đối đỉnh với $\\widehat{B_1}$ (hoặc so le trong với $\\widehat{A_1}$) nên $\\widehat{B_3} = 115^\\circ$.", "explanation": "Áp dụng tính chất hai góc đối đỉnh / so le trong." }
+                ]
+              },
+              {
+                "example_id": "ex_10_2",
+                "level": "Trung bình (Góc trong cùng phía)",
+                "problem": "Cho hình thang $ABCD$ có hai đáy $AB // CD$. Biết $\\widehat{A} = 105^\\circ$. Tính số đo góc $\\widehat{D}$.",
+                "thinking_hint": "Vì $AB // CD$ nên $\\widehat{A}$ và $\\widehat{D}$ là hai góc trong cùng phía, tổng của chúng bằng $180^\\circ$.",
+                "steps": [
+                  { "step": "Vì $AB // CD$ nên $\\widehat{A} + \\widehat{D} = 180^\\circ$", "explanation": "Hai góc ở vị trí trong cùng phía bù nhau." },
+                  { "step": "Suy ra $\\widehat{D} = 180^\\circ - 105^\\circ = 75^\\circ$.", "explanation": "Thay số và tính kết quả." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_10_1",
+              "type": "multiple_choice",
+              "question": "Qua một điểm $M$ nằm ngoài đường thẳng $a$, có bao nhiêu đường thẳng đi qua $M$ và song song với $a$?",
+              "options": ["Vô số đường thẳng", "2 đường thẳng", "Chỉ có 1 đường thẳng", "Không có đường thẳng nào"],
+              "correct_index": 2,
+              "hint": "Nhớ lại nội dung Tiên đề Euclid.",
+              "explanation": "Theo Tiên đề Euclid, qua một điểm ngoài đường thẳng chỉ có duy nhất 1 đường thẳng song song với đường thẳng đó.",
+              "mistake_diagnosis": {
+                "0": "Qua 1 điểm thì có vô số đường thẳng đi qua điểm đó, nhưng chỉ có DUY NHẤT 1 đường song song với $a$.",
+                "1": "Nếu có 2 đường thì chúng sẽ trùng nhau.",
+                "3": "Luôn vẽ được 1 đường thẳng song song."
+              }
+            },
+            {
+              "q_id": "w_10_2",
+              "type": "multiple_choice",
+              "question": "Cho $x // y$. Đường thẳng $z$ cắt $x$ tại $A$ và cắt $y$ tại $B$. Nếu cặp góc so le trong có một góc bằng $48^\\circ$ thì góc kia bằng:",
+              "options": ["$132^\\circ$", "$42^\\circ$", "$48^\\circ$", "$90^\\circ$"],
+              "correct_index": 2,
+              "hint": "Hai đường thẳng song song thì hai góc so le trong BẰNG NHAU.",
+              "explanation": "Vì $x // y$ nên hai góc so le trong bằng nhau và cùng bằng $48^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "Con tính $180^\\circ - 48^\\circ = 132^\\circ$ là góc kề bù hoặc trong cùng phía rồi!",
+                "1": "Con lấy $90^\\circ - 48^\\circ$ là sai tính chất.",
+                "3": "Không phải góc vuông."
+              }
+            },
+            {
+              "q_id": "w_10_3",
+              "type": "multiple_choice",
+              "question": "Nếu một đường thẳng vuông góc với một trong hai đường thẳng song song thì nó cũng:",
+              "options": ["Song song với đường thẳng kia", "Vuông góc với đường thẳng kia", "Trùng với đường thẳng kia", "Tạo góc $45^\\circ$ với đường thẳng kia"],
+              "correct_index": 1,
+              "hint": "Cho $a // b$ và $c \\perp a$, khi đó góc tạo bởi $c$ và $b$ bằng góc đồng vị với góc vuông $90^\\circ$.",
+              "explanation": "Đường thẳng vuông góc với một trong hai đường thẳng song song thì cũng vuông góc với đường thẳng kia.",
+              "mistake_diagnosis": {
+                "0": "Nếu song song với đường kia thì nó sẽ song song với đường đầu tiên (mâu thuẫn với giả thiết vuông góc).",
+                "2": "Đường thẳng cắt nhau không thể trùng nhau.",
+                "3": "Góc tạo thành phải là $90^\\circ$."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_10_1",
+              "source": "Bài 3.14 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho hai đường thẳng song song $a$ và $b$. Đường thẳng $c$ cắt $a$ tại $A$, cắt $b$ tại $B$ sao cho góc $\\widehat{A_1} = 60^\\circ$. Tính số đo góc trong cùng phía với $\\widehat{A_1}$ là góc $\\widehat{B_2}$.",
+              "options": ["$60^\\circ$", "$120^\\circ$", "$30^\\circ$", "$180^\\circ$"],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Khi $a // b$, hai góc trong cùng phía có tổng bằng $180^\\circ$: $\\widehat{A_1} + \\widehat{B_2} = 180^\\circ$.",
+                "Bước 2: Tính $180^\\circ - 60^\\circ$."
+              ],
+              "explanation": "Vì $a // b$ nên hai góc trong cùng phía bù nhau: $\\widehat{B_2} = 180^\\circ - 60^\\circ = 120^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "$60^\\circ$ là số đo góc so le trong hoặc đồng vị, còn đề hỏi góc TRONG CÙNG PHÍA thì tổng phải bằng $180^\\circ$!",
+                "2": "Con lấy $90^\\circ - 60^\\circ$ là sai rồi.",
+                "3": "$180^\\circ$ là tổng của cả hai góc, không phải số đo riêng góc $\\widehat{B_2}$."
+              }
+            },
+            {
+              "q_id": "tb_10_2",
+              "source": "Bài 3.16 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho góc $\\widehat{xOy} = 70^\\circ$. Trên tia $Ox$ lấy điểm $A$, vẽ tia $Az$ nằm trong góc $\\widehat{xOy}$ sao cho $Az // Oy$. Tính số đo góc $\\widehat{xAz}$.",
+              "options": ["$110^\\circ$", "$70^\\circ$", "$35^\\circ$", "$140^\\circ$"],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Hai đường thẳng $Az$ và $Oy$ song song với nhau, bị cắt bởi đường thẳng $Ox$.",
+                "Bước 2: Hai góc $\\widehat{xAz}$ và $\\widehat{xOy}$ ở vị trí đồng vị nên bằng nhau."
+              ],
+              "explanation": "Vì $Az // Oy$ nên $\\widehat{xAz} = \\widehat{xOy} = 70^\\circ$ (hai góc đồng vị).",
+              "mistake_diagnosis": {
+                "0": "$110^\\circ$ là số đo góc kề bù $\\widehat{OAz}$, không phải góc $\\widehat{xAz}$.",
+                "2": "Đề bài không cho tia phân giác nên không chia đôi góc $70^\\circ$.",
+                "3": "Con nhân đôi số đo góc là sai tính chất đồng vị."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c3_b11",
+          "lesson_number": 11,
+          "lesson_title": "Bài 11: Định lí và chứng minh định lí",
+          "reward_sticker_id": "hero_12",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Định lí là gì? Cấu trúc 'Nếu ... thì ...'",
+                "content": "• **Định lí** là một khẳng định được suy ra từ những khẳng định được coi là đúng.\n• Mỗi định lí thường được phát biểu dưới dạng: **'Nếu [Giả thiết] thì [Kết luận]'**.\n  - **Giả thiết (GT):** Là điều đã cho biết trước (nằm sau chữ *Nếu*).\n  - **Kết luận (KL):** Là điều cần phải suy ra/chứng minh (nằm sau chữ *thì*).",
+                "tip": "Mẹo tách GT và KL: Gạch chân chữ **Nếu** và chữ **thì**. Phần ở giữa là **GT**, phần đằng sau chữ *thì* là **KL**!"
+              },
+              {
+                "title": "2. Chứng minh định lí là gì?",
+                "content": "• **Chứng minh định lí** là dùng lập luận logic xuất phát từ **Giả thiết** và các định lí/tiên đề đã biết để suy ra **Kết luận** là đúng.",
+                "tip": "Tuyệt đối không dùng thước đo độ hay thước kẻ để đo trên hình vẽ rồi kết luận định lí đúng — đo đạc chỉ là kiểm tra trực quan, không phải chứng minh toán học!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_11_1",
+                "level": "Cơ bản",
+                "problem": "Hãy chỉ ra Giả thiết (GT) và Kết luận (KL) của định lí: 'Nếu một đường thẳng cắt hai đường thẳng song song thì hai góc so le trong bằng nhau.'",
+                "thinking_hint": "Xác định cụm từ nằm giữa 'Nếu ... thì' làm GT, và cụm từ sau 'thì' làm KL.",
+                "steps": [
+                  { "step": "Giả thiết (GT): Một đường thẳng cắt hai đường thẳng song song.", "explanation": "Phần điều kiện đã cho sau từ 'Nếu'." },
+                  { "step": "Kết luận (KL): Hai góc so le trong bằng nhau.", "explanation": "Phần khẳng định cần suy ra sau từ 'thì'." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_11_1",
+              "type": "multiple_choice",
+              "question": "Trong định lí: 'Nếu hai góc đối đỉnh thì hai góc đó bằng nhau', phần **Kết luận** là:",
+              "options": ["Hai góc đối đỉnh", "Hai góc đó bằng nhau", "Nếu hai góc đối đỉnh", "Hai góc kề bù"],
+              "correct_index": 1,
+              "hint": "Phần Kết luận nằm ngay sau từ 'thì'.",
+              "explanation": "Sau từ 'thì' là 'hai góc đó bằng nhau' — đây chính là Kết luận của định lí.",
+              "mistake_diagnosis": {
+                "0": "'Hai góc đối đỉnh' nằm sau từ 'Nếu' nên đó là Giả thiết (GT).",
+                "2": "Không bao gồm từ nối 'Nếu'.",
+                "3": "Không liên quan đến nội dung định lí."
+              }
+            },
+            {
+              "q_id": "w_11_2",
+              "type": "multiple_choice",
+              "question": "Để chứng minh một định lí hình học, ta sử dụng phương pháp nào?",
+              "options": [
+                "Dùng thước đo góc và thước thẳng đo trực tiếp trên hình vẽ",
+                "Dùng lập luận suy diễn từ giả thiết và các kiến thức đã công nhận đúng để suy ra kết luận",
+                "Vẽ thật nhiều hình khác nhau để kiểm tra",
+                "Đoán kết quả dựa vào mắt thường"
+              ],
+              "correct_index": 1,
+              "hint": "Chứng minh toán học đòi hỏi tính chặt chẽ và tổng quát.",
+              "explanation": "Chứng minh định lí là dùng lập luận từ giả thiết và các định lí/tiên đề đã biết để dẫn đến kết luận.",
+              "mistake_diagnosis": {
+                "0": "Đo đạc chỉ có sai số và chỉ đúng cho 1 hình cụ thể, không phải chứng minh.",
+                "2": "Vẽ nhiều hình chỉ là dự đoán thực nghiệm.",
+                "3": "Mắt thường có thể bị đánh lừa bởi ảo giác quang học."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_11_1",
+              "source": "Bài 3.19 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho định lí: 'Hai tia phân giác của hai góc kề bù thì vuông góc với nhau'. Phần **Giả thiết** của định lí này viết bằng ký hiệu (với hai góc kề bù $\\widehat{xOy}, \\widehat{yOz}$ và hai tia phân giác $Om, On$) là:",
+              "options": [
+                "$Om \\perp On$",
+                "$\\widehat{xOy}$ và $\\widehat{yOz}$ kề bù; $Om$ là phân giác của $\\widehat{xOy}$; $On$ là phân giác của $\\widehat{yOz}$",
+                "$\\widehat{mOn} = 90^\\circ$",
+                "$\\widehat{xOy} + \\widehat{yOz} = 180^\\circ$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Đổi câu phát biểu sang dạng 'Nếu ... thì ...': Nếu hai tia là phân giác của hai góc kề bù thì chúng vuông góc với nhau.",
+                "Bước 2: Tất cả dữ kiện cho trước về hai góc kề bù và hai tia phân giác đều thuộc Giả thiết."
+              ],
+              "explanation": "Giả thiết gồm đầy đủ các dữ kiện đã cho: hai góc kề bù và hai tia phân giác của mỗi góc đó. Còn $Om \\perp On$ (hay $\\widehat{mOn} = 90^\\circ$) là Kết luận.",
+              "mistake_diagnosis": {
+                "0": "$Om \\perp On$ là Kết luận của định lí, không phải Giả thiết!",
+                "2": "$\\widehat{mOn} = 90^\\circ$ cũng chính là Kết luận.",
+                "3": "Thiếu dữ kiện về hai tia phân giác $Om$ và $On$."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

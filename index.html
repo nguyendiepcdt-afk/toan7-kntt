@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toán 7 KNTT — Học Viện Siêu Anh Hùng</title>
+
+  <!-- Fonts: Nunito & Plus Jakarta Sans (hỗ trợ tiếng Việt sắc nét) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Nunito"', 'system-ui', 'sans-serif'],
+            display: ['"Nunito"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- KaTeX for crisp mathematical formulas -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen bg-gradient-to-br from-sky-50 via-indigo-50/60 to-emerald-50 text-slate-800 antialiased selection:bg-indigo-200 selection:text-indigo-900">
+
+  <!-- Decorative ambient blobs -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden -z-10">
+    <div class="absolute -top-24 -left-24 h-96 w-96 rounded-full bg-sky-300/25 blur-3xl"></div>
+    <div class="absolute top-1/3 -right-24 h-96 w-96 rounded-full bg-indigo-300/20 blur-3xl"></div>
+    <div class="absolute -bottom-24 left-1/3 h-80 w-80 rounded-full bg-emerald-300/20 blur-3xl"></div>
+  </div>
+
+  <!-- Fireworks / Confetti Canvas -->
+  <canvas id="confetti-canvas" class="pointer-events-none fixed inset-0 z-50 h-full w-full"></canvas>
+
+  <!-- Top Navigation Header -->
+  <header class="sticky top-0 z-30 border-b border-white/60 bg-white/75 backdrop-blur-xl shadow-sm">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-3">
+        <button id="mobile-menu-btn" type="button" aria-label="Mở mục lục sách giáo khoa" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200/80 bg-white/80 text-slate-700 shadow-sm hover:bg-slate-50 lg:hidden">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <button id="logo-home-btn" type="button" class="flex items-center gap-2.5 text-left group">
+          <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-500 text-white shadow-md shadow-indigo-500/25 transition-transform group-hover:scale-105">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+          <div>
+            <div class="font-display text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-tight">
+              Toán 7 <span class="text-indigo-600">KNTT</span>
+            </div>
+            <div class="text-[11px] font-semibold text-slate-500 hidden sm:block">
+              Kết nối tri thức với cuộc sống
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Overall Progress Bar (Desktop & Tablet) -->
+      <div class="hidden md:flex flex-1 max-w-md flex-col gap-1 px-4">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-600">
+          <span>Tiến độ học tập</span>
+          <span id="header-progress-text" class="text-indigo-600">0 / 37 bài (0%)</span>
+        </div>
+        <div class="h-2.5 w-full overflow-hidden rounded-full bg-slate-200/80 p-0.5">
+          <div id="header-progress-bar" class="h-full rounded-full bg-gradient-to-r from-indigo-500 via-sky-500 to-emerald-500 transition-all duration-500" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Stats & Actions -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div class="flex items-center gap-1.5 rounded-xl border border-amber-200/80 bg-amber-50/90 px-2.5 py-1.5 text-xs font-extrabold text-amber-700 shadow-sm" title="Điểm kinh nghiệm">
+          <span>⚡</span>
+          <span id="header-xp">0 XP</span>
+        </div>
+
+        <button id="header-heroes-btn" type="button" class="flex items-center gap-1.5 rounded-xl border border-indigo-200/80 bg-indigo-50/90 px-2.5 py-1.5 text-xs font-extrabold text-indigo-700 shadow-sm hover:bg-indigo-100 transition-colors" title="Phòng Truyền Thống Siêu Anh Hùng">
+          <span>🛡️</span>
+          <span id="header-heroes-count">0/24</span>
+        </button>
+
+        <button id="open-backup-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs font-bold text-slate-700 shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all" title="Sao lưu & Khôi phục dữ liệu JSON">
+          <svg class="h-4 w-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+          </svg>
+          <span class="hidden sm:inline">Sao lưu JSON</span>
+        </button>
+
+        <button id="open-admin-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-rose-200/90 bg-rose-50/90 px-3 py-1.5 text-xs font-extrabold text-rose-700 shadow-sm hover:bg-rose-100 transition-all" title="Góc Phụ Huynh / Admin">
+          <span>🔐</span>
+          <span class="hidden md:inline">Góc Phụ Huynh</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Shell -->
+  <div class="mx-auto flex max-w-7xl gap-6 px-4 py-5 sm:px-6">
+    <!-- Sidebar Backdrop (Mobile) -->
+    <div id="sidebar-backdrop" class="fixed inset-0 z-30 hidden bg-slate-900/40 backdrop-blur-sm lg:hidden"></div>
+
+    <!-- Left Sidebar: Mục lục SGK -->
+    <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 flex w-80 -translate-x-full flex-col border-r border-white/70 bg-white/90 backdrop-blur-xl transition-transform duration-300 lg:static lg:z-auto lg:h-[calc(100vh-5.5rem)] lg:w-80 lg:shrink-0 lg:translate-x-0 lg:rounded-3xl lg:border lg:bg-white/75 lg:shadow-xl lg:shadow-slate-200/50">
+      <div class="flex items-center justify-between border-b border-slate-100 px-4 py-3.5">
+        <div class="flex items-center gap-2">
+          <span class="text-lg">📚</span>
+          <h2 class="font-display text-sm font-extrabold uppercase tracking-wider text-slate-700">Mục lục SGK Toán 7</h2>
+        </div>
+        <button id="close-sidebar-btn" type="button" class="rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600 lg:hidden">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Home / Hall of Fame Quick Button -->
+      <div class="p-3 pb-2">
+        <button id="nav-home-btn" type="button" class="flex w-full items-center gap-2.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-blue-600 px-3.5 py-2.5 text-sm font-bold text-white shadow-md shadow-indigo-500/20 hover:brightness-105 transition-all">
+          <span>🏰</span>
+          <span>Trang chủ &amp; Phòng Truyền Thống</span>
+        </button>
+      </div>
+
+      <!-- Volume Tabs (Tập 1 / Tập 2) & Search -->
+      <div class="px-3 pb-2 space-y-2">
+        <div class="grid grid-cols-3 gap-1 rounded-xl bg-slate-100/90 p-1 text-xs font-bold">
+          <button type="button" data-vol-filter="all" class="vol-tab active rounded-lg py-1.5 text-center transition-all">Tất cả</button>
+          <button type="button" data-vol-filter="1" class="vol-tab rounded-lg py-1.5 text-center transition-all">Tập 1</button>
+          <button type="button" data-vol-filter="2" class="vol-tab rounded-lg py-1.5 text-center transition-all">Tập 2</button>
+        </div>
+
+        <div class="relative">
+          <input id="lesson-search" type="text" placeholder="Tìm bài học, chương..." class="w-full rounded-xl border border-slate-200/80 bg-white/80 py-2 pl-9 pr-3 text-xs font-medium text-slate-700 placeholder-slate-400 focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
+          <svg class="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Tree Menu Container -->
+      <nav id="curriculum-tree" class="custom-scrollbar flex-1 overflow-y-auto px-3 pb-4 space-y-2"></nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main id="main-view" class="min-w-0 flex-1 space-y-6 pb-12"></main>
+  </div>
+
+  <!-- Hero Detail Modal -->
+  <div id="hero-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-md overflow-hidden rounded-3xl border border-white/70 bg-white/95 p-6 shadow-2xl backdrop-blur-xl animate-pop-in">
+      <button id="close-hero-modal" type="button" class="absolute right-4 top-4 rounded-full bg-slate-100 p-2 text-slate-500 hover:bg-slate-200 hover:text-slate-700">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="hero-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Hero Unlock Celebration Modal -->
+  <div id="unlock-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-md overflow-hidden rounded-3xl border-2 border-amber-300 bg-gradient-to-b from-amber-50 via-white to-indigo-50 p-6 text-center shadow-2xl animate-pop-in">
+      <div class="mx-auto mb-2 inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-amber-700">
+        <span>🎉</span> Mở khóa Siêu Anh Hùng mới!
+      </div>
+      <div id="unlock-modal-content"></div>
+      <button id="close-unlock-modal" type="button" class="mt-5 w-full rounded-2xl bg-gradient-to-r from-indigo-600 to-blue-600 py-3 text-sm font-extrabold text-white shadow-lg shadow-indigo-500/30 hover:brightness-105 transition-all">
+        Tuyệt vời! Đưa vào Bộ sưu tập
+      </button>
+    </div>
+  </div>
+
+  <!-- Backup / Restore JSON Modal -->
+  <div id="backup-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg rounded-3xl border border-white/80 bg-white/95 p-6 shadow-2xl backdrop-blur-xl animate-pop-in">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">💾</span>
+          <h3 class="font-display text-lg font-extrabold text-slate-900">Sao lưu &amp; Khôi phục dữ liệu</h3>
+        </div>
+        <button id="close-backup-modal" type="button" class="rounded-full bg-slate-100 p-2 text-slate-500 hover:bg-slate-200">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-4 space-y-4 text-sm text-slate-600">
+        <p>Tiến độ học tập, điểm XP và bộ sưu tập Siêu anh hùng của bạn được lưu tự động trên trình duyệt (<code class="rounded bg-slate-100 px-1.5 py-0.5 text-xs font-bold text-indigo-600">localStorage</code>). Bạn có thể xuất ra file JSON để sao lưu hoặc chuyển sang máy khác.</p>
+
+        <div class="grid gap-3 sm:grid-cols-2">
+          <button id="export-json-btn" type="button" class="flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white shadow-md shadow-indigo-500/20 hover:bg-indigo-700 transition-colors">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            Xuất file JSON
+          </button>
+
+          <label class="flex cursor-pointer items-center justify-center gap-2 rounded-2xl border-2 border-dashed border-indigo-300 bg-indigo-50/60 px-4 py-3 text-sm font-bold text-indigo-700 hover:bg-indigo-100/70 transition-colors">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+            </svg>
+            Nhập file JSON
+            <input id="import-json-input" type="file" accept=".json,application/json" class="hidden" />
+          </label>
+        </div>
+
+        <div id="backup-status" class="hidden rounded-xl px-3.5 py-2.5 text-xs font-bold"></div>
+
+        <div class="border-t border-slate-100 pt-3 flex items-center justify-between">
+          <span class="text-xs text-slate-400">Muốn học lại từ đầu?</span>
+          <button id="reset-progress-btn" type="button" class="rounded-xl px-3 py-1.5 text-xs font-bold text-rose-600 hover:bg-rose-50 transition-colors">
+            Xóa toàn bộ tiến độ
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PIN Modal for Parent / Admin -->
+  <div id="pin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-sm rounded-3xl border border-white/80 bg-white/95 p-6 shadow-2xl backdrop-blur-xl animate-pop-in text-center">
+      <button id="close-pin-modal" type="button" class="absolute right-4 top-4 rounded-full bg-slate-100 p-2 text-slate-500 hover:bg-slate-200">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-100 text-2xl">🔐</div>
+      <h3 class="font-display text-lg font-black text-slate-900">Góc Phụ Huynh / Admin</h3>
+      <p class="mt-1 text-xs text-slate-500">Nhập mã PIN để quản lý bài học, câu hỏi và Sticker (mặc định: <strong>1234</strong>).</p>
+      <form id="pin-form" class="mt-4 space-y-3">
+        <input id="pin-input" type="password" inputmode="numeric" maxlength="10" placeholder="Nhập mã PIN..." class="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-center text-lg font-black tracking-widest text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
+        <div id="pin-error" class="hidden text-xs font-bold text-rose-600">Mã PIN không đúng. Vui lòng thử lại!</div>
+        <button type="submit" class="w-full rounded-2xl bg-gradient-to-r from-indigo-600 to-blue-600 py-3 text-sm font-extrabold text-white shadow-md hover:brightness-105 transition-all">
+          Mở khóa Quản trị
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- App Scripts (no ES module CORS issues on file://) -->
+  <script defer src="js/heroes.js"></script>
+  <script defer src="js/curriculum.js"></script>
+  <script defer src="js/lesson_stages.js"></script>
+  <script defer src="js/confetti.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/admin.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,658 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.4.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 30, 31 - Chương VIII & Bài 32 - Chương IX)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_30",
+      "name": "Chance Explorer (Nhà Thám Hiểm Biến Cố)",
+      "power": "Phân loại biến cố chắc chắn, không thể & ngẫu nhiên trong chớp mắt",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 30 với điểm >= 80%",
+      "svg_color": "#0284C7"
+    },
+    {
+      "id": "hero_31",
+      "name": "Fortune Seeker (Thợ Săn Xác Suất)",
+      "power": "Tính toán tỉ số thuận lợi & Bắt bài mọi trò chơi may rủi",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 31 với điểm >= 80%",
+      "svg_color": "#059669"
+    },
+    {
+      "id": "hero_32",
+      "name": "Triangle Guardian (Hộ Vệ Tam Giác)",
+      "power": "Chắn mọi tia tấn công bằng bất đẳng thức tam giác",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 32 (Chương IX) với điểm >= 80%",
+      "svg_color": "#D97706"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_8",
+      "chapter_number": 8,
+      "chapter_title": "Chương VIII: Làm quen với biến cố và xác suất của biến cố",
+      "lessons": [
+        {
+          "lesson_id": "c8_b30",
+          "lesson_number": 30,
+          "lesson_title": "Bài 30: Làm quen với biến cố",
+          "reward_sticker_id": "hero_30",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Biến cố là gì? (Hiểu qua đời sống hằng ngày)",
+                "content": "• Các hiện tượng, sự kiện xảy ra trong tự nhiên hay trong một trò chơi, thí nghiệm (như tung đồng xu, gieo xúc xắc, rút thẻ...) được gọi chung là **biến cố**.\\n• Ví dụ: Khi gieo một con xúc xắc 6 mặt, sự kiện *'Mặt xuất hiện có số chấm là số chẵn'* là một biến cố.",
+                "tip": "Biến cố chỉ là tên gọi toán học của một 'sự kiện có thể xảy ra hoặc không xảy ra' khi ta thực hiện một hành động nào đó."
+              },
+              {
+                "title": "2. Phân loại 3 nhóm biến cố cực dễ nhớ",
+                "content": "Dựa vào khả năng xảy ra, người ta chia biến cố thành 3 loại:\\n• **Biến cố chắc chắn:** Là biến cố biết trước **luôn luôn xảy ra** (100%). Ví dụ: *'Mặt Trời mọc ở hướng Đông'*, hoặc *'Gieo xúc xắc được số chấm nhỏ hơn 7'*.\\n• **Biến cố không thể:** Là biến cố biết trước **không bao giờ xảy ra** (0%). Ví dụ: *'Tháng 2 dương lịch có 30 ngày'*, hoặc *'Gieo xúc xắc được mặt 8 chấm'*.\\n• **Biến cố ngẫu nhiên:** Là biến cố **không thể biết trước** có xảy ra hay không (có thể xảy ra, cũng có thể không). Ví dụ: *'Ngày mai trời mưa'*, hoặc *'Tung đồng xu được mặt ngửa'*.",
+                "tip": "Mẹo phân loại siêu tốc: Tự hỏi 'Chuyện này có chắc chắn 100% đúng không?' $\\rightarrow$ Có: **Chắc chắn**. 'Chuyện này có vô lý 0% xảy ra không?' $\\rightarrow$ Có: **Không thể**. Còn lại là **Ngẫu nhiên**!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_30_1",
+                "level": "Cơ bản (Phân loại biến cố)",
+                "problem": "Trong một hộp kín có $5$ quả bóng màu xanh và $3$ quả bóng màu đỏ (kích thước giống hệt nhau). Lấy ngẫu nhiên $1$ quả bóng từ hộp. Xét các biến cố sau và cho biết đâu là biến cố chắc chắn, không thể, ngẫu nhiên:\\n• $A$: 'Lấy được quả bóng màu vàng'.\\n• $B$: 'Lấy được quả bóng màu xanh hoặc màu đỏ'.\\n• $C$: 'Lấy được quả bóng màu đỏ'.",
+                "thinking_hint": "Kiểm tra xem trong hộp có những màu bóng nào để biết điều gì chắc chắn đúng, điều gì vô lý.",
+                "steps": [
+                  {
+                    "step": "Biến cố $A$ là **biến cố không thể**.",
+                    "explanation": "Vì trong hộp chỉ có bóng xanh và đỏ, không hề có bóng vàng nên không bao giờ lấy được."
+                  },
+                  {
+                    "step": "Biến cố $B$ là **biến cố chắc chắn**.",
+                    "explanation": "Vì mọi quả bóng trong hộp đều có màu xanh hoặc đỏ nên lấy bất kỳ quả nào cũng thỏa mãn $B$."
+                  },
+                  {
+                    "step": "Biến cố $C$ là **biến cố ngẫu nhiên**.",
+                    "explanation": "Vì ta có thể lấy trúng bóng đỏ hoặc trúng bóng xanh, không đoán trước được."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_30_2",
+                "level": "Trung bình (Gieo xúc xắc)",
+                "problem": "Gieo đồng thời hai con xúc xắc cân đối. Xét tính chất (chắc chắn, không thể, ngẫu nhiên) của biến cố $D$: 'Tổng số chấm xuất hiện trên hai con xúc xắc lớn hơn $1$'.",
+                "thinking_hint": "Tìm tổng số chấm nhỏ nhất có thể xảy ra khi gieo hai con xúc xắc.",
+                "steps": [
+                  {
+                    "step": "Số chấm nhỏ nhất trên mỗi con xúc xắc là $1$.",
+                    "explanation": "Các mặt xúc xắc đánh số từ $1$ đến $6$."
+                  },
+                  {
+                    "step": "Do đó tổng số chấm nhỏ nhất của hai con xúc xắc là $1 + 1 = 2 > 1$.",
+                    "explanation": "Mọi trường hợp gieo đều cho tổng từ $2$ đến $12$, luôn lớn hơn $1$."
+                  },
+                  {
+                    "step": "Kết luận: Biến cố $D$ là **biến cố chắc chắn**.",
+                    "explanation": "Luôn đúng trong 100% các lần gieo."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_30_1",
+              "type": "multiple_choice",
+              "question": "Gieo một con xúc xắc 6 mặt cân đối. Biến cố *'Số chấm xuất hiện trên mặt xúc xắc là $7$'* thuộc loại biến cố nào?",
+              "options": [
+                "Biến cố chắc chắn",
+                "Biến cố không thể",
+                "Biến cố ngẫu nhiên",
+                "Biến cố đồng khả năng"
+              ],
+              "correct_index": 1,
+              "hint": "Con xúc xắc thông thường chỉ có các mặt từ $1$ đến $6$ chấm.",
+              "explanation": "Xúc xắc chỉ có tối đa $6$ chấm nên không bao giờ xuất hiện mặt $7$ chấm $\\Rightarrow$ Đây là biến cố không thể.",
+              "mistake_diagnosis": {
+                "0": "Con nhầm rồi, xúc xắc không có mặt 7 chấm nên chuyện này không bao giờ xảy ra!",
+                "2": "Biến cố ngẫu nhiên là chuyện có thể xảy ra, còn mặt 7 chấm trên xúc xắc 6 mặt là vô lý 100%.",
+                "3": "Đây là tên gọi tính chất xác suất, không phải tên phân loại 3 nhóm biến cố cơ bản."
+              }
+            },
+            {
+              "q_id": "w_30_2",
+              "type": "multiple_choice",
+              "question": "Trong các biến cố sau, biến cố nào là **biến cố chắc chắn**?",
+              "options": [
+                "Ngày mai trời sẽ nắng đẹp",
+                "Tung một đồng xu được mặt sấp",
+                "Nước sôi ở $100^\\circ\\text{C}$ trong điều kiện áp suất tiêu chuẩn",
+                "Gieo một con xúc xắc được mặt $6$ chấm"
+              ],
+              "correct_index": 2,
+              "hint": "Tìm sự kiện luôn đúng 100% theo quy luật tự nhiên.",
+              "explanation": "Ở điều kiện tiêu chuẩn, nước luôn sôi ở $100^\\circ\\text{C}$ nên đây là biến cố chắc chắn.",
+              "mistake_diagnosis": {
+                "0": "Thời tiết ngày mai có thể nắng hoặc mưa nên là biến cố ngẫu nhiên.",
+                "1": "Tung đồng xu có thể ra sấp hoặc ngửa nên là biến cố ngẫu nhiên.",
+                "3": "Gieo xúc xắc có thể ra từ 1 đến 6 chấm nên là biến cố ngẫu nhiên."
+              }
+            },
+            {
+              "q_id": "w_30_3",
+              "type": "multiple_choice",
+              "question": "Một hộp đựng $10$ tấm thẻ được đánh số từ $1$ đến $10$. Rút ngẫu nhiên $1$ thẻ. Biến cố *'Số ghi trên thẻ rút được chia hết cho $3$'* là:",
+              "options": [
+                "Biến cố chắc chắn",
+                "Biến cố không thể",
+                "Biến cố ngẫu nhiên",
+                "Không phải là biến cố"
+              ],
+              "correct_index": 2,
+              "hint": "Từ $1$ đến $10$ có các số chia hết cho $3$ (như $3, 6, 9$) và cũng có các số không chia hết cho $3$ (như $1, 2, 4...$).",
+              "explanation": "Vì có thể rút trúng thẻ chia hết cho $3$ hoặc không chia hết cho $3$ nên đây là biến cố ngẫu nhiên.",
+              "mistake_diagnosis": {
+                "0": "Không phải thẻ nào từ 1 đến 10 cũng chia hết cho 3 (ví dụ rút trúng thẻ số 2 thì biến cố không xảy ra).",
+                "1": "Trong hộp vẫn có các thẻ số 3, 6, 9 chia hết cho 3 nên biến cố này vẫn có thể xảy ra.",
+                "3": "Đây hoàn toàn là một biến cố trong phép thử rút thẻ."
+              }
+            },
+            {
+              "q_id": "w_30_4",
+              "type": "multiple_choice",
+              "question": "Gieo một con xúc xắc cân đối. Biến cố nào sau đây là **biến cố chắc chắn**?",
+              "options": [
+                "Số chấm xuất hiện là số nguyên tố",
+                "Số chấm xuất hiện là số lẻ",
+                "Số chấm xuất hiện lớn hơn $0$ và nhỏ hơn $7$",
+                "Số chấm xuất hiện là bội của $5$"
+              ],
+              "correct_index": 2,
+              "hint": "Tất cả các mặt của xúc xắc đều mang số thuộc tập $\\{1; 2; 3; 4; 5; 6\\}$.",
+              "explanation": "Mọi số từ $1$ đến $6$ đều lớn hơn $0$ và nhỏ hơn $7$, do đó biến cố này luôn xảy ra.",
+              "mistake_diagnosis": {
+                "0": "Nếu ra mặt $4$ hoặc $6$ thì không phải số nguyên tố (biến cố ngẫu nhiên).",
+                "1": "Nếu ra mặt $2, 4, 6$ thì là số chẵn (biến cố ngẫu nhiên).",
+                "3": "Chỉ có mặt $5$ là bội của $5$, các mặt khác thì không (biến cố ngẫu nhiên)."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_30_1",
+              "source": "Bài 8.1 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Trong hộp có $4$ bút xanh và $1$ bút đỏ. Lấy ngẫu nhiên đồng thời **$2$ chiếc bút** từ hộp. Biến cố nào sau đây là **biến cố chắc chắn**?",
+              "options": [
+                "Lấy được $2$ chiếc bút màu xanh",
+                "Lấy được ít nhất $1$ chiếc bút màu xanh",
+                "Lấy được $2$ chiếc bút màu đỏ",
+                "Lấy được $1$ bút xanh và $1$ bút đỏ"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Đếm số bút đỏ trong hộp: Chỉ có duy nhất $1$ chiếc bút đỏ!",
+                "Bước 2: Khi lấy ra $2$ chiếc bút, dù xui xẻo bốc trúng chiếc bút đỏ duy nhất đó thì chiếc còn lại BẮT BUỘC phải là bút xanh."
+              ],
+              "explanation": "Vì trong hộp chỉ có $1$ bút đỏ nên khi lấy $2$ bút, không thể cả $2$ đều là bút đỏ; chắc chắn phải có ít nhất $1$ bút xanh (có thể là $1$ xanh $1$ đỏ, hoặc $2$ xanh).",
+              "mistake_diagnosis": {
+                "0": "Chưa chắc! Con có thể bốc trúng $1$ bút xanh và $1$ bút đỏ (đây là biến cố ngẫu nhiên).",
+                "2": "Trong hộp chỉ có đúng $1$ bút đỏ nên lấy $2$ bút đỏ là **biến cố không thể**!",
+                "3": "Con cũng có thể bốc trúng cả $2$ chiếc đều là bút xanh nên đây là biến cố ngẫu nhiên."
+              }
+            },
+            {
+              "q_id": "tb_30_2",
+              "source": "Bài 8.2 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Gieo đồng thời hai con xúc xắc cân đối. Biến cố nào sau đây là **biến cố không thể**?",
+              "options": [
+                "Tổng số chấm trên hai con xúc xắc bằng $12$",
+                "Tích số chấm trên hai con xúc xắc bằng $35$",
+                "Tổng số chấm trên hai con xúc xắc bằng $2$",
+                "Hiệu số chấm trên hai con xúc xắc bằng $0$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Phân tích số $35$ thành tích hai số tự nhiên: $35 = 5 \\times 7$ (hoặc $1 \\times 35$).",
+                "Bước 2: Kiểm tra xem xúc xắc có mặt $7$ chấm không?"
+              ],
+              "explanation": "Muốn tích bằng $35$ thì phải có một con xúc xắc ra mặt $7$ chấm, điều này vô lý vì xúc xắc chỉ có tối đa $6$ chấm. Vậy đây là biến cố không thể.",
+              "mistake_diagnosis": {
+                "0": "Vẫn xảy ra được khi cả hai con đều ra mặt $6$ chấm ($6 + 6 = 12$).",
+                "2": "Vẫn xảy ra được khi cả hai con đều ra mặt $1$ chấm ($1 + 1 = 2$).",
+                "3": "Vẫn xảy ra được khi hai con ra cùng số chấm (ví dụ cùng ra mặt $3$ thì $3 - 3 = 0$)."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c8_b31",
+          "lesson_number": 31,
+          "lesson_title": "Bài 31: Làm quen với xác suất của biến cố",
+          "reward_sticker_id": "hero_31",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Xác suất của biến cố là gì? (Con số đo độ may rủi)",
+                "content": "• Khả năng xảy ra của một biến cố được đo lường bằng một con số nhận giá trị từ **$0$ đến $1$**, gọi là **xác suất** của biến cố đó (ký hiệu $P(A)$).\\n• **Hai mốc đặc biệt cần thuộc lòng:**\\n  - Biến cố **không thể** có xác suất bằng **$0$**.\\n  - Biến cố **chắc chắn** có xác suất bằng **$1$**.",
+                "tip": "Xác suất luôn nằm trong khoảng từ $0$ đến $1$ (tức là $0 \\le P(A) \\le 1$). Nếu tính ra xác suất lớn hơn $1$ (như $\\frac{5}{4}$) hoặc số âm thì chắc chắn con đã tính sai!"
+              },
+              {
+                "title": "2. Biến cố đồng khả năng & Công thức tính xác suất siêu dễ",
+                "content": "• **Biến cố đồng khả năng:** Khi các kết quả có khả năng xảy ra **bằng nhau** (ví dụ: tung đồng xu cân đối thì mặt sấp và mặt ngửa đồng khả năng; gieo xúc xắc cân đối thì 6 mặt đồng khả năng).\\n• **Công thức tính xác suất:** Nếu có $n$ kết quả đồng khả năng và có $k$ kết quả thuận lợi cho biến cố $A$ thì:\\n  $$P(A) = \\frac{\\text{Số kết quả thuận lợi cho biến cố } A}{\\text{Tổng số kết quả có thể xảy ra}} = \\frac{k}{n}$$",
+                "tip": "Nhớ rút gọn phân số xác suất về tối giản nhé! Ví dụ: $\\frac{3}{6} = \\frac{1}{2}$."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_31_1",
+                "level": "Cơ bản (Gieo xúc xắc)",
+                "problem": "Gieo một con xúc xắc 6 mặt cân đối. Tính xác suất của biến cố $A$: 'Mặt xuất hiện có số chấm là số chia hết cho $3$'.",
+                "thinking_hint": "Liệt kê tất cả các mặt có thể ra ($6$ mặt), sau đó đếm xem có bao nhiêu mặt chia hết cho $3$.",
+                "steps": [
+                  {
+                    "step": "Tổng số kết quả có thể xảy ra khi gieo xúc xắc là $6$ (gồm: $1, 2, 3, 4, 5, 6$), các mặt này đồng khả năng.",
+                    "explanation": "Tìm mẫu số $n = 6$."
+                  },
+                  {
+                    "step": "Các kết quả thuận lợi cho biến cố $A$ (chia hết cho $3$) là: $3$ và $6$. Vậy có $2$ kết quả thuận lợi.",
+                    "explanation": "Tìm tử số $k = 2$."
+                  },
+                  {
+                    "step": "Xác suất của biến cố $A$ là: $P(A) = \\frac{2}{6} = \\frac{1}{3}$.",
+                    "explanation": "Lấy số kết quả thuận lợi chia cho tổng số kết quả rồi rút gọn."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_31_2",
+                "level": "Trung bình (Rút thẻ đánh số)",
+                "problem": "Một hộp có $12$ chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số $1, 2, 3, ..., 12$ (hai thẻ khác nhau ghi hai số khác nhau). Rút ngẫu nhiên $1$ thẻ. Tính xác suất của biến cố $B$: 'Số xuất hiện trên thẻ rút được là số nguyên tố'.",
+                "thinking_hint": "Nhớ lại các số nguyên tố nhỏ hơn hoặc bằng $12$ (lưu ý: số $1$ KHÔNG phải số nguyên tố!).",
+                "steps": [
+                  {
+                    "step": "Tổng số kết quả đồng khả năng là $12$ thẻ.",
+                    "explanation": "Mẫu số $n = 12$."
+                  },
+                  {
+                    "step": "Các số nguyên tố từ $1$ đến $12$ là: $2; 3; 5; 7; 11$. Vậy có $5$ kết quả thuận lợi.",
+                    "explanation": "Đếm đúng $5$ thẻ mang số nguyên tố (cẩn thận không đếm nhầm số $1$ và số $9$)."
+                  },
+                  {
+                    "step": "Xác suất của biến cố $B$ là: $P(B) = \\frac{5}{12}$.",
+                    "explanation": "Phân số $\\frac{5}{12}$ đã tối giản."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_31_1",
+              "type": "multiple_choice",
+              "question": "Xác suất của một biến cố không thể bằng bao nhiêu?",
+              "options": [
+                "$1$",
+                "$0$",
+                "$0,5$",
+                "$-1$"
+              ],
+              "correct_index": 1,
+              "hint": "Biến cố không thể có $0\\%$ khả năng xảy ra.",
+              "explanation": "Biến cố không thể có xác suất bằng $0$, biến cố chắc chắn có xác suất bằng $1$.",
+              "mistake_diagnosis": {
+                "0": "$1$ là xác suất của biến cố CHẮC CHẮN, còn biến cố không thể phải bằng $0$.",
+                "2": "$0,5$ là xác suất của biến cố có khả năng xảy ra 50-50 (như tung đồng xu).",
+                "3": "Xác suất không bao giờ nhận giá trị âm!"
+              }
+            },
+            {
+              "q_id": "w_31_2",
+              "type": "multiple_choice",
+              "question": "Tung một đồng xu cân đối một lần. Xác suất để xuất hiện mặt ngửa là:",
+              "options": [
+                "$1$",
+                "$\\frac{1}{2}$",
+                "$\\frac{1}{3}$",
+                "$2$"
+              ],
+              "correct_index": 1,
+              "hint": "Đồng xu có $2$ mặt đồng khả năng (Sấp và Ngửa), mặt ngửa là $1$ trong $2$ mặt đó.",
+              "explanation": "Có $2$ kết quả đồng khả năng (Sấp, Ngửa) và $1$ kết quả thuận lợi (Ngửa) nên xác suất là $\\frac{1}{2}$.",
+              "mistake_diagnosis": {
+                "0": "Nếu xác suất bằng $1$ thì tung đồng xu lúc nào cũng ra mặt ngửa mất rồi!",
+                "2": "Đồng xu chỉ có $2$ mặt chứ không phải $3$ mặt con nhé.",
+                "3": "Xác suất không bao giờ lớn hơn $1$ (con bị chia ngược tử và mẫu rồi)."
+              }
+            },
+            {
+              "q_id": "w_31_3",
+              "type": "multiple_choice",
+              "question": "Gieo một con xúc xắc cân đối. Xác suất của biến cố *'Số chấm xuất hiện là số chẵn'* là:",
+              "options": [
+                "$\\frac{1}{6}$",
+                "$\\frac{1}{3}$",
+                "$\\frac{1}{2}$",
+                "$\\frac{2}{3}$"
+              ],
+              "correct_index": 2,
+              "hint": "Trên xúc xắc có các mặt chẵn là $2, 4, 6$ ($3$ mặt) trên tổng số $6$ mặt.",
+              "explanation": "Có $3$ kết quả thuận lợi ($2, 4, 6$) trên tổng số $6$ mặt $\\Rightarrow P = \\frac{3}{6} = \\frac{1}{2}$.",
+              "mistake_diagnosis": {
+                "0": "$\\frac{1}{6}$ chỉ là xác suất ra đúng $1$ mặt cụ thể thôi, ở đây có tới $3$ mặt chẵn ($2, 4, 6$).",
+                "1": "Con đếm thiếu mất $1$ mặt chẵn rồi ($2, 4, 6$ là $3$ mặt chứ không phải $2$ mặt).",
+                "3": "Con đếm thừa kết quả thuận lợi rồi."
+              }
+            },
+            {
+              "q_id": "w_31_4",
+              "type": "multiple_choice",
+              "question": "Trong một hộp có $3$ viên bi xanh và $7$ viên bi đỏ có cùng kích thước. Lấy ngẫu nhiên $1$ viên bi. Xác suất để lấy được viên bi **màu xanh** là:",
+              "options": [
+                "$\\frac{3}{7}$",
+                "$\\frac{7}{10}$",
+                "$\\frac{3}{10}$",
+                "$\\frac{1}{3}$"
+              ],
+              "correct_index": 2,
+              "hint": "Tổng số viên bi trong hộp là $3 + 7 = 10$ viên (đây là mẫu số!).",
+              "explanation": "Tổng số bi trong hộp là $3 + 7 = 10$ viên. Số bi xanh là $3$ viên nên xác suất là $\\frac{3}{10}$.",
+              "mistake_diagnosis": {
+                "0": "Sai lầm hay gặp nhất: Con lấy số bi xanh chia cho số bi đỏ ($\\frac{3}{7}$) mà quên cộng tổng số bi trong hộp ($3 + 7 = 10$) làm mẫu số!",
+                "1": "$\\frac{7}{10}$ là xác suất lấy được viên bi màu ĐỎ, đề bài hỏi màu XANH con nhé.",
+                "3": "Con nhầm tổng số bi là $9$ rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_31_1",
+              "source": "Bài 8.5 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Một hộp kín đựng $20$ tấm thẻ giống nhau được đánh số từ $1$ đến $20$. Rút ngẫu nhiên $1$ tấm thẻ. Tính xác suất của biến cố: *'Số ghi trên thẻ rút được là bội của $5$'*.",
+              "options": [
+                "$\\frac{1}{5}$",
+                "$\\frac{1}{4}$",
+                "$\\frac{3}{20}$",
+                "$\\frac{1}{20}$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Liệt kê các số từ $1$ đến $20$ chia hết cho $5$ (bội của $5$): $5; 10; 15; 20$.",
+                "Bước 2: Đếm có $4$ số thuận lợi trên tổng số $20$ thẻ $\\Rightarrow$ Tính $\\frac{4}{20}$ và rút gọn."
+              ],
+              "explanation": "Có $4$ thẻ ghi bội của $5$ là $5, 10, 15, 20$. Xác suất là $\\frac{4}{20} = \\frac{1}{5}$.",
+              "mistake_diagnosis": {
+                "1": "Con đếm thừa thành $5$ thẻ rồi ($\\frac{5}{20} = \\frac{1}{4}$). Từ $1$ đến $20$ chỉ có $4$ số chia hết cho $5$ thôi.",
+                "2": "Con đếm thiếu mất số $20$ nên chỉ còn $3$ thẻ ($\\frac{3}{20}$).",
+                "3": "$\\frac{1}{20}$ chỉ là xác suất rút trúng duy nhất thẻ số $5$, còn các thẻ $10, 15, 20$ cũng là bội của $5$ nữa."
+              }
+            },
+            {
+              "q_id": "tb_31_2",
+              "source": "Bài 8.7 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Chọn ngẫu nhiên một chữ cái trong từ **'VIETNAM'**. Tính xác suất để chữ cái được chọn là một nguyên âm (các nguyên âm trong tiếng Việt/Anh gồm: A, E, I, O, U).",
+              "options": [
+                "$\\frac{2}{7}$",
+                "$\\frac{3}{7}$",
+                "$\\frac{4}{7}$",
+                "$\\frac{1}{7}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Đếm tổng số chữ cái của từ 'VIETNAM': V - I - E - T - N - A - M có $7$ chữ cái.",
+                "Bước 2: Tìm các nguyên âm có trong từ 'VIETNAM': I, E, A ($3$ chữ cái)."
+              ],
+              "explanation": "Từ 'VIETNAM' có $7$ chữ cái, trong đó có $3$ nguyên âm là I, E, A. Vậy xác suất chọn được nguyên âm là $\\frac{3}{7}$.",
+              "mistake_diagnosis": {
+                "0": "Con đếm thiếu mất $1$ nguyên âm trong 3 chữ I, E, A rồi.",
+                "2": "$\\frac{4}{7}$ là xác suất chọn được PHỤ ÂM (V, T, N, M), đề bài hỏi NGUYÊN ÂM con nhé!",
+                "3": "Có tới $3$ nguyên âm chứ không phải $1$."
+              }
+            },
+            {
+              "q_id": "tb_31_3",
+              "source": "Bài 8.8 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Gieo một con xúc xắc 6 mặt cân đối. Tính xác suất của biến cố: *'Số chấm xuất hiện lớn hơn $4$'*.",
+              "options": [
+                "$\\frac{1}{2}$",
+                "$\\frac{1}{3}$",
+                "$\\frac{2}{3}$",
+                "$\\frac{1}{6}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Chú ý từ 'lớn hơn $4$' (KHÔNG tính số $4$!).",
+                "Bước 2: Các mặt lớn hơn $4$ là $5$ và $6$ ($2$ mặt). Tính $\\frac{2}{6}$ và rút gọn."
+              ],
+              "explanation": "Các mặt có số chấm lớn hơn $4$ là $5$ và $6$ ($2$ kết quả thuận lợi). Xác suất là $\\frac{2}{6} = \\frac{1}{3}$.",
+              "mistake_diagnosis": {
+                "0": "Con đếm cả mặt $4$ vào rồi ($4, 5, 6$ là $3$ mặt $\\Rightarrow \\frac{3}{6} = \\frac{1}{2}$). Đề bài yêu cầu 'lớn hơn $4$' nên không lấy số $4$!",
+                "2": "$\\frac{2}{3}$ là xác suất của biến cố 'nhỏ hơn hoặc bằng $4$' ($1, 2, 3, 4$).",
+                "3": "Con đếm thiếu mất $1$ mặt rồi (cả $5$ và $6$ đều lớn hơn $4$)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "chap_9",
+      "chapter_number": 9,
+      "chapter_title": "Chương IX: Quan hệ giữa các yếu tố trong một tam giác",
+      "lessons": [
+        {
+          "lesson_id": "c9_b32",
+          "lesson_number": 32,
+          "lesson_title": "Bài 32: Quan hệ giữa đường vuông góc và đường xiên",
+          "reward_sticker_id": "hero_32",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Khái niệm Đường vuông góc & Đường xiên",
+                "content": "Từ một điểm $A$ không nằm trên đường thẳng $d$:\\n• Kẻ đường thẳng vuông góc với $d$ tại $H$: Đoạn thẳng **$AH$** gọi là **đường vuông góc** kẻ từ $A$ đến $d$ (điểm $H$ gọi là chân đường vuông góc hay hình chiếu của $A$ trên $d$).\\n• Lấy điểm $B$ trên $d$ ($B \\neq H$): Đoạn thẳng **$AB$** gọi là **đường xiên** kẻ từ $A$ đến $d$.",
+                "svg_diagram": "<svg viewBox='0 0 420 155' xmlns='http://www.w3.org/2000/svg'><line x1='30' y1='120' x2='390' y2='120' stroke='#334155' stroke-width='2'/><text x='375' y='112' font-size='13' font-style='italic' fill='#334155'>d</text><circle cx='130' cy='30' r='3.5' fill='#0F172A'/><text x='125' y='20' font-size='13' font-weight='bold'>A</text><line x1='130' y1='30' x2='130' y2='120' stroke='#DC2626' stroke-width='2.5'/><rect x='130' y='108' width='12' height='12' fill='none' stroke='#DC2626' stroke-width='1.5'/><text x='124' y='140' font-size='13' font-weight='bold' fill='#DC2626'>H</text><text x='42' y='78' font-size='12' font-weight='bold' fill='#DC2626'>Đường vuông góc</text><line x1='130' y1='30' x2='280' y2='120' stroke='#2563EB' stroke-width='2.5'/><circle cx='280' cy='120' r='3.5' fill='#2563EB'/><text x='275' y='140' font-size='13' font-weight='bold' fill='#2563EB'>B</text><text x='215' y='70' font-size='12' font-weight='bold' fill='#2563EB'>Đường xiên (AB &gt; AH)</text></svg>",
+                "tip": "Hãy tưởng tượng điểm $A$ là một người đứng trên bờ muốn bơi ra sợi dây phao $d$: Bơi thẳng góc ($AH$) bao giờ cũng gần nhất, bơi chéo ($AB$) luôn xa hơn!"
+              },
+              {
+                "title": "2. Định lý vàng: Đường vuông góc ngắn hơn mọi đường xiên",
+                "content": "• **Định lý:** Trong các đường xiên và đường vuông góc kẻ từ một điểm ở ngoài một đường thẳng đến đường thẳng đó, **đường vuông góc là đường ngắn nhất** ($AH < AB$).\\n• **Khoảng cách từ một điểm đến một đường thẳng:** Chính là độ dài đường vuông góc $AH$ kẻ từ điểm đó đến đường thẳng.",
+                "tip": "Giải thích theo tam giác vuông: Trong tam giác $AHB$ vuông tại $H$, cạnh huyền $AB$ luôn là cạnh lớn nhất nên $AH < AB$!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_32_1",
+                "level": "Cơ bản (So sánh độ dài)",
+                "problem": "Cho tam giác $ABC$ vuông tại $A$. Trên cạnh $AC$ lấy điểm $M$ nằm giữa $A$ và $C$. So sánh độ dài hai đoạn thẳng $AB$ và $BM$.",
+                "thinking_hint": "Xác định xem $AB$ và $BM$ là đường vuông góc hay đường xiên kẻ từ điểm $B$ đến đường thẳng $AC$.",
+                "steps": [
+                  {
+                    "step": "Vì tam giác $ABC$ vuông tại $A$ nên $BA \\perp AC$ tại $A$.",
+                    "explanation": "Do đó $BA$ là đường vuông góc kẻ từ $B$ đến đường thẳng $AC$."
+                  },
+                  {
+                    "step": "Điểm $M$ nằm trên $AC$ và khác $A$ nên $BM$ là đường xiên kẻ từ $B$ đến $AC$.",
+                    "explanation": "Xác định đúng vai trò đường vuông góc và đường xiên."
+                  },
+                  {
+                    "step": "Theo định lý quan hệ giữa đường vuông góc và đường xiên, ta có: $AB < BM$.",
+                    "explanation": "Đường vuông góc luôn ngắn hơn mọi đường xiên."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_32_2",
+                "level": "Vận dụng thực tế (Bài toán bơi lội)",
+                "problem": "Bạn Nam đứng ở vị trí $A$ cách bờ sông thẳng $d$ một khoảng $AH = 15\\text{ m}$. Bạn Nam bơi theo đường thẳng từ $A$ đến một chiếc phao ở vị trí $B$ trên bờ sông ($B$ khác $H$). Hỏi quãng đường $AB$ bạn Nam bơi có thể bằng $12\\text{ m}$ được không? Vì sao?",
+                "thinking_hint": "So sánh độ dài đường vuông góc $AH$ với đường xiên $AB$.",
+                "steps": [
+                  {
+                    "step": "Ta có $AH = 15\\text{ m}$ là đường vuông góc, còn $AB$ là đường xiên kẻ từ $A$ đến đường thẳng $d$.",
+                    "explanation": "Vì $B$ khác $H$ nên $AB$ luôn là đường xiên."
+                  },
+                  {
+                    "step": "Suy ra $AB > AH = 15\\text{ m}$. Do đó quãng đường $AB$ không thể bằng $12\\text{ m}$ (vì $12 < 15$).",
+                    "explanation": "Đường xiên không bao giờ ngắn hơn đường vuông góc."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_32_1",
+              "type": "multiple_choice",
+              "question": "Từ một điểm $M$ nằm ngoài đường thẳng $d$, kẻ đường vuông góc $MH$ và đường xiên $MK$ ($K \\neq H$). Khẳng định nào sau đây đúng?",
+              "options": [
+                "$MH > MK$",
+                "$MH = MK$",
+                "$MH < MK$",
+                "$MH \\ge MK$"
+              ],
+              "correct_index": 2,
+              "hint": "Đường vuông góc luôn là đường ngắn nhất.",
+              "explanation": "Trong các đường xiên và đường vuông góc kẻ từ $M$ đến $d$, đường vuông góc $MH$ ngắn hơn đường xiên $MK$ ($MH < MK$).",
+              "mistake_diagnosis": {
+                "0": "Con bị ngược dấu rồi! Đường vuông góc $MH$ phải NGẮN hơn đường xiên $MK$.",
+                "1": "Đường vuông góc và đường xiên chỉ bằng nhau khi $K$ trùng với $H$ (trái với giả thiết $K \\neq H$).",
+                "3": "Đường vuông góc luôn nhỏ hơn hẳn đường xiên."
+              }
+            },
+            {
+              "q_id": "w_32_2",
+              "type": "multiple_choice",
+              "question": "Khoảng cách từ điểm $A$ đến đường thẳng $d$ được định nghĩa là:",
+              "options": [
+                "Độ dài một đường xiên bất kỳ kẻ từ $A$ đến $d$",
+                "Độ dài đường vuông góc kẻ từ $A$ đến $d$",
+                "Tổng độ dài đường vuông góc và đường xiên",
+                "Độ dài đoạn thẳng nối $A$ với một điểm bất kỳ trên $d$"
+              ],
+              "correct_index": 1,
+              "hint": "Khoảng cách ngắn nhất luôn đi theo phương vuông góc.",
+              "explanation": "Khoảng cách từ điểm $A$ đến đường thẳng $d$ là độ dài đường vuông góc kẻ từ $A$ đến $d$.",
+              "mistake_diagnosis": {
+                "0": "Có vô số đường xiên với độ dài khác nhau nên không dùng đường xiên để đo khoảng cách.",
+                "2": "Không cộng hai độ dài này với nhau con nhé.",
+                "3": "Điểm đó bắt buộc phải là chân đường vuông góc hạ từ $A$ xuống $d$."
+              }
+            },
+            {
+              "q_id": "w_32_3",
+              "type": "multiple_choice",
+              "question": "Cho tam giác $DEF$ vuông tại $D$. Cạnh nào sau đây là cạnh lớn nhất của tam giác $DEF$?",
+              "options": [
+                "Cạnh $DE$",
+                "Cạnh $DF$",
+                "Cạnh $EF$",
+                "Ba cạnh bằng nhau"
+              ],
+              "correct_index": 2,
+              "hint": "Cạnh đối diện với góc vuông $D$ đóng vai trò là đường xiên so với hai cạnh góc vuông.",
+              "explanation": "Trong tam giác $DEF$ vuông tại $D$, $DE$ là đường vuông góc, $EF$ là đường xiên kẻ từ $E$ đến $DF$ nên $EF > DE$. Tương tự $EF > DF$. Vậy $EF$ lớn nhất.",
+              "mistake_diagnosis": {
+                "0": "$DE$ là cạnh góc vuông (đường vuông góc) nên ngắn hơn cạnh huyền $EF$.",
+                "1": "$DF$ là cạnh góc vuông (đường vuông góc) nên ngắn hơn cạnh huyền $EF$.",
+                "3": "Tam giác vuông không bao giờ là tam giác đều (3 cạnh bằng nhau) vì góc đều bằng $60^\\circ \\neq 90^\\circ$."
+              }
+            },
+            {
+              "q_id": "w_32_4",
+              "type": "multiple_choice",
+              "question": "Cho điểm $O$ cách đường thẳng $xy$ một khoảng bằng $6\\text{ cm}$. Lấy điểm $A$ bất kỳ trên đường thẳng $xy$. Độ dài đoạn thẳng $OA$ thỏa mãn điều kiện nào?",
+              "options": [
+                "$OA < 6\\text{ cm}$",
+                "$OA = 6\\text{ cm}$",
+                "$OA \\ge 6\\text{ cm}$",
+                "$OA > 6\\text{ cm}$"
+              ],
+              "correct_index": 2,
+              "hint": "Điểm $A$ bất kỳ trên $xy$ có thể trùng với chân đường vuông góc $H$ (khi đó $OA = 6$) hoặc khác $H$ (khi đó $OA > 6$).",
+              "explanation": "Vì $A$ là điểm bất kỳ trên $xy$ (có thể trùng với chân đường vuông góc) nên $OA$ nhỏ nhất bằng $6\\text{ cm}$, tức là $OA \\ge 6\\text{ cm}$.",
+              "mistake_diagnosis": {
+                "0": "Không có điểm nào trên $xy$ cách $O$ một đoạn nhỏ hơn khoảng cách vuông góc $6\\text{ cm}$!",
+                "1": "Chỉ bằng $6\\text{ cm}$ khi $A$ trùng đúng vào chân đường vuông góc thôi.",
+                "3": "Con thiếu mất dấu bằng ($=$) trong trường hợp $A$ trùng với chân đường vuông góc rồi!"
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_32_1",
+              "source": "Bài 9.1 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho tam giác $ABC$ có góc $B$ tù ($\\widehat{B} > 90^\\circ$). So sánh độ dài hai cạnh $AB$ và $AC$.",
+              "options": [
+                "$AB > AC$",
+                "$AB < AC$",
+                "$AB = AC$",
+                "Không so sánh được"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Kẻ đường vuông góc $AH$ từ $A$ xuống đường thẳng $BC$ (vì $\\widehat{B}$ tù nên $H$ nằm ngoài đoạn $BC$, $B$ nằm giữa $H$ và $C$).",
+                "Bước 2: So sánh $AB$ với $AH$ (hay xét góc tù đối diện cạnh lớn nhất): Trong $\\triangle ABC$, góc $B$ là góc lớn nhất nên cạnh đối diện $AC$ lớn nhất $\\Rightarrow AB < AC$."
+              ],
+              "explanation": "Trong tam giác $ABC$ có $\\widehat{B} > 90^\\circ$ nên $\\widehat{B}$ là góc lớn nhất (vì tổng 3 góc bằng $180^\\circ$). Do đó cạnh đối diện với góc $B$ là $AC$ lớn hơn cạnh $AB$ ($AB < AC$).",
+              "mistake_diagnosis": {
+                "0": "Con ngược chiều rồi! Cạnh đối diện với góc tù ($AC$) luôn là cạnh lớn nhất trong tam giác.",
+                "2": "Nếu $AB = AC$ thì tam giác $ABC$ cân tại $A$, khi đó $\\widehat{B} = \\widehat{C} < 90^\\circ$ (không thể tù).",
+                "3": "Hoàn toàn so sánh được dựa vào quan hệ góc và cạnh đối diện / đường xiên."
+              }
+            },
+            {
+              "q_id": "tb_32_2",
+              "source": "Bài 9.3 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho tam giác $ABC$ vuông tại $A$. Lấy điểm $M$ nằm giữa $A$ và $B$, điểm $N$ nằm giữa $A$ và $C$. Khẳng định nào sau đây **ĐÚNG**?",
+              "options": [
+                "$MN > BC$",
+                "$MN < BC$",
+                "$MN = BC$",
+                "$MN > MC$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Xét điểm $M$ và đường thẳng $AC$: $MA$ vuông góc với $AC$, còn $MN$ và $MC$ là các đường xiên $\\Rightarrow MN < MC$.",
+                "Bước 2: Xét điểm $C$ và đường thẳng $AB$: $CA$ vuông góc với $AB$, còn $CM$ và $CB$ là các đường xiên $\\Rightarrow MC < BC$.",
+                "Bước 3: Bắc cầu: $MN < MC < BC \\Rightarrow MN < BC$."
+              ],
+              "explanation": "Ta có $MN < MC$ (vì $AN < AC$) và $MC < BC$ (vì $AM < AB$). Suy ra $MN < BC$.",
+              "mistake_diagnosis": {
+                "0": "Đoạn nối hai điểm nằm bên trong hai cạnh góc vuông luôn ngắn hơn cạnh huyền $BC$.",
+                "2": "Chỉ bằng nhau khi $M$ trùng $B$ và $N$ trùng $C$ thôi.",
+                "3": "Trong $\\triangle MAC$ vuông tại $A$, $MC$ là cạnh huyền lớn nhất nên $MN < MC$ mới đúng."
+              }
+            },
+            {
+              "q_id": "tb_32_3",
+              "source": "Bài 9.4 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Trong một bể bơi hình chữ nhật, hai bạn An và Bình cùng xuất phát từ điểm $A$ ở thành bể bên này để bơi sang thành bể đối diện song song với nó. An bơi thẳng góc sang điểm $H$, còn Bình bơi chéo sang điểm $K$ ($K \\neq H$). Biết cả hai bạn bơi với vận tốc bằng nhau, hỏi bạn nào chạm thành bể đối diện trước?",
+              "options": [
+                "Bạn An đến trước",
+                "Bạn Bình đến trước",
+                "Hai bạn đến cùng lúc",
+                "Không xác định được"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: $AH$ là đường vuông góc, còn $AK$ là đường xiên kẻ từ $A$ đến thành bể đối diện.",
+                "Bước 2: Vì đường vuông góc ngắn hơn đường xiên ($AH < AK$) và vận tốc bằng nhau nên ai bơi quãng đường ngắn hơn sẽ đến trước."
+              ],
+              "explanation": "Vì $AH$ là đường vuông góc và $AK$ là đường xiên nên $AH < AK$. Bơi cùng vận tốc trên quãng đường ngắn hơn nên bạn An sẽ đến trước.",
+              "mistake_diagnosis": {
+                "1": "Bạn Bình bơi theo đường xiên $AK$ dài hơn đường vuông góc $AH$ nên sẽ đến sau.",
+                "2": "Quãng đường khác nhau ($AH < AK$) mà vận tốc bằng nhau thì không thể đến cùng lúc.",
+                "3": "Hoàn toàn xác định được nhờ định lý đường vuông góc ngắn hơn đường xiên."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

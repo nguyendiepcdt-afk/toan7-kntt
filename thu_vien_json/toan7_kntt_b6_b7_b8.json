@@ -1,0 +1,720 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.2.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 6, 7, 8)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_07",
+      "name": "Root Warrior (Chiến Binh Căn Bậc Hai)",
+      "power": "Khai căn thần tốc & Trục xuất số vô tỉ",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 6 với điểm >= 80%",
+      "svg_color": "#0D9488"
+    },
+    {
+      "id": "hero_08",
+      "name": "Omega Real (Thủ Lĩnh Số Thực)",
+      "power": "Làm chủ trục số thực & Lá chắn giá trị tuyệt đối",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 7 với điểm >= 80%",
+      "svg_color": "#4F46E5"
+    },
+    {
+      "id": "hero_09",
+      "name": "Angle Striker (Xạ Thủ Góc Đối Đỉnh)",
+      "power": "Tia phân giác laser & Bắn hạ mọi góc kề bù",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 8 (Chương III) với điểm >= 80%",
+      "svg_color": "#E11D48"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_2",
+      "chapter_number": 2,
+      "chapter_title": "Chương II: Số thực",
+      "lessons": [
+        {
+          "lesson_id": "c2_b6",
+          "lesson_number": 6,
+          "lesson_title": "Bài 6: Số vô tỉ. Căn bậc hai số học",
+          "reward_sticker_id": "hero_07",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Số vô tỉ là gì? (Khác gì với số hữu tỉ?)",
+                "content": "• **Số vô tỉ** là những số viết được dưới dạng **số thập phân vô hạn KHÔNG tuần hoàn** (tức là phần thập phân kéo dài mãi mãi và không có chu kì nào lặp lại).\\n• Tập hợp các số vô tỉ được ký hiệu là $\\mathbb{I}$.\\n• Ví dụ kinh điển: Số $\\pi = 3,1415926535...$ (tỉ số giữa chu vi và đường kính đường tròn) hoặc $\\sqrt{2} = 1,41421356...$",
+                "tip": "Mẹo phân biệt: Hữu hạn ($0,5$) và Vô hạn tuần hoàn ($0,(3)$) là **Số hữu tỉ** ($\\mathbb{Q}$). Còn Vô hạn KHÔNG tuần hoàn mới là **Số vô tỉ** ($\\mathbb{I}$)."
+              },
+              {
+                "title": "2. Căn bậc hai số học (Phép toán ngược của bình phương)",
+                "content": "• **Định nghĩa:** Căn bậc hai số học của một số $a$ **không âm** ($a \\ge 0$), ký hiệu là $\\sqrt{a}$, là một số $x$ **không âm** ($x \\ge 0$) sao cho $x^2 = a$.\\n• Nói cách khác: Với $a \\ge 0$, $\\sqrt{a} = x \\Leftrightarrow \\begin{cases} x \\ge 0 \\\\ x^2 = a \\end{cases}$.\\n• Ví dụ: $\\sqrt{9} = 3$ (vì $3 \\ge 0$ và $3^2 = 9$).",
+                "tip": "Hai lưu ý sống còn:\\n1. Không có căn bậc hai của số âm (ví dụ $\\sqrt{-9}$ là SAI hoàn toàn).\\n2. Căn bậc hai số học luôn ra kết quả KHÔNG ÂM: $\\sqrt{9} = 3$ (KHÔNG viết $\\sqrt{9} = \\pm 3$!)."
+              },
+              {
+                "title": "3. Bảng bình phương thần tốc cần thuộc lòng",
+                "content": "Để tính căn bậc hai không cần máy tính, con hãy nhớ ngược từ bảng bình phương:\\n• $1^2 = 1 \\Rightarrow \\sqrt{1} = 1$ | $6^2 = 36 \\Rightarrow \\sqrt{36} = 6$ | $11^2 = 121 \\Rightarrow \\sqrt{121} = 11$\\n• $2^2 = 4 \\Rightarrow \\sqrt{4} = 2$ | $7^2 = 49 \\Rightarrow \\sqrt{49} = 7$ | $12^2 = 144 \\Rightarrow \\sqrt{144} = 12$\\n• $3^2 = 9 \\Rightarrow \\sqrt{9} = 3$ | $8^2 = 64 \\Rightarrow \\sqrt{64} = 8$ | $13^2 = 169 \\Rightarrow \\sqrt{169} = 13$\\n• $4^2 = 16 \\Rightarrow \\sqrt{16} = 4$ | $9^2 = 81 \\Rightarrow \\sqrt{81} = 9$ | $14^2 = 196 \\Rightarrow \\sqrt{196} = 14$\\n• $5^2 = 25 \\Rightarrow \\sqrt{25} = 5$ | $10^2 = 100 \\Rightarrow \\sqrt{100} = 10$ | $15^2 = 225 \\Rightarrow \\sqrt{225} = 15$",
+                "tip": "Với phân số hoặc số thập phân: $\\sqrt{\\frac{4}{9}} = \\frac{\\sqrt{4}}{\\sqrt{9}} = \\frac{2}{3}$; $\\sqrt{0,25} = 0,5$ (vì $0,5^2 = 0,25$)."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_6_1",
+                "level": "Cơ bản",
+                "problem": "Tính: $\\sqrt{64}$; $\\sqrt{0,09}$; $\\sqrt{\\frac{25}{16}}$ và $\\sqrt{(-5)^2}$.",
+                "thinking_hint": "Tìm số không âm mà bình phương lên bằng biểu thức bên trong dấu căn.",
+                "steps": [
+                  {
+                    "step": "$\\sqrt{64} = 8$",
+                    "explanation": "Vì $8 > 0$ và $8^2 = 64$."
+                  },
+                  {
+                    "step": "$\\sqrt{0,09} = 0,3$",
+                    "explanation": "Vì $0,3 > 0$ và $0,3^2 = 0,09$."
+                  },
+                  {
+                    "step": "$\\sqrt{\\frac{25}{16}} = \\frac{5}{4}$",
+                    "explanation": "Vì $\\frac{5}{4} > 0$ và $\\left(\\frac{5}{4}\\right)^2 = \\frac{25}{16}$."
+                  },
+                  {
+                    "step": "$\\sqrt{(-5)^2} = \\sqrt{25} = 5$",
+                    "explanation": "Cẩn thận: Tính $(-5)^2 = 25$ trước, sau đó lấy $\\sqrt{25} = 5$ (không ra $-5$ vì căn bậc hai số học luôn không âm)."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_6_2",
+                "level": "Vận dụng thực tế",
+                "problem": "Một mảnh vườn hình vuông có diện tích là $144\\text{ m}^2$. Tính độ dài cạnh và chu vi của mảnh vườn đó.",
+                "thinking_hint": "Diện tích hình vuông bằng cạnh bình phương ($S = a^2$), suy ra cạnh $a = \\sqrt{S}$.",
+                "steps": [
+                  {
+                    "step": "Độ dài cạnh mảnh vườn hình vuông là: $a = \\sqrt{144} = 12\\text{ (m)}$",
+                    "explanation": "Vì độ dài cạnh luôn dương và $12^2 = 144$."
+                  },
+                  {
+                    "step": "Chu vi mảnh vườn hình vuông là: $C = 12 \\cdot 4 = 48\\text{ (m)}$",
+                    "explanation": "Chu vi hình vuông bằng độ dài một cạnh nhân với $4$."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_6_1",
+              "type": "multiple_choice",
+              "question": "Trong các số sau, số nào là **số vô tỉ**?",
+              "options": [
+                "$0,25$",
+                "$-\\frac{3}{7}$",
+                "$0,(12)$",
+                "$\\sqrt{5}$"
+              ],
+              "correct_index": 3,
+              "hint": "Số vô tỉ là số thập phân vô hạn không tuần hoàn (thường là căn bậc hai của các số không chính phương).",
+              "explanation": "$\\sqrt{5} = 2,2360679...$ là số thập phân vô hạn không tuần hoàn nên là số vô tỉ.",
+              "mistake_diagnosis": {
+                "0": "$0,25 = \\frac{1}{4}$ là số thập phân hữu hạn nên là số hữu tỉ.",
+                "1": "$-\\frac{3}{7}$ viết được dưới dạng phân số nên là số hữu tỉ.",
+                "2": "$0,(12)$ là số thập phân vô hạn tuần hoàn (có chu kì $12$) nên là số hữu tỉ."
+              }
+            },
+            {
+              "q_id": "w_6_2",
+              "type": "multiple_choice",
+              "question": "Căn bậc hai số học của $81$ là:",
+              "options": [
+                "$9$ và $-9$",
+                "$9$",
+                "$-9$",
+                "$81^2$"
+              ],
+              "correct_index": 1,
+              "hint": "Căn bậc hai số học chỉ lấy giá trị KHÔNG ÂM.",
+              "explanation": "Căn bậc hai số học của $81$ là $\\sqrt{81} = 9$ (vì $9 \\ge 0$ và $9^2 = 81$).",
+              "mistake_diagnosis": {
+                "0": "Sai lầm rất hay gặp: Căn bậc hai số học luôn không âm nên chỉ lấy giá trị dương $9$, KHÔNG lấy $-9$.",
+                "2": "Căn bậc hai số học không bao giờ ra số âm.",
+                "3": "Con nhầm sang bình phương của $81$ rồi!"
+              }
+            },
+            {
+              "q_id": "w_6_3",
+              "type": "multiple_choice",
+              "question": "Giá trị của $\\sqrt{0,49}$ bằng:",
+              "options": [
+                "$0,07$",
+                "$0,7$",
+                "$7$",
+                "$0,245$"
+              ],
+              "correct_index": 1,
+              "hint": "Thử bình phương từng đáp án lên xem số nào nhân với chính nó ra $0,49$.",
+              "explanation": "Vì $0,7 > 0$ và $0,7 \\cdot 0,7 = 0,49$ nên $\\sqrt{0,49} = 0,7$.",
+              "mistake_diagnosis": {
+                "0": "Nếu lấy $0,07 \\cdot 0,07$ thì sẽ ra $0,0049$ (4 chữ số thập phân) cơ con nhé!",
+                "2": "$7^2 = 49$, lớn gấp $100$ lần $0,49$ rồi.",
+                "3": "Con đem $0,49$ chia cho $2$ là sai định nghĩa căn bậc hai rồi!"
+              }
+            },
+            {
+              "q_id": "w_6_4",
+              "type": "multiple_choice",
+              "question": "Tính giá trị biểu thức: $\\sqrt{25} + \\sqrt{16} - \\sqrt{9}$",
+              "options": [
+                "$\\sqrt{32}$",
+                "$6$",
+                "$12$",
+                "$4$"
+              ],
+              "correct_index": 1,
+              "hint": "Tính từng căn bậc hai một rồi mới cộng trừ kết quả với nhau.",
+              "explanation": "$\\sqrt{25} + \\sqrt{16} - \\sqrt{9} = 5 + 4 - 3 = 6$.",
+              "mistake_diagnosis": {
+                "0": "Cấm kỵ: Không được lấy các số bên trong dấu căn cộng trừ trực tiếp với nhau ($25 + 16 - 9 = 32$ là SAI!).",
+                "2": "Con tính nhầm thành $5 + 4 + 3 = 12$ (quên dấu trừ trước $\\sqrt{9}$).",
+                "3": "Con tính nhầm $5 + 4 - 3$ rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_6_1",
+              "source": "Bài 2.7 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Trong các phát biểu sau, phát biểu nào **SAI**?",
+              "options": [
+                "$\\sqrt{121} = 11$",
+                "$\\sqrt{(-7)^2} = 7$",
+                "$\\sqrt{-16} = -4$",
+                "$\\sqrt{0} = 0$"
+              ],
+              "correct_index": 2,
+              "step_hints": [
+                "Bước 1: Kiểm tra điều kiện của số nằm dưới dấu căn bậc hai số học ($a \\ge 0$).",
+                "Bước 2: Có số nào bình phương lên bằng $-16$ không?"
+              ],
+              "explanation": "Số âm không có căn bậc hai số học vì không có số thực nào bình phương lên bằng $-16$. Do đó $\\sqrt{-16} = -4$ là phát biểu SAI.",
+              "mistake_diagnosis": {
+                "0": "$11^2 = 121$ nên $\\sqrt{121} = 11$ là phát biểu ĐÚNG.",
+                "1": "$(-7)^2 = 49$ và $\\sqrt{49} = 7$ nên phát biểu này ĐÚNG.",
+                "3": "$0^2 = 0$ nên $\\sqrt{0} = 0$ là phát biểu ĐÚNG."
+              }
+            },
+            {
+              "q_id": "tb_6_2",
+              "source": "Bài 2.10 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm số không âm $x$, biết: $\\sqrt{x} = 13$",
+              "options": [
+                "$x = 26$",
+                "$x = 169$",
+                "$x = 13$",
+                "$x = 196$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Theo định nghĩa $\\sqrt{x} = 13$ nghĩa là $x = 13^2$.",
+                "Bước 2: Tính $13 \\cdot 13$."
+              ],
+              "explanation": "Vì $\\sqrt{x} = 13$ nên $x = 13^2 = 169$.",
+              "mistake_diagnosis": {
+                "0": "Con lấy $13 \\cdot 2 = 26$ là nhầm bình phương với nhân đôi rồi!",
+                "2": "Nếu $x = 13$ thì $\\sqrt{13} \\approx 3,6$, không bằng $13$.",
+                "3": "$196 = 14^2$, con nhớ nhầm bảng bình phương của $13$ và $14$ rồi."
+              }
+            },
+            {
+              "q_id": "tb_6_3",
+              "source": "Bài 2.11 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Sân nhà bác Hùng hình vuông có diện tích $81\\text{ m}^2$. Bác Hùng muốn mua gạch viền xung quanh mép sân (chu vi sân). Hỏi bác cần mua bao nhiêu mét gạch viền?",
+              "options": [
+                "$9\\text{ m}$",
+                "$18\\text{ m}$",
+                "$36\\text{ m}$",
+                "$40,5\\text{ m}$"
+              ],
+              "correct_index": 2,
+              "step_hints": [
+                "Bước 1: Tìm độ dài 1 cạnh của sân hình vuông: $a = \\sqrt{81}$.",
+                "Bước 2: Tính chu vi của sân hình vuông: $C = a \\cdot 4$."
+              ],
+              "explanation": "Cạnh sân hình vuông là $\\sqrt{81} = 9\\text{ (m)}$. Chu vi sân là $9 \\cdot 4 = 36\\text{ (m)}$.",
+              "mistake_diagnosis": {
+                "0": "$9\\text{ m}$ mới là độ dài 1 cạnh sân, đề bài hỏi viền xung quanh sân (tức là chu vi gồm 4 cạnh)!",
+                "1": "Con mới nhân với $2$ cạnh thôi, hình vuông có $4$ cạnh bằng nhau con nhé.",
+                "3": "Con đem diện tích $81$ chia cho $2$ là sai công thức hình vuông rồi."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c2_b7",
+          "lesson_number": 7,
+          "lesson_title": "Bài 7: Tập hợp các số thực",
+          "reward_sticker_id": "hero_08",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Số thực là gì? (Ngôi nhà chung lớn nhất lớp 7)",
+                "content": "• **Số hữu tỉ** ($\\mathbb{Q}$) và **số vô tỉ** ($\\mathbb{I}$) được gọi chung là **số thực**.\\n• Tập hợp các số thực được ký hiệu là $\\mathbb{R}$.\\n• Mối quan hệ bao hàm: $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$.",
+                "tip": "Mọi con số con từng học từ lớp 1 đến lớp 7 (số tự nhiên, số âm, phân số, số thập phân, căn bậc hai của số không âm, số $\\pi$) ĐỀU LÀ SỐ THỰC!"
+              },
+              {
+                "title": "2. Trục số thực & So sánh hai số thực",
+                "content": "• Mỗi số thực đều được biểu diễn bởi một điểm trên trục số. Ngược lại, mỗi điểm trên trục số đều biểu diễn một số thực (số thực lấp đầy trục số).\\n• **So sánh căn bậc hai:** Với hai số thực không âm $a$ và $b$: Nếu $a < b$ thì $\\sqrt{a} < \\sqrt{b}$.",
+                "svg_diagram": "<svg viewBox='0 0 420 90' xmlns='http://www.w3.org/2000/svg'><line x1='20' y1='45' x2='400' y2='45' stroke='#334155' stroke-width='2'/><polygon points='400,45 390,40 390,50' fill='#334155'/><line x1='150' y1='38' x2='150' y2='52' stroke='#0F172A' stroke-width='2'/><text x='146' y='70' font-size='13' fill='#0F172A'>0</text><line x1='70' y1='38' x2='70' y2='52' stroke='#0F172A' stroke-width='2'/><text x='63' y='70' font-size='13' fill='#0F172A'>-1</text><line x1='230' y1='38' x2='230' y2='52' stroke='#0F172A' stroke-width='2'/><text x='226' y='70' font-size='13' fill='#0F172A'>1</text><line x1='310' y1='38' x2='310' y2='52' stroke='#0F172A' stroke-width='2'/><text x='306' y='70' font-size='13' fill='#0F172A'>2</text><circle cx='263' cy='45' r='4.5' fill='#4F46E5'/><text x='253' y='26' font-size='13' font-weight='bold' fill='#4F46E5'>√2</text><circle cx='288' cy='45' r='4.5' fill='#E11D48'/><text x='278' y='26' font-size='13' font-weight='bold' fill='#E11D48'>√3</text></svg>",
+                "tip": "Muốn so sánh một số nguyên với một căn bậc hai (ví dụ so sánh $3$ và $\\sqrt{10}$), hãy biến số nguyên thành căn bậc hai: $3 = \\sqrt{9}$. Vì $9 < 10$ nên $\\sqrt{9} < \\sqrt{10}$, hay $3 < \\sqrt{10}$!"
+              },
+              {
+                "title": "3. Giá trị tuyệt đối của một số thực (Khoảng cách tới điểm 0)",
+                "content": "• Khoảng cách từ điểm $x$ đến điểm $0$ trên trục số gọi là **giá trị tuyệt đối** của số thực $x$, ký hiệu là $|x|$.\\n• **Công thức phá dấu giá trị tuyệt đối:**\\n  - Nếu $x > 0$ thì $|x| = x$ (giữ nguyên).\\n  - Nếu $x < 0$ thì $|x| = -x$ (bỏ dấu trừ đi để thành số dương).\\n  - Nếu $x = 0$ thì $|0| = 0$.",
+                "tip": "Giá trị tuyệt đối giống như 'cỗ máy lọc dấu âm': Bất kể số bên trong âm hay dương, bước ra khỏi hai vạch thẳng đứng $| \\cdot |$ đều trở thành số KHÔNG ÂM ($|x| \\ge 0$ với mọi $x$). Hai số đối nhau có giá trị tuyệt đối bằng nhau: $|-5| = |5| = 5$."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_7_1",
+                "level": "Cơ bản",
+                "problem": "Tìm giá trị tuyệt đối của các số thực sau: $|-3,5|$; $|\\frac{4}{7}|$; $|-\\sqrt{5}|$ và $|0|$.",
+                "thinking_hint": "Áp dụng quy tắc: Số dương và số $0$ thì giữ nguyên, số âm thì bỏ dấu trừ.",
+                "steps": [
+                  {
+                    "step": "$|-3,5| = 3,5$",
+                    "explanation": "Vì $-3,5 < 0$ nên giá trị tuyệt đối là số đối của nó ($3,5$)."
+                  },
+                  {
+                    "step": "$|\\frac{4}{7}| = \\frac{4}{7}$",
+                    "explanation": "Vì $\\frac{4}{7} > 0$ nên giữ nguyên."
+                  },
+                  {
+                    "step": "$|-\\sqrt{5}| = \\sqrt{5}$ và $|0| = 0$",
+                    "explanation": "Bỏ dấu trừ trước $\\sqrt{5}$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_7_2",
+                "level": "Trung bình (So sánh)",
+                "problem": "So sánh hai số thực: $4$ và $\\sqrt{15}$.",
+                "thinking_hint": "Đưa số $4$ vào trong dấu căn bằng cách bình phương nó lên ($4 = \\sqrt{16}$).",
+                "steps": [
+                  {
+                    "step": "Ta có $4 = \\sqrt{16}$",
+                    "explanation": "Viết số $4$ dưới dạng căn bậc hai số học."
+                  },
+                  {
+                    "step": "Vì $16 > 15$ nên $\\sqrt{16} > \\sqrt{15}$. Vậy $4 > \\sqrt{15}$.",
+                    "explanation": "Áp dụng tính chất: Với $a > b \\ge 0$ thì $\\sqrt{a} > \\sqrt{b}$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_7_3",
+                "level": "Vận dụng (Tìm x chứa dấu giá trị tuyệt đối)",
+                "problem": "Tìm $x$, biết: $|x| = 2,5$.",
+                "thinking_hint": "Trên trục số, có bao nhiêu điểm cách điểm $0$ một khoảng bằng $2,5$ đơn vị?",
+                "steps": [
+                  {
+                    "step": "Vì $|2,5| = 2,5$ và $|-2,5| = 2,5$ nên có 2 giá trị thỏa mãn.",
+                    "explanation": "Cả hai điểm $2,5$ (bên phải $0$) và $-2,5$ (bên trái $0$) đều cách $0$ một khoảng $2,5$."
+                  },
+                  {
+                    "step": "Vậy $x = 2,5$ hoặc $x = -2,5$.",
+                    "explanation": "Luôn nhớ xét đủ 2 trường hợp khi giải phương trình $|x| = a$ (với $a > 0$)."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_7_1",
+              "type": "multiple_choice",
+              "question": "Tập hợp các số thực được ký hiệu là chữ cái nào?",
+              "options": [
+                "$\\mathbb{Q}$",
+                "$\\mathbb{I}$",
+                "$\\mathbb{R}$",
+                "$\\mathbb{Z}$"
+              ],
+              "correct_index": 2,
+              "hint": "Chữ cái đầu tiên của từ tiếng Anh 'Real numbers' (Số thực).",
+              "explanation": "$\\mathbb{R}$ là tập hợp số thực (gồm cả số hữu tỉ $\\mathbb{Q}$ và số vô tỉ $\\mathbb{I}$).",
+              "mistake_diagnosis": {
+                "0": "$\\mathbb{Q}$ là tập hợp số hữu tỉ.",
+                "1": "$\\mathbb{I}$ là tập hợp số vô tỉ.",
+                "3": "$\\mathbb{Z}$ là tập hợp số nguyên."
+              }
+            },
+            {
+              "q_id": "w_7_2",
+              "type": "multiple_choice",
+              "question": "Giá trị của $|-7,2|$ bằng:",
+              "options": [
+                "$-7,2$",
+                "$7,2$",
+                "$\\frac{1}{7,2}$",
+                "$0$"
+              ],
+              "correct_index": 1,
+              "hint": "Giá trị tuyệt đối là khoảng cách nên luôn mang dấu DƯƠNG.",
+              "explanation": "Vì $-7,2 < 0$ nên $|-7,2| = -(-7,2) = 7,2$.",
+              "mistake_diagnosis": {
+                "0": "Giá trị tuyệt đối của một số khác $0$ luôn DƯƠNG, không bao giờ giữ dấu âm!",
+                "2": "Con nhầm sang số nghịch đảo rồi.",
+                "3": "Chỉ có $|0| = 0$ thôi con nhé."
+              }
+            },
+            {
+              "q_id": "w_7_3",
+              "type": "multiple_choice",
+              "question": "So sánh nào sau đây là **ĐÚNG**?",
+              "options": [
+                "$5 < \\sqrt{24}$",
+                "$5 > \\sqrt{24}$",
+                "$5 = \\sqrt{24}$",
+                "$-5 > -\\sqrt{24}$"
+              ],
+              "correct_index": 1,
+              "hint": "Đổi $5 = \\sqrt{25}$, sau đó so sánh $\\sqrt{25}$ và $\\sqrt{24}$.",
+              "explanation": "Ta có $5 = \\sqrt{25}$. Vì $25 > 24$ nên $\\sqrt{25} > \\sqrt{24}$, hay $5 > \\sqrt{24}$.",
+              "mistake_diagnosis": {
+                "0": "Con nhầm $5^2 = 10 < 24$ rồi! $5^2 = 25 > 24$ cơ.",
+                "2": "$5 = \\sqrt{25}$, không bằng $\\sqrt{24}$.",
+                "3": "Vì $5 > \\sqrt{24}$ nên khi thêm dấu trừ vào cả hai vế thì phải đổi chiều thành $-5 < -\\sqrt{24}$."
+              }
+            },
+            {
+              "q_id": "w_7_4",
+              "type": "multiple_choice",
+              "question": "Số đối của số thực $-\\sqrt{11}$ là:",
+              "options": [
+                "$\\frac{1}{\\sqrt{11}}$",
+                "$\\sqrt{11}$",
+                "$-11$",
+                "$11$"
+              ],
+              "correct_index": 1,
+              "hint": "Hai số đối nhau chỉ khác nhau về dấu ($+$ và $-$).",
+              "explanation": "Số đối của $-\\sqrt{11}$ là $\\sqrt{11}$ vì $(-\\sqrt{11}) + \\sqrt{11} = 0$.",
+              "mistake_diagnosis": {
+                "0": "Con nhầm 'Số đối' với 'Số nghịch đảo' rồi.",
+                "2": "Con tự ý làm mất dấu căn bậc hai rồi.",
+                "3": "Con vừa làm mất dấu căn vừa đổi dấu rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_7_1",
+              "source": "Bài 2.15 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Trong các khẳng định sau, khẳng định nào **ĐÚNG**?",
+              "options": [
+                "Mọi số thực đều là số vô tỉ",
+                "Mọi số vô tỉ đều là số thực",
+                "Mọi số thực đều là số hữu tỉ",
+                "Số $0$ không phải là số thực"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Nhớ sơ đồ: Tập số thực $\\mathbb{R}$ gồm hai phần là Số hữu tỉ $\\mathbb{Q}$ và Số vô tỉ $\\mathbb{I}$.",
+                "Bước 2: Như vậy tập $\\mathbb{I}$ nằm trọn bên trong tập $\\mathbb{R}$."
+              ],
+              "explanation": "Vì tập số thực bao gồm cả số hữu tỉ và số vô tỉ nên mọi số vô tỉ đều là số thực.",
+              "mistake_diagnosis": {
+                "0": "Sai vì số thực còn có cả số hữu tỉ (ví dụ số $2$ là số thực nhưng không phải số vô tỉ).",
+                "2": "Sai vì số thực còn có cả số vô tỉ (ví dụ $\\sqrt{2}$ là số thực nhưng không phải số hữu tỉ).",
+                "3": "Sai vì $0$ là số hữu tỉ nên $0$ cũng là số thực."
+              }
+            },
+            {
+              "q_id": "tb_7_2",
+              "source": "Bài 2.17 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm tất cả các số thực $x$ thỏa mãn: $|x| = \\sqrt{3}$",
+              "options": [
+                "$x = \\sqrt{3}$",
+                "$x = -\\sqrt{3}$",
+                "$x = \\sqrt{3}$ hoặc $x = -\\sqrt{3}$",
+                "Không có số thực $x$ nào"
+              ],
+              "correct_index": 2,
+              "step_hints": [
+                "Bước 1: Kiểm tra vế phải $\\sqrt{3} > 0$.",
+                "Bước 2: Với $a > 0$, phương trình $|x| = a$ luôn có 2 nghiệm đối nhau: $x = a$ hoặc $x = -a$."
+              ],
+              "explanation": "Vì $\\sqrt{3} > 0$ nên $|x| = \\sqrt{3} \\Rightarrow x = \\sqrt{3}$ hoặc $x = -\\sqrt{3}$.",
+              "mistake_diagnosis": {
+                "0": "Con bị thiếu mất nghiệm âm $x = -\\sqrt{3}$ rồi! Vì $|-\\sqrt{3}|$ cũng bằng $\\sqrt{3}$ nhé.",
+                "1": "Con bị thiếu mất nghiệm dương $x = \\sqrt{3}$ rồi.",
+                "3": "Chỉ vô nghiệm khi vế phải là số âm (ví dụ $|x| = -3$), còn $\\sqrt{3} > 0$ thì luôn có 2 nghiệm."
+              }
+            },
+            {
+              "q_id": "tb_7_3",
+              "source": "Bài 2.18 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính giá trị của biểu thức: $A = |-2,5| + \\sqrt{16} - |3,5|$",
+              "options": [
+                "$-2$",
+                "$3$",
+                "$10$",
+                "$2$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Phá từng dấu giá trị tuyệt đối và căn bậc hai: $|-2,5| = 2,5$; $\\sqrt{16} = 4$; $|3,5| = 3,5$.",
+                "Bước 2: Thực hiện phép tính $2,5 + 4 - 3,5$."
+              ],
+              "explanation": "$A = 2,5 + 4 - 3,5 = (2,5 - 3,5) + 4 = -1 + 4 = 3$.",
+              "mistake_diagnosis": {
+                "0": "Con quên đổi dấu $|-2,5|$ thành $+2,5$ nên tính thành $-2,5 + 4 - 3,5 = -2$.",
+                "2": "Con tính nhầm dấu trừ trước $|3,5|$ thành dấu cộng ($2,5 + 4 + 3,5 = 10$).",
+                "3": "Con tính nhầm $2,5 + 4 - 3,5$ rồi."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "chap_3",
+      "chapter_number": 3,
+      "chapter_title": "Chương III: Góc và đường thẳng song song",
+      "lessons": [
+        {
+          "lesson_id": "c3_b8",
+          "lesson_number": 8,
+          "lesson_title": "Bài 8: Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+          "reward_sticker_id": "hero_09",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Hai góc kề bù (Vừa chung cạnh, vừa thẳng hàng)",
+                "content": "• **Định nghĩa:** Hai góc có một cạnh chung và hai cạnh còn lại là hai tia đối nhau được gọi là **hai góc kề bù**.\\n• **Tính chất vàng:** Tổng số đo của hai góc kề bù luôn bằng **$180^\\circ$** ($\\widehat{xOy} + \\widehat{yOz} = 180^\\circ$).",
+                "tip": "Nhìn hình thấy một đường thẳng bị một tia cắt ngang tạo ra 2 góc đứng sát cạnh nhau $\\Rightarrow$ Cộng lại chắc chắn bằng $180^\\circ$!"
+              },
+              {
+                "title": "2. Hai góc đối đỉnh (Chữ X thần thánh)",
+                "content": "• **Định nghĩa:** Hai góc đối đỉnh là hai góc mà mỗi cạnh của góc này là tia đối của một cạnh của góc kia (tạo thành hình chữ X).\\n• **Tính chất vàng:** Hai góc đối đỉnh thì **BẰNG NHAU** ($\\widehat{O_1} = \\widehat{O_3}$ và $\\widehat{O_2} = \\widehat{O_4}$).",
+                "svg_diagram": "<svg viewBox='0 0 420 150' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='110' x2='200' y2='30' stroke='#334155' stroke-width='2'/><line x1='40' y1='30' x2='200' y2='110' stroke='#334155' stroke-width='2'/><circle cx='120' cy='70' r='3' fill='#0F172A'/><text x='115' y='92' font-size='12' font-weight='bold'>O</text><path d='M 95,58 A 28,28 0 0,0 95,82' fill='none' stroke='#E11D48' stroke-width='2'/><path d='M 145,58 A 28,28 0 0,1 145,82' fill='none' stroke='#E11D48' stroke-width='2'/><text x='62' y='74' font-size='12' font-weight='bold' fill='#E11D48'>O₁</text><text x='162' y='74' font-size='12' font-weight='bold' fill='#E11D48'>O₃</text><text x='55' y='138' font-size='12' fill='#334155'>Hai góc đối đỉnh: O₁ = O₃</text><line x1='240' y1='110' x2='400' y2='110' stroke='#334155' stroke-width='2'/><line x1='320' y1='110' x2='375' y2='35' stroke='#2563EB' stroke-width='2'/><path d='M 320,110 L 345,110 A 25,25 0 0,0 335,90 Z' fill='#DBEAFE' stroke='#2563EB' stroke-width='1.5'/><text x='314' y='128' font-size='12' font-weight='bold'>O</text><text x='352' y='103' font-size='11' font-weight='bold' fill='#2563EB'>Tia phân giác</text><text x='255' y='138' font-size='12' fill='#334155'>Hai góc kề bù: Tổng = 180°</text></svg>",
+                "tip": "Chỉ cần biết số đo 1 góc trong hình chữ X, con sẽ tính được ngay cả 3 góc còn lại nhờ kết hợp 'Đối đỉnh bằng nhau' và 'Kề bù tổng bằng $180^\\circ$'!"
+              },
+              {
+                "title": "3. Tia phân giác của một góc (Chia đôi chiếc bánh)",
+                "content": "• **Định nghĩa:** Tia nằm giữa hai cạnh của một góc và tạo với hai cạnh ấy hai góc bằng nhau được gọi là **tia phân giác** của góc đó.\\n• **Công thức tính nhanh:** Nếu tia $Oz$ là tia phân giác của góc $\\widehat{xOy}$ thì:\\n  $$\\widehat{xOz} = \\widehat{zOy} = \\frac{\\widehat{xOy}}{2}$$",
+                "tip": "Ngược lại: Nếu biết góc nhỏ $\\widehat{xOz} = 30^\\circ$ và $Oz$ là tia phân giác thì góc lớn $\\widehat{xOy} = 30^\\circ \\cdot 2 = 60^\\circ$."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_8_1",
+                "level": "Cơ bản (Kề bù)",
+                "problem": "Cho hai góc $\\widehat{xOy}$ và $\\widehat{yOz}$ kề bù. Biết $\\widehat{xOy} = 65^\\circ$. Tính số đo góc $\\widehat{yOz}$.",
+                "thinking_hint": "Hai góc kề bù có tổng bằng $180^\\circ$, lấy $180^\\circ$ trừ đi góc đã biết.",
+                "steps": [
+                  {
+                    "step": "Vì $\\widehat{xOy}$ và $\\widehat{yOz}$ là hai góc kề bù nên: $\\widehat{xOy} + \\widehat{yOz} = 180^\\circ$",
+                    "explanation": "Áp dụng tính chất hai góc kề bù."
+                  },
+                  {
+                    "step": "Thay $\\widehat{xOy} = 65^\\circ$, ta có: $65^\\circ + \\widehat{yOz} = 180^\\circ \\Rightarrow \\widehat{yOz} = 180^\\circ - 65^\\circ = 115^\\circ$.",
+                    "explanation": "Thực hiện phép trừ tìm số đo góc còn lại."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_8_2",
+                "level": "Trung bình (Tia phân giác)",
+                "problem": "Cho góc $\\widehat{mOn} = 84^\\circ$. Vẽ tia $Ot$ là tia phân giác của góc $\\widehat{mOn}$. Tính số đo góc $\\widehat{mOt}$.",
+                "thinking_hint": "Tia phân giác chia góc lớn thành hai góc nhỏ bằng nhau, mỗi góc bằng một nửa góc lớn.",
+                "steps": [
+                  {
+                    "step": "Vì tia $Ot$ là tia phân giác của $\\widehat{mOn}$ nên: $\\widehat{mOt} = \\widehat{tOn} = \\frac{\\widehat{mOn}}{2}$",
+                    "explanation": "Áp dụng tính chất tia phân giác của một góc."
+                  },
+                  {
+                    "step": "Thay $\\widehat{mOn} = 84^\\circ$, ta được: $\\widehat{mOt} = \\frac{84^\\circ}{2} = 42^\\circ$.",
+                    "explanation": "Chia đôi số đo góc ban đầu."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_8_3",
+                "level": "Vận dụng (Kết hợp đối đỉnh và kề bù)",
+                "problem": "Hai đường thẳng $AB$ và $CD$ cắt nhau tại $O$ tạo thành góc $\\widehat{AOC} = 50^\\circ$. Tính số đo góc $\\widehat{BOD}$ và góc $\\widehat{AOD}$.",
+                "thinking_hint": "Xác định xem góc nào đối đỉnh với $\\widehat{AOC}$ (bằng $50^\\circ$), góc nào kề bù với $\\widehat{AOC}$ (tổng bằng $180^\\circ$).",
+                "steps": [
+                  {
+                    "step": "Ta có $\\widehat{BOD} = \\widehat{AOC} = 50^\\circ$",
+                    "explanation": "Vì $\\widehat{BOD}$ và $\\widehat{AOC}$ là hai góc đối đỉnh."
+                  },
+                  {
+                    "step": "Vì $\\widehat{AOC}$ và $\\widehat{AOD}$ là hai góc kề bù nên: $\\widehat{AOC} + \\widehat{AOD} = 180^\\circ$",
+                    "explanation": "Hai tia $OC$ và $OD$ đối nhau (cùng nằm trên đường thẳng $CD$)."
+                  },
+                  {
+                    "step": "Suy ra $\\widehat{AOD} = 180^\\circ - 50^\\circ = 130^\\circ$.",
+                    "explanation": "Tính được số đo góc tù $\\widehat{AOD}$."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_8_1",
+              "type": "multiple_choice",
+              "question": "Tổng số đo của hai góc kề bù bằng bao nhiêu độ?",
+              "options": [
+                "$90^\\circ$",
+                "$180^\\circ$",
+                "$360^\\circ$",
+                "$120^\\circ$"
+              ],
+              "correct_index": 1,
+              "hint": "Hai cạnh ngoài của hai góc kề bù tạo thành một đường thẳng (góc bẹt).",
+              "explanation": "Hai góc kề bù có tổng số đo bằng $180^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "$90^\\circ$ là tổng của hai góc phụ nhau, còn kề bù là $180^\\circ$ con nhé.",
+                "2": "$360^\\circ$ là tổng của cả 4 góc xung quanh một điểm.",
+                "3": "Con nhớ nhầm số đo góc rồi."
+              }
+            },
+            {
+              "q_id": "w_8_2",
+              "type": "multiple_choice",
+              "question": "Cho hai góc đối đỉnh $\\widehat{O_1}$ và $\\widehat{O_2}$. Biết $\\widehat{O_1} = 72^\\circ$, số đo góc $\\widehat{O_2}$ là:",
+              "options": [
+                "$108^\\circ$",
+                "$18^\\circ$",
+                "$72^\\circ$",
+                "$144^\\circ$"
+              ],
+              "correct_index": 2,
+              "hint": "Hai góc đối đỉnh có tính chất gì về số đo?",
+              "explanation": "Hai góc đối đỉnh thì bằng nhau nên $\\widehat{O_2} = \\widehat{O_1} = 72^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "Con lấy $180^\\circ - 72^\\circ = 108^\\circ$ là tính góc kề bù mất rồi! Đề bài cho hai góc ĐỐI ĐỈNH thì chúng bằng nhau.",
+                "1": "Con lấy $90^\\circ - 72^\\circ = 18^\\circ$ là góc phụ nhau rồi.",
+                "3": "Con nhân đôi số đo góc là sai tính chất đối đỉnh."
+              }
+            },
+            {
+              "q_id": "w_8_3",
+              "type": "multiple_choice",
+              "question": "Tia $Oz$ là tia phân giác của góc $\\widehat{xOy}$. Biết $\\widehat{xOz} = 35^\\circ$, số đo của góc $\\widehat{xOy}$ bằng:",
+              "options": [
+                "$17,5^\\circ$",
+                "$70^\\circ$",
+                "$145^\\circ$",
+                "$55^\\circ$"
+              ],
+              "correct_index": 1,
+              "hint": "Cẩn thận: Đề bài cho góc NHỎ $\\widehat{xOz} = 35^\\circ$ và hỏi góc LỚN $\\widehat{xOy}$!",
+              "explanation": "Vì $Oz$ là tia phân giác của $\\widehat{xOy}$ nên $\\widehat{xOy} = 2 \\cdot \\widehat{xOz} = 2 \\cdot 35^\\circ = 70^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "Con đọc ngược đề rồi! Đề cho góc nhỏ $\\widehat{xOz} = 35^\\circ$ và hỏi góc lớn $\\widehat{xOy}$, nên phải NHÂN ĐÔI ($70^\\circ$) chứ không chia đôi!",
+                "2": "Con lấy $180^\\circ - 35^\\circ$ là nhầm sang góc kề bù rồi.",
+                "3": "Con lấy $90^\\circ - 35^\\circ$ là nhầm sang góc phụ nhau rồi."
+              }
+            },
+            {
+              "q_id": "w_8_4",
+              "type": "multiple_choice",
+              "question": "Hai góc có tổng số đo bằng $180^\\circ$ thì chắc chắn là hai góc kề bù. Khẳng định này Đúng hay Sai?",
+              "options": [
+                "Đúng",
+                "Sai (vì chúng còn phải có 1 cạnh chung và 2 cạnh còn lại là tia đối nhau)"
+              ],
+              "correct_index": 1,
+              "hint": "Hai góc rời nhau ở hai tờ giấy khác nhau vẫn có thể có tổng bằng $180^\\circ$ (ví dụ $100^\\circ + 80^\\circ$), nhưng chúng có 'kề' nhau không?",
+              "explanation": "Sai! Hai góc có tổng bằng $180^\\circ$ mới chỉ là hai góc BÙ NHAU. Muốn KỀ BÙ thì chúng phải đứng sát cạnh nhau (có 1 cạnh chung và 2 cạnh kia đối nhau).",
+              "mistake_diagnosis": {
+                "0": "Cẩn thận bẫy lý thuyết! Tổng bằng $180^\\circ$ mới chỉ là 'bù nhau', phải thêm điều kiện 'kề nhau' (chung đỉnh, chung 1 cạnh) mới thành 'kề bù'."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_8_1",
+              "source": "Bài 3.1 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho hai góc $\\widehat{xOy}$ và $\\widehat{yOz}$ kề bù. Biết $\\widehat{xOy} = 125^\\circ$. Tính số đo góc $\\widehat{yOz}$.",
+              "options": [
+                "$55^\\circ$",
+                "$65^\\circ$",
+                "$125^\\circ$",
+                "$35^\\circ$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Hai góc kề bù có tổng bằng $180^\\circ$: $\\widehat{xOy} + \\widehat{yOz} = 180^\\circ$.",
+                "Bước 2: Tính $180^\\circ - 125^\\circ$."
+              ],
+              "explanation": "$\\widehat{yOz} = 180^\\circ - \\widehat{xOy} = 180^\\circ - 125^\\circ = 55^\\circ$.",
+              "mistake_diagnosis": {
+                "1": "Con đặt tính trừ nhầm nhớ $1$ ở hàng chục rồi: $180 - 125 = 55$, không phải $65$!",
+                "2": "Con nhầm sang hai góc đối đỉnh (bằng nhau) rồi, đề cho hai góc kề bù nhé.",
+                "3": "Con tính nhầm phép trừ $180 - 125$ rồi."
+              }
+            },
+            {
+              "q_id": "tb_8_2",
+              "source": "Bài 3.4 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho góc bẹt $\\widehat{xOy}$. Vẽ tia $Oz$ sao cho $\\widehat{xOz} = 70^\\circ$. Gọi $Ot$ là tia phân giác của góc $\\widehat{zOy}$. Tính số đo góc $\\widehat{zOt}$.",
+              "options": [
+                "$35^\\circ$",
+                "$55^\\circ$",
+                "$110^\\circ$",
+                "$70^\\circ$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Vì $\\widehat{xOy}$ là góc bẹt ($180^\\circ$) nên $\\widehat{xOz}$ và $\\widehat{zOy}$ kề bù $\\Rightarrow \\widehat{zOy} = 180^\\circ - 70^\\circ = 110^\\circ$.",
+                "Bước 2: Vì $Ot$ là tia phân giác của $\\widehat{zOy}$ nên $\\widehat{zOt} = \\frac{\\widehat{zOy}}{2}$."
+              ],
+              "explanation": "Ta có $\\widehat{zOy} = 180^\\circ - 70^\\circ = 110^\\circ$. Vì $Ot$ là tia phân giác của $\\widehat{zOy}$ nên $\\widehat{zOt} = \\frac{110^\\circ}{2} = 55^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "Con lấy $70^\\circ : 2 = 35^\\circ$ là chia đôi nhầm góc $\\widehat{xOz}$ rồi! Đề bài bảo $Ot$ là phân giác của góc $\\widehat{zOy}$ cơ.",
+                "2": "$110^\\circ$ mới là số đo góc $\\widehat{zOy}$, con quên bước cuối chia đôi cho tia phân giác $Ot$ rồi!",
+                "3": "Con nhầm $\\widehat{zOt}$ bằng $\\widehat{xOz}$ rồi."
+              }
+            },
+            {
+              "q_id": "tb_8_3",
+              "source": "Bài 3.5 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Hai đường thẳng $MN$ và $PQ$ cắt nhau tại $O$ tạo thành góc $\\widehat{MOP} = 40^\\circ$. Vẽ tia phân giác $Ot$ của góc $\\widehat{NOQ}$. Tính số đo góc $\\widehat{NOt}$.",
+              "options": [
+                "$40^\\circ$",
+                "$20^\\circ$",
+                "$70^\\circ$",
+                "$140^\\circ$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Hai đường thẳng $MN$ và $PQ$ cắt nhau tại $O$ nên $\\widehat{NOQ}$ và $\\widehat{MOP}$ là hai góc đối đỉnh $\\Rightarrow \\widehat{NOQ} = 40^\\circ$.",
+                "Bước 2: Vì $Ot$ là tia phân giác của $\\widehat{NOQ}$ nên $\\widehat{NOt} = \\frac{\\widehat{NOQ}}{2}$."
+              ],
+              "explanation": "Vì $\\widehat{NOQ}$ đối đỉnh với $\\widehat{MOP}$ nên $\\widehat{NOQ} = 40^\\circ$. Tia $Ot$ là phân giác của $\\widehat{NOQ}$ nên $\\widehat{NOt} = \\frac{40^\\circ}{2} = 20^\\circ$.",
+              "mistake_diagnosis": {
+                "0": "$40^\\circ$ mới là số đo góc $\\widehat{NOQ}$, con quên chia đôi để tìm góc tạo bởi tia phân giác $Ot$ rồi!",
+                "2": "Con nhầm $\\widehat{NOQ}$ kề bù với $\\widehat{MOP}$ ($140^\\circ$) rồi chia đôi ra $70^\\circ$. Chú ý: $OM$ đối $ON$ và $OP$ đối $OQ$ nên $\\widehat{NOQ}$ ĐỐI ĐỈNH với $\\widehat{MOP}$!",
+                "3": "$140^\\circ$ là số đo góc kề bù $\\widehat{MOQ}$, không phải góc $\\widehat{NOt}$."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

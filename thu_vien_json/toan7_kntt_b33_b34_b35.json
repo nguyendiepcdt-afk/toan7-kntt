@@ -1,0 +1,582 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.5.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 33, 34, 35 - Chương IX)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_33",
+      "name": "Inequality Knight (Hiệp Sĩ Bất Đẳng Thức)",
+      "power": "Kiểm tra bộ ba cạnh tam giác trong 1 giây & Chặn đứng mọi cạnh sai quy luật",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 33 với điểm >= 80%",
+      "svg_color": "#2563EB"
+    },
+    {
+      "id": "hero_34",
+      "name": "Centroid Seeker (Thợ Săn Trọng Tâm)",
+      "power": "Tia laser chia tỉ lệ 2/3 & Giữ thăng bằng mọi tam giác",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 34 với điểm >= 80%",
+      "svg_color": "#059669"
+    },
+    {
+      "id": "hero_35",
+      "name": "Trinity Sage (Hiền Triết Đồng Quy)",
+      "power": "Triệu hồi Trực tâm, Tâm đường tròn nội tiếp & Ngoại tiếp",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 35 với điểm >= 80%",
+      "svg_color": "#7C3AED"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_9",
+      "chapter_number": 9,
+      "chapter_title": "Chương IX: Quan hệ giữa các yếu tố trong một tam giác",
+      "lessons": [
+        {
+          "lesson_id": "c9_b33",
+          "lesson_number": 33,
+          "lesson_title": "Bài 33: Quan hệ giữa ba cạnh của một tam giác",
+          "reward_sticker_id": "hero_33",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Bất đẳng thức tam giác (Điều kiện để 3 que tính ghép thành tam giác)",
+                "content": "• **Định lý:** Trong một tam giác, độ dài của một cạnh bất kỳ luôn **nhỏ hơn tổng** độ dài hai cạnh còn lại và **lớn hơn hiệu** độ dài hai cạnh còn lại.\\n• Với $\\triangle ABC$ có ba cạnh $a, b, c$: $|b - c| < a < b + c$.",
+                "tip": "Mẹo kiểm tra siêu tốc 3 đoạn thẳng có lập thành tam giác không (chỉ cần làm 1 phép cộng!): Lấy **2 cạnh ngắn nhất cộng lại**, nếu tổng đó **LỚN HƠN cạnh dài nhất** thì ghép được tam giác! Nếu nhỏ hơn hoặc bằng thì KHÔNG ghép được!"
+              },
+              {
+                "title": "2. Cách tìm độ dài cạnh thứ ba chưa biết của tam giác",
+                "content": "• Nếu biết hai cạnh có độ dài $b$ và $c$ ($b \\ge c$), thì độ dài cạnh còn lại $a$ phải nằm trong khoảng:\\n  $$b - c < a < b + c$$\\n  (Lớn hơn hiệu hai cạnh và nhỏ hơn tổng hai cạnh).",
+                "tip": "Ví dụ: Hai cạnh dài $5\\text{ cm}$ và $8\\text{ cm}$ thì cạnh thứ ba $x$ phải thỏa mãn: $8 - 5 < x < 8 + 5 \\Rightarrow 3 < x < 13$ (không được lấy dấu bằng $3$ hoặc $13$!)."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_33_1",
+                "level": "Cơ bản (Kiểm tra bộ ba đoạn thẳng)",
+                "problem": "Bộ ba đoạn thẳng nào sau đây có thể là độ dài ba cạnh của một tam giác?\\na) $3\\text{ cm}; 4\\text{ cm}; 8\\text{ cm}$\\nb) $5\\text{ cm}; 7\\text{ cm}; 10\\text{ cm}$",
+                "thinking_hint": "Dùng mẹo thần tốc: Cộng 2 cạnh nhỏ nhất rồi so sánh với cạnh lớn nhất.",
+                "steps": [
+                  {
+                    "step": "Câu a: Hai cạnh nhỏ nhất là $3\\text{ cm}$ và $4\\text{ cm}$. Ta có $3 + 4 = 7 < 8$.",
+                    "explanation": "Tổng hai cạnh nhỏ hơn cạnh lớn nhất nên bộ ba này KHÔNG thể lập thành một tam giác."
+                  },
+                  {
+                    "step": "Câu b: Hai cạnh nhỏ nhất là $5\\text{ cm}$ và $7\\text{ cm}$. Ta có $5 + 7 = 12 > 10$.",
+                    "explanation": "Tổng hai cạnh nhỏ lớn hơn cạnh lớn nhất nên bộ ba này LẬP ĐƯỢC thành một tam giác."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_33_2",
+                "level": "Vận dụng (Tam giác cân giấu cạnh)",
+                "problem": "Một tam giác cân có độ dài hai cạnh là $3\\text{ cm}$ và $7\\text{ cm}$. Tính chu vi của tam giác cân đó.",
+                "thinking_hint": "Tam giác cân có 2 cạnh bằng nhau, nên cạnh thứ ba chỉ có thể là $3\\text{ cm}$ hoặc $7\\text{ cm}$. Hãy dùng bất đẳng thức tam giác để loại trường hợp vô lý!",
+                "steps": [
+                  {
+                    "step": "Trường hợp 1: Cạnh bên bằng $3\\text{ cm}$ (ba cạnh là $3; 3; 7$). Kiểm tra: $3 + 3 = 6 < 7$ (Vô lý, loại!).",
+                    "explanation": "Không thỏa mãn bất đẳng thức tam giác."
+                  },
+                  {
+                    "step": "Trường hợp 2: Cạnh bên bằng $7\\text{ cm}$ (ba cạnh là $7; 7; 3$). Kiểm tra: $3 + 7 = 10 > 7$ (Thỏa mãn!).",
+                    "explanation": "Lập thành tam giác cân hợp lệ."
+                  },
+                  {
+                    "step": "Chu vi tam giác cân là: $7 + 7 + 3 = 17\\text{ (cm)}$.",
+                    "explanation": "Cộng độ dài cả 3 cạnh."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_33_1",
+              "type": "multiple_choice",
+              "question": "Bộ ba độ dài nào sau đây có thể là độ dài ba cạnh của một tam giác?",
+              "options": [
+                "$2\\text{ cm}; 3\\text{ cm}; 5\\text{ cm}$",
+                "$4\\text{ cm}; 5\\text{ cm}; 10\\text{ cm}$",
+                "$6\\text{ cm}; 8\\text{ cm}; 11\\text{ cm}$",
+                "$1\\text{ cm}; 2\\text{ cm}; 4\\text{ cm}$"
+              ],
+              "correct_index": 2,
+              "hint": "Cộng hai số nhỏ nhất rồi xem tổng có LỚN HƠN hẳn số lớn nhất không (không được bằng nhau!).",
+              "explanation": "Ta có $6 + 8 = 14 > 11$ nên bộ ba $6\\text{ cm}; 8\\text{ cm}; 11\\text{ cm}$ thỏa mãn bất đẳng thức tam giác.",
+              "mistake_diagnosis": {
+                "0": "Bẫy dấu bằng: $2 + 3 = 5$ (bằng cạnh thứ ba thì 3 điểm thẳng hàng, chưa tạo thành tam giác được!).",
+                "1": "$4 + 5 = 9 < 10$ nên không ghép thành tam giác được.",
+                "3": "$1 + 2 = 3 < 4$ nên không ghép thành tam giác được."
+              }
+            },
+            {
+              "q_id": "w_33_2",
+              "type": "multiple_choice",
+              "question": "Cho tam giác $ABC$ có $AB = 4\\text{ cm}$ và $BC = 9\\text{ cm}$. Độ dài cạnh $AC$ có thể nhận giá trị nào sau đây?",
+              "options": [
+                "$4\\text{ cm}$",
+                "$5\\text{ cm}$",
+                "$7\\text{ cm}$",
+                "$13\\text{ cm}$"
+              ],
+              "correct_index": 2,
+              "hint": "Áp dụng công thức: $9 - 4 < AC < 9 + 4 \\Rightarrow 5 < AC < 13$.",
+              "explanation": "Ta có $9 - 4 < AC < 9 + 4 \\Rightarrow 5 < AC < 13$. Trong các đáp án chỉ có $7\\text{ cm}$ nằm trong khoảng này.",
+              "mistake_diagnosis": {
+                "0": "$4\\text{ cm}$ nhỏ hơn hiệu $9 - 4 = 5\\text{ cm}$ nên không thỏa mãn ($4 + 4 = 8 < 9$).",
+                "1": "$5\\text{ cm}$ đúng bằng hiệu $9 - 4$, bị dính dấu bằng nên không tạo thành tam giác.",
+                "3": "$13\\text{ cm}$ đúng bằng tổng $9 + 4$, bị dính dấu bằng nên không tạo thành tam giác."
+              }
+            },
+            {
+              "q_id": "w_33_3",
+              "type": "multiple_choice",
+              "question": "Dựa vào bất đẳng thức tam giác, hãy cho biết trong tam giác $MNP$, bất đẳng thức nào sau đây **SAI**?",
+              "options": [
+                "$MN + NP > MP$",
+                "$MP - MN < NP$",
+                "$MN + MP < NP$",
+                "$NP - MP < MN$"
+              ],
+              "correct_index": 2,
+              "hint": "Tổng hai cạnh bất kỳ bao giờ cũng phải LỚN HƠN cạnh thứ ba.",
+              "explanation": "Tổng hai cạnh $MN + MP$ phải lớn hơn $NP$, do đó viết $MN + MP < NP$ là SAI.",
+              "mistake_diagnosis": {
+                "0": "Tổng hai cạnh lớn hơn cạnh thứ ba là bất đẳng thức ĐÚNG.",
+                "1": "Hiệu hai cạnh nhỏ hơn cạnh thứ ba là hệ quả ĐÚNG.",
+                "3": "Hiệu hai cạnh nhỏ hơn cạnh thứ ba là hệ quả ĐÚNG."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_33_1",
+              "source": "Bài 9.8 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Một tam giác cân có độ dài hai cạnh là $4\\text{ cm}$ và $9\\text{ cm}$. Chu vi của tam giác cân đó bằng:",
+              "options": [
+                "$17\\text{ cm}$",
+                "$22\\text{ cm}$",
+                "$17\\text{ cm}$ hoặc $22\\text{ cm}$",
+                "$13\\text{ cm}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Xét 2 khả năng của cạnh thứ ba: bằng $4\\text{ cm}$ hoặc bằng $9\\text{ cm}$.",
+                "Bước 2: Kiểm tra $4 + 4 = 8 < 9$ (loại trường hợp cạnh bên bằng $4\\text{ cm}$). Vậy cạnh bên bắt buộc bằng $9\\text{ cm}$."
+              ],
+              "explanation": "Vì $4 + 4 < 9$ nên cạnh còn lại không thể bằng $4\\text{ cm}$, mà phải bằng $9\\text{ cm}$. Chu vi tam giác là $9 + 9 + 4 = 22\\text{ (cm)}$.",
+              "mistake_diagnosis": {
+                "0": "Con chọn cạnh bên bằng $4\\text{ cm}$ thì ba cạnh là $4; 4; 9$, vi phạm bất đẳng thức tam giác ($4 + 4 < 9$) rồi!",
+                "2": "Con quên loại trường hợp vô lý $4; 4; 9$ nên nhận cả hai đáp số mất rồi.",
+                "3": "Con mới cộng có hai cạnh $4 + 9 = 13$ thôi."
+              }
+            },
+            {
+              "q_id": "tb_33_2",
+              "source": "Bài 9.10 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Ba thành phố $A, B, C$ không thẳng hàng. Biết khoảng cách $AB = 30\\text{ km}$ và $AC = 70\\text{ km}$. Nếu khoảng cách $BC$ là một số tròn chục (tính theo km) thì $BC$ có thể nhận bao nhiêu giá trị?",
+              "options": [
+                "$4$ giá trị",
+                "$5$ giá trị",
+                "$6$ giá trị",
+                "$7$ giá trị"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Áp dụng bất đẳng thức tam giác cho $\\triangle ABC$: $70 - 30 < BC < 70 + 30 \\Rightarrow 40 < BC < 100$.",
+                "Bước 2: Liệt kê các số tròn chục lớn hơn $40$ và nhỏ hơn $100$: $50; 60; 70; 80; 90$."
+              ],
+              "explanation": "Ta có $40 < BC < 100$. Vì $BC$ là số tròn chục nên $BC \\in \\{50; 60; 70; 80; 90\\}$, có tất cả $5$ giá trị.",
+              "mistake_diagnosis": {
+                "0": "Con đếm thiếu mất $1$ số tròn chục trong dãy $50, 60, 70, 80, 90$ rồi.",
+                "2": "Con đếm nhầm thêm một đầu mút ($40$ hoặc $100$) vào rồi (không được lấy dấu bằng).",
+                "3": "Con đếm cả hai đầu mút $40$ và $100$ vào rồi ($40, 50, 60, 70, 80, 90, 100$)."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c9_b34",
+          "lesson_number": 34,
+          "lesson_title": "Bài 34: Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+          "reward_sticker_id": "hero_34",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Đường trung tuyến & Trọng tâm của tam giác (Tỉ lệ vàng 2/3)",
+                "content": "• **Đường trung tuyến:** Là đoạn thẳng nối từ một đỉnh của tam giác đến **trung điểm của cạnh đối diện** (mỗi tam giác có $3$ đường trung tuyến).\\n• **Tính chất đồng quy:** Ba đường trung tuyến của một tam giác cùng đi qua một điểm (gọi là **trọng tâm** $G$ của tam giác).\\n• **Công thức tỉ lệ vàng:** Trọng tâm cách mỗi đỉnh một khoảng bằng **$\\frac{2}{3}$ độ dài đường trung tuyến** đi qua đỉnh ấy:\\n  $$\\frac{GA}{AM} = \\frac{GB}{BN} = \\frac{GC}{CP} = \\frac{2}{3}$$",
+                "svg_diagram": "<svg viewBox='0 0 420 165' xmlns='http://www.w3.org/2000/svg'><polygon points='110,20 30,140 190,140' fill='#F8FAFC' stroke='#334155' stroke-width='2'/><text x='105' y='14' font-size='12' font-weight='bold'>A</text><text x='18' y='148' font-size='12' font-weight='bold'>B</text><text x='194' y='148' font-size='12' font-weight='bold'>C</text><line x1='110' y1='20' x2='110' y2='140' stroke='#059669' stroke-width='2'/><line x1='30' y1='140' x2='150' y2='80' stroke='#059669' stroke-width='1.5' stroke-dasharray='4'/><line x1='190' y1='140' x2='70' y2='80' stroke='#059669' stroke-width='1.5' stroke-dasharray='4'/><circle cx='110' cy='100' r='4' fill='#DC2626'/><text x='116' y='98' font-size='12' font-weight='bold' fill='#DC2626'>G</text><text x='105' y='155' font-size='12' font-weight='bold' fill='#059669'>M</text><text x='220' y='45' font-size='12' font-weight='bold' fill='#0F172A'>Tỉ lệ trọng tâm G:</text><text x='220' y='68' font-size='12' fill='#059669'>• GA = (2/3) AM (2 phần)</text><text x='220' y='90' font-size='12' fill='#2563EB'>• GM = (1/3) AM (1 phần)</text><text x='220' y='112' font-size='12' fill='#DC2626'>• GA = 2 · GM</text></svg>",
+                "tip": "Chia đường trung tuyến $AM$ thành $3$ khúc bằng nhau: Từ đỉnh $A$ đến trọng tâm $G$ chiếm **$2$ khúc**, từ trọng tâm $G$ đến trung điểm $M$ chiếm **$1$ khúc**! (Ghi nhớ: $GA = 2 \\cdot GM$)."
+              },
+              {
+                "title": "2. Đường phân giác & Điểm đồng quy cách đều ba cạnh",
+                "content": "• **Đường phân giác của tam giác:** Trong $\\triangle ABC$, tia phân giác của góc $A$ cắt cạnh $BC$ tại $D$ thì đoạn thẳng $AD$ gọi là đường phân giác xuất phát từ đỉnh $A$.\\n• **Tính chất đồng quy:** Ba đường phân giác của một tam giác đồng quy tại một điểm $I$. Điểm $I$ này **cách đều ba cạnh** của tam giác (tức là $IH = IK = IL$, chính là tâm đường tròn nội tiếp tam giác).",
+                "tip": "Phân biệt rõ: Trọng tâm $G$ (giao 3 trung tuyến) chia tỉ lệ $\\frac{2}{3}$, còn giao điểm $I$ của 3 đường phân giác thì **cách đều 3 cạnh** của tam giác!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_34_1",
+                "level": "Cơ bản (Tính tỉ lệ trọng tâm)",
+                "problem": "Cho $\\triangle ABC$ có đường trung tuyến $AM = 12\\text{ cm}$ và trọng tâm $G$. Tính độ dài đoạn thẳng $AG$ và $GM$.",
+                "thinking_hint": "Chia $AM = 12\\text{ cm}$ làm $3$ phần bằng nhau: $AG$ lấy $2$ phần, $GM$ lấy $1$ phần.",
+                "steps": [
+                  {
+                    "step": "Vì $G$ là trọng tâm của $\\triangle ABC$ và $AM$ là đường trung tuyến nên: $AG = \\frac{2}{3} AM = \\frac{2}{3} \\cdot 12 = 8\\text{ (cm)}$.",
+                    "explanation": "Áp dụng công thức $AG = \\frac{2}{3} AM$."
+                  },
+                  {
+                    "step": "Độ dài đoạn $GM$ là: $GM = AM - AG = 12 - 8 = 4\\text{ (cm)}$ (hoặc $GM = \\frac{1}{3} AM = 4\\text{ cm}$).",
+                    "explanation": "Kiểm tra lại thấy $AG = 8\\text{ cm}$ gấp đôi $GM = 4\\text{ cm}$ (Chính xác!)."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_34_2",
+                "level": "Trung bình (Tính góc nhờ giao điểm 3 đường phân giác)",
+                "problem": "Cho $\\triangle ABC$ có $\\widehat{A} = 70^\\circ$. Hai đường phân giác của góc $B$ và góc $C$ cắt nhau tại $I$. Tính số đo góc $\\widehat{BIC}$.",
+                "thinking_hint": "Tìm tổng $\\widehat{B} + \\widehat{C}$ trước, sau đó chia đôi để tìm tổng hai góc nhỏ $\\widehat{IBC} + \\widehat{ICB}$.",
+                "steps": [
+                  {
+                    "step": "Trong $\\triangle ABC$, ta có: $\\widehat{B} + \\widehat{C} = 180^\\circ - \\widehat{A} = 180^\\circ - 70^\\circ = 110^\\circ$.",
+                    "explanation": "Áp dụng định lý tổng ba góc của một tam giác bằng $180^\\circ$."
+                  },
+                  {
+                    "step": "Vì $BI, CI$ là các tia phân giác nên: $\\widehat{IBC} + \\widehat{ICB} = \\frac{\\widehat{B}}{2} + \\frac{\\widehat{C}}{2} = \\frac{110^\\circ}{2} = 55^\\circ$.",
+                    "explanation": "Tính tổng hai góc đáy của tam giác nhỏ $IBC$."
+                  },
+                  {
+                    "step": "Trong $\\triangle IBC$, ta có: $\\widehat{BIC} = 180^\\circ - 55^\\circ = 125^\\circ$.",
+                    "explanation": "Tổng ba góc trong $\\triangle IBC$ bằng $180^\\circ$."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_34_1",
+              "type": "multiple_choice",
+              "question": "Giao điểm của ba đường trung tuyến trong một tam giác được gọi là gì?",
+              "options": [
+                "Trực tâm",
+                "Trọng tâm",
+                "Tâm đường tròn ngoại tiếp",
+                "Tâm đường tròn nội tiếp"
+              ],
+              "correct_index": 1,
+              "hint": "Điểm này là điểm đặt thăng bằng (trọng lực) của miếng bìa hình tam giác.",
+              "explanation": "Ba đường trung tuyến của một tam giác đồng quy tại một điểm gọi là **trọng tâm** của tam giác.",
+              "mistake_diagnosis": {
+                "0": "Trực tâm là giao điểm của ba đường CAO (sẽ học ở Bài 35).",
+                "2": "Tâm đường tròn ngoại tiếp là giao điểm của ba đường TRUNG TRỰC.",
+                "3": "Tâm đường tròn nội tiếp là giao điểm của ba đường PHÂN GIÁC."
+              }
+            },
+            {
+              "q_id": "w_34_2",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ có trọng tâm $G$, đường trung tuyến $BD = 15\\text{ cm}$. Độ dài đoạn thẳng $BG$ là:",
+              "options": [
+                "$5\\text{ cm}$",
+                "$7,5\\text{ cm}$",
+                "$10\\text{ cm}$",
+                "$12\\text{ cm}$"
+              ],
+              "correct_index": 2,
+              "hint": "$B$ là đỉnh, $G$ là trọng tâm nên $BG = \\frac{2}{3} BD$.",
+              "explanation": "$BG = \\frac{2}{3} \\cdot 15 = 10\\text{ (cm)}$.",
+              "mistake_diagnosis": {
+                "0": "$5\\text{ cm}$ là độ dài đoạn $GD$ (từ trọng tâm đến trung điểm), đề bài hỏi từ đỉnh $B$ đến trọng tâm $G$ ($BG$)!",
+                "1": "Con chia đôi $15 : 2 = 7,5$ là nhầm trọng tâm thành trung điểm rồi!",
+                "3": "Con tính nhầm phân số $\\frac{2}{3} \\cdot 15$ rồi."
+              }
+            },
+            {
+              "q_id": "w_34_3",
+              "type": "multiple_choice",
+              "question": "Cho $G$ là trọng tâm của $\\triangle MNP$ và $MK$ là đường trung tuyến. Tỉ số $\\frac{GK}{MK}$ bằng:",
+              "options": [
+                "$\\frac{2}{3}$",
+                "$\\frac{1}{3}$",
+                "$\\frac{1}{2}$",
+                "$2$"
+              ],
+              "correct_index": 1,
+              "hint": "Cẩn thận: $K$ là trung điểm cạnh đối diện (không phải đỉnh $M$), nên $GK$ chiếm $1$ phần trên tổng số $3$ phần của $MK$!",
+              "explanation": "Vì $GM = \\frac{2}{3} MK$ nên phần còn lại $GK = \\frac{1}{3} MK \\Rightarrow \\frac{GK}{MK} = \\frac{1}{3}$.",
+              "mistake_diagnosis": {
+                "0": "$\\frac{2}{3}$ là tỉ số của $\\frac{GM}{MK}$ (từ đỉnh $M$ đến $G$), còn từ $G$ đến trung điểm $K$ chỉ là $\\frac{1}{3}$ thôi!",
+                "2": "$\\frac{1}{2}$ là tỉ số của $\\frac{GK}{GM}$ (so với $GM$ chứ không phải cả đường $MK$).",
+                "3": "Đoạn nhỏ $GK$ không thể dài gấp đôi cả đường trung tuyến $MK$ được."
+              }
+            },
+            {
+              "q_id": "w_34_4",
+              "type": "multiple_choice",
+              "question": "Giao điểm của ba đường phân giác trong một tam giác có tính chất gì đặc biệt?",
+              "options": [
+                "Cách đều ba đỉnh của tam giác",
+                "Cách đều ba cạnh của tam giác",
+                "Nằm trên một cạnh của tam giác",
+                "Chia mỗi đường phân giác theo tỉ lệ $\\frac{2}{3}$"
+              ],
+              "correct_index": 1,
+              "hint": "Mỗi điểm nằm trên tia phân giác của một góc thì cách đều hai cạnh của góc đó.",
+              "explanation": "Giao điểm của ba đường phân giác trong một tam giác **cách đều ba cạnh** của tam giác đó.",
+              "mistake_diagnosis": {
+                "0": "Cách đều ba ĐỈNH là tính chất của giao điểm ba đường trung trực, còn phân giác thì cách đều ba CẠNH!",
+                "2": "Giao điểm ba đường phân giác luôn nằm bên trong tam giác.",
+                "3": "Tỉ lệ $\\frac{2}{3}$ là tính chất của trọng tâm (giao ba đường trung tuyến)."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_34_1",
+              "source": "Bài 9.15 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ có trọng tâm $G$, đường trung tuyến $AM$. Biết $GM = 3,5\\text{ cm}$. Tính độ dài đoạn thẳng $AG$ và đường trung tuyến $AM$.",
+              "options": [
+                "$AG = 7\\text{ cm}; AM = 10,5\\text{ cm}$",
+                "$AG = 1,75\\text{ cm}; AM = 5,25\\text{ cm}$",
+                "$AG = 7\\text{ cm}; AM = 14\\text{ cm}$",
+                "$AG = 10,5\\text{ cm}; AM = 14\\text{ cm}$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: $GM$ chiếm $1$ phần, $AG$ chiếm $2$ phần nên $AG = 2 \\cdot GM$.",
+                "Bước 2: Cả đường trung tuyến $AM = AG + GM$ (chiếm $3$ phần)."
+              ],
+              "explanation": "Ta có $AG = 2 \\cdot GM = 2 \\cdot 3,5 = 7\\text{ (cm)}$ và $AM = AG + GM = 7 + 3,5 = 10,5\\text{ (cm)}$.",
+              "mistake_diagnosis": {
+                "1": "Con chia đôi $GM$ thay vì nhân đôi $GM$ rồi ($AG$ dài gấp đôi $GM$).",
+                "2": "Con tính đúng $AG = 7\\text{ cm}$ nhưng lại nhân đôi $7$ ra $AM = 14\\text{ cm}$ thay vì lấy $7 + 3,5 = 10,5\\text{ cm}$!",
+                "3": "Con tính nhầm $AG = 3 \\cdot GM$ rồi."
+              }
+            },
+            {
+              "q_id": "tb_34_2",
+              "source": "Bài 9.17 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ có hai đường phân giác góc $B$ và góc $C$ cắt nhau tại $I$. Kẻ $IH \\perp BC$ ($H \\in BC$), biết $IH = 4\\text{ cm}$. Khoảng cách từ điểm $I$ đến cạnh $AB$ bằng bao nhiêu?",
+              "options": [
+                "$2\\text{ cm}$",
+                "$4\\text{ cm}$",
+                "$8\\text{ cm}$",
+                "Chưa đủ dữ kiện để tính"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Điểm $I$ là giao điểm hai đường phân giác nên $I$ cũng nằm trên đường phân giác thứ ba (đồng quy).",
+                "Bước 2: Áp dụng định lý: Giao điểm ba đường phân giác cách đều ba cạnh của tam giác."
+              ],
+              "explanation": "Vì $I$ là giao điểm của ba đường phân giác trong $\\triangle ABC$ nên $I$ cách đều ba cạnh $AB, BC, CA$. Do khoảng cách từ $I$ đến $BC$ là $IH = 4\\text{ cm}$ nên khoảng cách từ $I$ đến $AB$ cũng bằng $4\\text{ cm}$.",
+              "mistake_diagnosis": {
+                "0": "Khoảng cách từ $I$ đến ba cạnh là BẰNG NHAU, không phải chia đôi!",
+                "2": "Không nhân đôi độ dài $IH$ con nhé.",
+                "3": "Hoàn toàn đủ dữ kiện dựa vào định lý giao điểm ba đường phân giác cách đều ba cạnh."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c9_b35",
+          "lesson_number": 35,
+          "lesson_title": "Bài 35: Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+          "reward_sticker_id": "hero_35",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Ba đường trung trực & Tâm đường tròn ngoại tiếp (Cách đều 3 đỉnh)",
+                "content": "• **Đường trung trực của tam giác:** Là đường thẳng vuông góc với một cạnh của tam giác **tại trung điểm** của cạnh đó (không nhất thiết phải đi qua đỉnh đối diện!).\\n• **Tính chất đồng quy:** Ba đường trung trực của một tam giác đồng quy tại một điểm $O$. Điểm $O$ này **cách đều ba đỉnh** của tam giác ($OA = OB = OC$), gọi là **tâm đường tròn ngoại tiếp** tam giác.",
+                "tip": "Mẹo phân biệt CẠNH và ĐỈNH:\\n• **Phân giác** $\\rightarrow$ Cách đều **3 CẠNH** (Tâm nội tiếp).\\n• **Trung trực** $\\rightarrow$ Cách đều **3 ĐỈNH** (Tâm ngoại tiếp - Ví dụ bài toán tìm vị trí đặt giếng nước/trạm phát sóng cách đều 3 ngôi nhà $A, B, C$!)."
+              },
+              {
+                "title": "2. Ba đường cao & Trực tâm của tam giác",
+                "content": "• **Đường cao của tam giác:** Là đoạn thẳng kẻ từ một đỉnh và **vuông góc** với đường thẳng chứa cạnh đối diện.\\n• **Tính chất đồng quy:** Ba đường cao của một tam giác đồng quy tại một điểm $H$, gọi là **trực tâm** của tam giác.",
+                "tip": "Vị trí đặc biệt của trực tâm $H$:\\n• Tam giác nhọn: $H$ nằm **bên trong** tam giác.\\n• Tam giác vuông tại $A$: Trực tâm $H$ trùng ngay với **đỉnh góc vuông $A$**!\\n• Tam giác tù: $H$ nằm **bên ngoài** tam giác."
+              },
+              {
+                "title": "3. Bảng tổng kết 4 đường đồng quy trong tam giác (Cực quan trọng!)",
+                "content": "• **3 Trung tuyến** $\\rightarrow$ **Trọng tâm $G$** (Tỉ lệ $\\frac{2}{3}$ từ đỉnh).\\n• **3 Phân giác** $\\rightarrow$ **Tâm nội tiếp $I$** (Cách đều 3 cạnh).\\n• **3 Trung trực** $\\rightarrow$ **Tâm ngoại tiếp $O$** (Cách đều 3 đỉnh).\\n• **3 Đường cao** $\\rightarrow$ **Trực tâm $H$** (Vuông góc với các cạnh).",
+                "tip": "Trong **tam giác cân**, đường xuất phát từ đỉnh cân đồng thời là cả 4 đường (trung tuyến, phân giác, trung trực, đường cao). Trong **tam giác đều**, 4 điểm $G, I, O, H$ trùng khít làm một!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_35_1",
+                "level": "Cơ bản (Bài toán thực tế cách đều 3 đỉnh)",
+                "problem": "Ba ngôi trường nằm ở ba vị trí $A, B, C$ không thẳng hàng. Người ta muốn xây một thư viện dùng chung sao cho khoảng cách từ thư viện đến cả ba trường $A, B, C$ bằng nhau. Hỏi phải chọn vị trí thư viện ở điểm nào của $\\triangle ABC$?",
+                "thinking_hint": "Cần tìm điểm $O$ sao cho $OA = OB = OC$ (cách đều ba đỉnh của tam giác).",
+                "steps": [
+                  {
+                    "step": "Gọi $O$ là vị trí đặt thư viện, ta cần có $OA = OB = OC$.",
+                    "explanation": "Điểm $O$ cách đều ba đỉnh của $\\triangle ABC$."
+                  },
+                  {
+                    "step": "Theo tính chất đồng quy của ba đường trung trực, điểm $O$ chính là **giao điểm của ba đường trung trực** của $\\triangle ABC$ (tâm đường tròn ngoại tiếp $\\triangle ABC$).",
+                    "explanation": "Chỉ cần vẽ hai đường trung trực của hai cạnh bất kỳ cắt nhau tại đâu thì đó chính là vị trí $O$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_35_2",
+                "level": "Trung bình (Chứng minh vuông góc bằng trực tâm)",
+                "problem": "Cho $\\triangle ABC$ nhọn có hai đường cao $BD$ và $CE$ cắt nhau tại $H$. Tia $AH$ cắt cạnh $BC$ tại $K$. Tính số đo góc $\\widehat{AKC}$.",
+                "thinking_hint": "Xác định vai trò của điểm $H$ là giao điểm hai đường cao, suy ra đường thứ ba $AK$ cũng là đường cao.",
+                "steps": [
+                  {
+                    "step": "Trong $\\triangle ABC$, hai đường cao $BD$ và $CE$ cắt nhau tại $H$ nên $H$ là **trực tâm** của $\\triangle ABC$.",
+                    "explanation": "Giao điểm của hai đường cao chính là trực tâm của tam giác."
+                  },
+                  {
+                    "step": "Do đó đường thẳng $AH$ đi qua trực tâm $H$ cũng là đường cao thứ ba của $\\triangle ABC \\Rightarrow AK \\perp BC$ tại $K$.",
+                    "explanation": "Ba đường cao của tam giác đồng quy tại trực tâm."
+                  },
+                  {
+                    "step": "Vậy $\\widehat{AKC} = 90^\\circ$.",
+                    "explanation": "Tính chất hai đường thẳng vuông góc."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_35_1",
+              "type": "multiple_choice",
+              "question": "Giao điểm của ba đường trung trực trong một tam giác có tính chất nào sau đây?",
+              "options": [
+                "Cách đều ba cạnh của tam giác",
+                "Cách đều ba đỉnh của tam giác",
+                "Là trực tâm của tam giác",
+                "Chia mỗi đường trung trực theo tỉ lệ $\\frac{2}{3}$"
+              ],
+              "correct_index": 1,
+              "hint": "Đường trung trực của đoạn thẳng $AB$ là tập hợp các điểm cách đều hai đầu mút $A$ và $B$.",
+              "explanation": "Giao điểm của ba đường trung trực **cách đều ba đỉnh** của tam giác (là tâm đường tròn ngoại tiếp tam giác).",
+              "mistake_diagnosis": {
+                "0": "Cách đều ba CẠNH là tính chất của giao điểm ba đường phân giác, còn trung trực thì cách đều ba ĐỈNH!",
+                "2": "Trực tâm là giao điểm của ba đường CAO.",
+                "3": "Tỉ lệ $\\frac{2}{3}$ là của trọng tâm (giao ba đường trung tuyến)."
+              }
+            },
+            {
+              "q_id": "w_35_2",
+              "type": "multiple_choice",
+              "question": "Ba đường cao của một tam giác đồng quy tại một điểm được gọi là:",
+              "options": [
+                "Trọng tâm",
+                "Trực tâm",
+                "Tâm nội tiếp",
+                "Tâm ngoại tiếp"
+              ],
+              "correct_index": 1,
+              "hint": "Từ 'Trực' trong Hán Việt có nghĩa là thẳng đứng, vuông góc.",
+              "explanation": "Giao điểm của ba đường cao trong tam giác được gọi là **trực tâm**.",
+              "mistake_diagnosis": {
+                "0": "Trọng tâm là giao điểm ba đường trung tuyến.",
+                "2": "Tâm nội tiếp là giao điểm ba đường phân giác.",
+                "3": "Tâm ngoại tiếp là giao điểm ba đường trung trực."
+              }
+            },
+            {
+              "q_id": "w_35_3",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle MNP$ vuông tại $M$. Trực tâm của $\\triangle MNP$ nằm ở vị trí nào?",
+              "options": [
+                "Nằm bên trong tam giác",
+                "Nằm bên ngoài tam giác",
+                "Trùng với đỉnh $M$",
+                "Là trung điểm của cạnh huyền $NP$"
+              ],
+              "correct_index": 2,
+              "hint": "Trong tam giác vuông tại $M$, hai cạnh góc vuông $MN$ và $MP$ chính là hai đường cao xuất phát từ $N$ và $P$. Chúng cắt nhau ở đâu?",
+              "explanation": "Vì $NM \\perp MP$ và $PM \\perp MN$ nên hai đường cao kẻ từ $N$ và $P$ cắt nhau ngay tại đỉnh góc vuông $M$. Vậy trực tâm trùng với đỉnh $M$.",
+              "mistake_diagnosis": {
+                "0": "Trực tâm chỉ nằm bên trong khi tam giác nhọn (3 góc đều nhọn).",
+                "1": "Trực tâm chỉ nằm bên ngoài khi tam giác tù (có 1 góc lớn hơn $90^\\circ$).",
+                "3": "Trung điểm cạnh huyền $NP$ là tâm đường tròn ngoại tiếp (giao 3 đường trung trực) của tam giác vuông, không phải trực tâm!"
+              }
+            },
+            {
+              "q_id": "w_35_4",
+              "type": "multiple_choice",
+              "question": "Trong một tam giác đều, khẳng định nào sau đây **ĐÚNG**?",
+              "options": [
+                "Trọng tâm và trực tâm là hai điểm phân biệt",
+                "Trọng tâm, trực tâm, tâm đường tròn nội tiếp và tâm đường tròn ngoại tiếp trùng nhau tại một điểm",
+                "Chỉ có ba đường cao đồng quy, còn ba đường trung trực không đồng quy",
+                "Trực tâm nằm bên ngoài tam giác"
+              ],
+              "correct_index": 1,
+              "hint": "Tam giác đều cân tại cả ba đỉnh nên mọi đường đặc biệt xuất phát từ một đỉnh đều trùng nhau.",
+              "explanation": "Trong tam giác đều, bốn điểm đặc biệt (trọng tâm, trực tâm, tâm nội tiếp, tâm ngoại tiếp) trùng khít vào cùng một điểm.",
+              "mistake_diagnosis": {
+                "0": "Ở tam giác thường mới phân biệt, còn trong tam giác đều chúng trùng làm một.",
+                "2": "Trong mọi tam giác, cả 4 loại đường đều đồng quy tại từng điểm riêng.",
+                "3": "Tam giác đều có 3 góc bằng $60^\\circ$ (tam giác nhọn) nên trực tâm nằm bên trong tam giác."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_35_1",
+              "source": "Bài 9.21 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ có hai đường trung trực của cạnh $AB$ và cạnh $AC$ cắt nhau tại $O$. Biết $OA = 6\\text{ cm}$. Tính tổng độ dài $OB + OC$.",
+              "options": [
+                "$6\\text{ cm}$",
+                "$12\\text{ cm}$",
+                "$9\\text{ cm}$",
+                "$18\\text{ cm}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: $O$ là giao điểm ba đường trung trực của $\\triangle ABC$ nên $O$ cách đều ba đỉnh: $OA = OB = OC$.",
+                "Bước 2: Suy ra $OB = 6\\text{ cm}$ và $OC = 6\\text{ cm}$, sau đó tính tổng $OB + OC$."
+              ],
+              "explanation": "Vì $O$ là giao điểm ba đường trung trực của $\\triangle ABC$ nên $OA = OB = OC = 6\\text{ cm}$. Vậy $OB + OC = 6 + 6 = 12\\text{ (cm)}$.",
+              "mistake_diagnosis": {
+                "0": "$6\\text{ cm}$ mới là độ dài của riêng $OB$ (hoặc $OC$), đề bài hỏi tổng $OB + OC$ con nhé!",
+                "2": "Con tính nhầm độ dài đoạn thẳng rồi ($OB = OC = OA = 6\\text{ cm}$).",
+                "3": "$18\\text{ cm}$ là tổng của cả ba đoạn $OA + OB + OC$, đề chỉ hỏi $OB + OC$ thôi."
+              }
+            },
+            {
+              "q_id": "tb_35_2",
+              "source": "Bài 9.23 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho $\\triangle ABC$ cân tại $A$, đường trung tuyến $AM$. Gọi $G$ là trọng tâm và $H$ là trực tâm của $\\triangle ABC$. Khẳng định nào sau đây **ĐÚNG**?",
+              "options": [
+                "Ba điểm $A, G, H$ không thẳng hàng",
+                "Ba điểm $A, G, H$ cùng nằm trên đường thẳng $AM$",
+                "Điểm $G$ và điểm $H$ luôn trùng nhau",
+                "$AM$ không vuông góc với $BC$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Trong tam giác cân $ABC$ tại $A$, đường trung tuyến $AM$ xuất phát từ đỉnh cân đồng thời là đường cao.",
+                "Bước 2: Trọng tâm $G$ nằm trên trung tuyến $AM$; trực tâm $H$ nằm trên đường cao $AM$ $\\Rightarrow$ Cả $A, G, H$ đều nằm trên $AM$."
+              ],
+              "explanation": "Trong $\\triangle ABC$ cân tại $A$, đường trung tuyến $AM$ cũng là đường cao. Do đó trọng tâm $G$ và trực tâm $H$ đều thuộc đường thẳng $AM$ (tức $A, G, H$ thẳng hàng).",
+              "mistake_diagnosis": {
+                "0": "Vì trung tuyến $AM$ trùng với đường cao hạ từ $A$ nên $A, G, H$ thẳng hàng trên $AM$.",
+                "2": "$G$ và $H$ chỉ trùng nhau khi $\\triangle ABC$ là tam giác đều, còn tam giác cân thì chúng chỉ thẳng hàng trên $AM$ thôi.",
+                "3": "Trong tam giác cân, đường trung tuyến ứng với cạnh đáy luôn vuông góc với cạnh đáy ($AM \\perp BC$)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

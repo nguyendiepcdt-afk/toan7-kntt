@@ -1,0 +1,762 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.1.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 3, 4, 5)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_04",
+      "name": "Thor Power (Thần Sấm Lũy Thừa)",
+      "power": "Nhân chia lũy thừa cùng cơ số siêu tốc & Lũy thừa tầng",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 3 với điểm >= 80%",
+      "svg_color": "#D97706"
+    },
+    {
+      "id": "hero_05",
+      "name": "Flash Order (Tia Chớp Thứ Tự)",
+      "power": "Phá giải ngoặc lồng nhau & Chuyển vế không sai một dấu",
+      "rarity": "Epic",
+      "unlock_condition": "Hoàn thành Bài 4 với điểm >= 80%",
+      "svg_color": "#059669"
+    },
+    {
+      "id": "hero_06",
+      "name": "Infinity Decimal (Vệ Binh Vô Hạn)",
+      "power": "Biến hóa thập phân vô hạn tuần hoàn & Làm tròn chuẩn xác",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 5 (Chương II) với điểm >= 80%",
+      "svg_color": "#0891B2"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_1",
+      "chapter_number": 1,
+      "chapter_title": "Chương I: Số hữu tỉ",
+      "lessons": [
+        {
+          "lesson_id": "c1_b3",
+          "lesson_number": 3,
+          "lesson_title": "Bài 3: Lũy thừa với số mũ tự nhiên của một số hữu tỉ",
+          "reward_sticker_id": "hero_04",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Lũy thừa với số mũ tự nhiên là gì?",
+                "content": "Lũy thừa bậc $n$ của một số hữu tỉ $x$, ký hiệu $x^n$, là tích của $n$ thừa số $x$: $x^n = \\underbrace{x \\cdot x \\cdot \\dots \\cdot x}_{n \\text{ thừa số}}$ ($x \\in \\mathbb{Q}, n \\in \\mathbb{N}, n > 1$).\\n• Quy ước đặc biệt: $x^1 = x$ và $x^0 = 1$ (với $x \\neq 0$).\\n• Với phân số: $\\left(\\frac{a}{b}\\right)^n = \\frac{a^n}{b^n}$ ($b \\neq 0$).",
+                "tip": "Cẩn thận dấu âm! $(-2)^2 = (-2) \\cdot (-2) = 4$ (có ngoặc), còn $-2^2 = -(2 \\cdot 2) = -4$ (không ngoặc). Mũ chẵn của số âm ra DƯƠNG, mũ lẻ của số âm ra ÂM."
+              },
+              {
+                "title": "2. Nhân và Chia hai lũy thừa cùng cơ số",
+                "content": "• **Nhân cùng cơ số (Cộng mũ):** $x^m \\cdot x^n = x^{m+n}$\\n• **Chia cùng cơ số (Trừ mũ):** $x^m : x^n = x^{m-n}$ ($x \\neq 0, m \\ge n$).",
+                "tip": "Nhớ thần chú: 'Nhân thì CỘNG mũ, Chia thì TRỪ mũ, nhưng CƠ SỐ phải giữ nguyên không được nhân/chia cơ số!'"
+              },
+              {
+                "title": "3. Lũy thừa của lũy thừa (Mũ chồng mũ)",
+                "content": "• Công thức: $(x^m)^n = x^{m \\cdot n}$ (Giữ nguyên cơ số, **NHÂN** hai số mũ với nhau).",
+                "tip": "Đừng nhầm lẫn: $x^2 \\cdot x^3 = x^{2+3} = x^5$, còn $(x^2)^3 = x^{2 \\cdot 3} = x^6$."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_3_1",
+                "level": "Cơ bản",
+                "problem": "Tính giá trị các lũy thừa sau: $\\left(-\\frac{2}{3}\\right)^3$; $\\left(-\\frac{1}{2}\\right)^4$; $\\left(2026\\right)^0$.",
+                "thinking_hint": "Áp dụng công thức $\\left(\\frac{a}{b}\\right)^n = \\frac{a^n}{b^n}$ và chú ý quy tắc dấu với số mũ chẵn, mũ lẻ.",
+                "steps": [
+                  {
+                    "step": "$\\left(-\\frac{2}{3}\\right)^3 = \\frac{(-2)^3}{3^3} = \\frac{-8}{27}$",
+                    "explanation": "Số mũ $3$ là số lẻ nên lũy thừa của số âm vẫn mang dấu âm ($-$)."
+                  },
+                  {
+                    "step": "$\\left(-\\frac{1}{2}\\right)^4 = \\frac{(-1)^4}{2^4} = \\frac{1}{16}$",
+                    "explanation": "Số mũ $4$ là số chẵn nên lũy thừa của số âm biến thành dấu dương ($+$)."
+                  },
+                  {
+                    "step": "$(2026)^0 = 1$",
+                    "explanation": "Bất kỳ số hữu tỉ nào khác $0$ mũ $0$ lên đều bằng $1$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_3_2",
+                "level": "Trung bình",
+                "problem": "Viết kết quả phép tính dưới dạng một lũy thừa: $A = \\left(\\frac{3}{5}\\right)^7 : \\left(\\frac{3}{5}\\right)^3 \\cdot \\left(\\frac{3}{5}\\right)^2$",
+                "thinking_hint": "Thực hiện từ trái sang phải: Chia hai lũy thừa cùng cơ số trước, sau đó nhân.",
+                "steps": [
+                  {
+                    "step": "$A = \\left(\\frac{3}{5}\\right)^{7 - 3} \\cdot \\left(\\frac{3}{5}\\right)^2 = \\left(\\frac{3}{5}\\right)^4 \\cdot \\left(\\frac{3}{5}\\right)^2$",
+                    "explanation": "Chia hai lũy thừa cùng cơ số $\\frac{3}{5}$, ta giữ nguyên cơ số và lấy mũ $7 - 3 = 4$."
+                  },
+                  {
+                    "step": "$A = \\left(\\frac{3}{5}\\right)^{4 + 2} = \\left(\\frac{3}{5}\\right)^6$",
+                    "explanation": "Nhân hai lũy thừa cùng cơ số $\\frac{3}{5}$, ta giữ nguyên cơ số và lấy mũ $4 + 2 = 6$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_3_3",
+                "level": "Vận dụng (Rút gọn nhanh)",
+                "problem": "Tính nhanh: $B = \\frac{4^5 \\cdot 9^4}{2^9 \\cdot 3^8}$",
+                "thinking_hint": "Đưa các cơ số lớn ($4$ và $9$) về lũy thừa của cơ số nguyên tố nhỏ ($2$ và $3$).",
+                "steps": [
+                  {
+                    "step": "Ta có $4 = 2^2 \\Rightarrow 4^5 = (2^2)^5 = 2^{10}$ và $9 = 3^2 \\Rightarrow 9^4 = (3^2)^4 = 3^8$",
+                    "explanation": "Áp dụng công thức lũy thừa của lũy thừa $(x^m)^n = x^{m \\cdot n}$."
+                  },
+                  {
+                    "step": "$B = \\frac{2^{10} \\cdot 3^8}{2^9 \\cdot 3^8} = 2^{10-9} \\cdot 3^{8-8} = 2^1 \\cdot 3^0 = 2 \\cdot 1 = 2$",
+                    "explanation": "Chia các lũy thừa cùng cơ số trên tử và dưới mẫu cho nhau."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_3_1",
+              "type": "multiple_choice",
+              "question": "Kết quả của phép tính $\\left(-\\frac{1}{3}\\right)^3$ là:",
+              "options": [
+                "$-\\frac{1}{9}$",
+                "$\\frac{1}{27}$",
+                "$-\\frac{1}{27}$",
+                "$-\\frac{3}{3}$"
+              ],
+              "correct_index": 2,
+              "hint": "Lũy thừa bậc 3 nghĩa là nhân 3 lần số đó với nhau: $\\left(-\\frac{1}{3}\\right) \\cdot \\left(-\\frac{1}{3}\\right) \\cdot \\left(-\\frac{1}{3}\\right)$.",
+              "explanation": "$\\left(-\\frac{1}{3}\\right)^3 = \\frac{(-1)^3}{3^3} = \\frac{-1}{27} = -\\frac{1}{27}$.",
+              "mistake_diagnosis": {
+                "0": "Con tính nhầm $3^3 = 3 \\times 3 = 9$ rồi! $3^3$ phải là $3 \\times 3 \\times 3 = 27$.",
+                "1": "Số mũ $3$ là số lẻ nên kết quả của số âm phải mang dấu ÂM ($-$), không phải dương.",
+                "3": "Sai lầm kinh điển: Lũy thừa không phải là lấy tử và mẫu nhân với số mũ!"
+              }
+            },
+            {
+              "q_id": "w_3_2",
+              "type": "multiple_choice",
+              "question": "Viết tích $x^4 \\cdot x^3$ dưới dạng một lũy thừa ta được:",
+              "options": [
+                "$x^{12}$",
+                "$x^7$",
+                "$(2x)^7$",
+                "$x^1$"
+              ],
+              "correct_index": 1,
+              "hint": "Nhân hai lũy thừa cùng cơ số: Giữ nguyên cơ số và CỘNG hai số mũ.",
+              "explanation": "$x^4 \\cdot x^3 = x^{4+3} = x^7$.",
+              "mistake_diagnosis": {
+                "0": "Con đang nhầm quy tắc nhân hai lũy thừa (cộng mũ) với lũy thừa của lũy thừa (nhân mũ $4 \\times 3 = 12$).",
+                "2": "Khi nhân hai lũy thừa cùng cơ số, ta GIỮ NGUYÊN cơ số $x$, không nhân $x$ với $x$ thành $2x$.",
+                "3": "Con lấy $4 - 3 = 1$ là phép chia rồi, đây là phép nhân nên phải cộng mũ."
+              }
+            },
+            {
+              "q_id": "w_3_3",
+              "type": "multiple_choice",
+              "question": "Giá trị của biểu thức $\\left(\\frac{5}{7}\\right)^0 + (-2)^2$ bằng:",
+              "options": [
+                "$4$",
+                "$-3$",
+                "$5$",
+                "$\\frac{33}{7}$"
+              ],
+              "correct_index": 2,
+              "hint": "Nhớ lại quy ước $x^0 = 1$ (với $x \\neq 0$) và $(-2)^2 = (-2) \\cdot (-2)$.",
+              "explanation": "$\\left(\\frac{5}{7}\\right)^0 = 1$ và $(-2)^2 = 4$. Vậy $1 + 4 = 5$.",
+              "mistake_diagnosis": {
+                "0": "Con nhầm $\\left(\\frac{5}{7}\\right)^0 = 0$ rồi! Mọi số khác $0$ mũ $0$ đều bằng $1$.",
+                "1": "Con tính nhầm $(-2)^2 = -4$ rồi lấy $1 + (-4) = -3$. Chú ý số $-2$ nằm trong ngoặc mũ chẵn phải ra $+4$.",
+                "3": "Con nhầm $\\left(\\frac{5}{7}\\right)^0 = \\frac{5}{7}$ rồi."
+              }
+            },
+            {
+              "q_id": "w_3_4",
+              "type": "multiple_choice",
+              "question": "Biểu thức $\\left[\\left(\\frac{2}{3}\\right)^2\\right]^4$ viết gọn dưới dạng một lũy thừa là:",
+              "options": [
+                "$\\left(\\frac{2}{3}\\right)^6$",
+                "$\\left(\\frac{2}{3}\\right)^8$",
+                "$\\left(\\frac{2}{3}\\right)^{16}$",
+                "$\\left(\\frac{4}{6}\\right)^4$"
+              ],
+              "correct_index": 1,
+              "hint": "Lũy thừa của lũy thừa: $(x^m)^n = x^{m \\cdot n}$.",
+              "explanation": "$\\left[\\left(\\frac{2}{3}\\right)^2\\right]^4 = \\left(\\frac{2}{3}\\right)^{2 \\cdot 4} = \\left(\\frac{2}{3}\\right)^8$.",
+              "mistake_diagnosis": {
+                "0": "Con cộng hai số mũ ($2 + 4 = 6$) là nhầm sang phép nhân hai lũy thừa rồi. Mũ chồng mũ phải NHÂN hai số mũ!",
+                "2": "Con tính $2^4 = 16$ là sai công thức lũy thừa tầng rồi, chỉ cần lấy $2 \\times 4 = 8$ thôi.",
+                "3": "Con nhân số mũ $2$ vào tử và mẫu trước khi nhân mũ ngoài là bị lặp phép tính."
+              }
+            },
+            {
+              "q_id": "w_3_5",
+              "type": "multiple_choice",
+              "question": "Tìm số tự nhiên $n$ biết: $2^n = 32$.",
+              "options": [
+                "$n = 16$",
+                "$n = 4$",
+                "$n = 5$",
+                "$n = 6$"
+              ],
+              "correct_index": 2,
+              "hint": "Hãy đếm xem cần bao nhiêu số $2$ nhân với nhau để ra $32$: $2 \\cdot 2 \\cdot 2 \\dots$",
+              "explanation": "Ta có $2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32 \\Rightarrow 2^5 = 32$. Vậy $n = 5$.",
+              "mistake_diagnosis": {
+                "0": "Con lấy $32 : 2 = 16$ là nhầm sang phép nhân $2 \\cdot n = 32$ rồi!",
+                "1": "$2^4 = 16$, chưa tới $32$ con nhé.",
+                "3": "$2^6 = 64$, vượt quá $32$ rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_3_1",
+              "source": "Bài 1.19 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính giá trị của biểu thức: $\\left(-\\frac{1}{2}\\right)^5 : \\left(-\\frac{1}{2}\\right)^3$",
+              "options": [
+                "$-\\frac{1}{4}$",
+                "$\\frac{1}{4}$",
+                "$\\frac{1}{2}$",
+                "$-\\frac{1}{8}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Áp dụng quy tắc chia hai lũy thừa cùng cơ số $-\\frac{1}{2}$: lấy mũ $5 - 3 = 2$.",
+                "Bước 2: Tính $\\left(-\\frac{1}{2}\\right)^2$ (mũ chẵn của số âm ra dương)."
+              ],
+              "explanation": "$\\left(-\\frac{1}{2}\\right)^5 : \\left(-\\frac{1}{2}\\right)^3 = \\left(-\\frac{1}{2}\\right)^{5-3} = \\left(-\\frac{1}{2}\\right)^2 = \\frac{1}{4}$.",
+              "mistake_diagnosis": {
+                "0": "Con trừ mũ đúng ra mũ $2$, nhưng khi tính $\\left(-\\frac{1}{2}\\right)^2$ con lại quên đổi dấu âm thành dương (mũ chẵn luôn ra dương).",
+                "2": "Con quên bình phương mẫu số $2^2 = 4$ rồi.",
+                "3": "Con lấy $5 - 3 = 2$ nhầm thành mũ $3$ nên tính ra $-\\frac{1}{8}$."
+              }
+            },
+            {
+              "q_id": "tb_3_2",
+              "source": "Bài 1.21 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính giá trị biểu thức: $\\left(\\frac{2}{5}\\right)^4 \\cdot \\left(\\frac{5}{2}\\right)^4$",
+              "options": [
+                "$\\frac{16}{625}$",
+                "$1$",
+                "$\\frac{10}{10}$",
+                "$0$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Hai lũy thừa có cùng số mũ là $4$, ta gom chung vào một ngoặc: $\\left(\\frac{2}{5} \\cdot \\frac{5}{2}\\right)^4$.",
+                "Bước 2: Tính tích hai phân số nghịch đảo bên trong ngoặc trước, rồi mới mũ $4$."
+              ],
+              "explanation": "$\\left(\\frac{2}{5}\\right)^4 \\cdot \\left(\\frac{5}{2}\\right)^4 = \\left(\\frac{2}{5} \\cdot \\frac{5}{2}\\right)^4 = 1^4 = 1$.",
+              "mistake_diagnosis": {
+                "0": "Con mới tính mỗi $\\left(\\frac{2}{5}\\right)^4$ mà quên nhân với $\\left(\\frac{5}{2}\\right)^4$ rồi.",
+                "2": "Đúng là $\\frac{10}{10} = 1$, nhưng con cần chọn đáp án rút gọn tối giản nhất là $1$.",
+                "3": "$1^4 = 1 \\cdot 1 \\cdot 1 \\cdot 1 = 1$, không phải bằng $0$ con nhé."
+              }
+            },
+            {
+              "q_id": "tb_3_3",
+              "source": "Bài 1.23 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Rút gọn biểu thức: $P = \\frac{2^7 \\cdot 9^3}{6^5 \\cdot 2^2}$",
+              "options": [
+                "$3$",
+                "$\\frac{3}{2}$",
+                "$9$",
+                "$\\frac{1}{3}$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Đổi $9^3 = (3^2)^3 = 3^6$ và tách $6^5 = (2 \\cdot 3)^5 = 2^5 \\cdot 3^5$.",
+                "Bước 2: Gom lũy thừa cùng cơ số ở mẫu: $2^5 \\cdot 2^2 = 2^7$.",
+                "Bước 3: Rút gọn $\\frac{2^7 \\cdot 3^6}{2^7 \\cdot 3^5}$."
+              ],
+              "explanation": "$P = \\frac{2^7 \\cdot (3^2)^3}{(2 \\cdot 3)^5 \\cdot 2^2} = \\frac{2^7 \\cdot 3^6}{2^5 \\cdot 3^5 \\cdot 2^2} = \\frac{2^7 \\cdot 3^6}{2^7 \\cdot 3^5} = 3^{6-5} = 3$.",
+              "mistake_diagnosis": {
+                "1": "Con nhầm $6^5 = 2 \\cdot 3^5$ (quên mũ $5$ cho số $2$) nên dưới mẫu bị thiếu $2^4$.",
+                "2": "Con tính nhầm $9^3 = 3^7$ rồi rút gọn còn $3^2 = 9$. Nhớ $(3^2)^3 = 3^{2 \\cdot 3} = 3^6$ nhé!",
+                "3": "Con chia ngược số mũ của $3$ ($5 - 6$) rồi."
+              }
+            },
+            {
+              "q_id": "tb_3_4",
+              "source": "Bài 1.24 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm $x$, biết: $\\left(x - \\frac{1}{2}\\right)^2 = \\frac{1}{4}$",
+              "options": [
+                "$x = 1$",
+                "$x = 0$",
+                "$x = 1$ hoặc $x = 0$",
+                "$x = \\frac{3}{4}$"
+              ],
+              "correct_index": 2,
+              "step_hints": [
+                "Bước 1: Đưa $\\frac{1}{4}$ về dạng bình phương. Chú ý có HAI số bình phương lên bằng $\\frac{1}{4}$ là $\\frac{1}{2}$ và $-\\frac{1}{2}$!",
+                "Bước 2: Chia làm 2 trường hợp: $x - \\frac{1}{2} = \\frac{1}{2}$ hoặc $x - \\frac{1}{2} = -\\frac{1}{2}$."
+              ],
+              "explanation": "Vì $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ và $\\left(-\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ nên có 2 trường hợp:\\n• TH1: $x - \\frac{1}{2} = \\frac{1}{2} \\Rightarrow x = 1$.\\n• TH2: $x - \\frac{1}{2} = -\\frac{1}{2} \\Rightarrow x = 0$.",
+              "mistake_diagnosis": {
+                "0": "Con tìm đúng trường hợp dương nhưng bị thiếu mất trường hợp âm ($x - \\frac{1}{2} = -\\frac{1}{2} \\Rightarrow x = 0$). Mũ chẵn luôn có 2 giá trị đối nhau!",
+                "1": "Con tìm đúng trường hợp âm nhưng bị thiếu mất trường hợp dương ($x - \\frac{1}{2} = \\frac{1}{2} \\Rightarrow x = 1$).",
+                "3": "Con quên hạ bậc mũ $2$ của $\\frac{1}{4}$ mà đem $\\frac{1}{4} + \\frac{1}{2} = \\frac{3}{4}$ mất rồi."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c1_b4",
+          "lesson_number": 4,
+          "lesson_title": "Bài 4: Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+          "reward_sticker_id": "hero_05",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Thứ tự thực hiện phép tính (Không được làm bừa!)",
+                "content": "• **Biểu thức KHÔNG có dấu ngoặc:**\\n  1. Lũy thừa ($a^n$) làm đầu tiên.\\n  2. Nhân và Chia ($\\times, :$) làm tiếp theo (từ trái sang phải).\\n  3. Cộng và Trừ ($+, -$) làm cuối cùng (từ trái sang phải).\\n• **Biểu thức CÓ dấu ngoặc:** Tính trong ngoặc trước theo thứ tự: **Ngoặc tròn $( )$ $\\rightarrow$ Ngoặc vuông $[ ]$ $\\rightarrow$ Ngoặc nhọn $\\{ \\}$**.",
+                "tip": "Bẫy hay gặp nhất: Thấy phép cộng/trừ dễ tính ở đầu dòng nên làm trước phép nhân/chia phía sau (Ví dụ: $10 - 2 \\cdot 3$ phải tính $2 \\cdot 3 = 6$ trước, KHÔNG lấy $10 - 2 = 8$!)."
+              },
+              {
+                "title": "2. Quy tắc chuyển vế (Chìa khóa giải mọi bài Tìm x)",
+                "content": "• Khi chuyển một số hạng từ vế này sang vế kia của một đẳng thức, ta **BẮT BUỘC PHẢI ĐỔI DẤU** số hạng đó:\\n  - Dấu $+$ đổi thành dấu $-$\\n  - Dấu $-$ đổi thành dấu $+$\\n• Công thức tổng quát: $A + B = C \\Rightarrow A = C - B$ và $A - B = C \\Rightarrow A = C + B$.",
+                "tip": "Hãy tưởng tượng dấu '$=$' là một cây cầu thần kỳ: Bất kỳ số nào bước qua cầu sang bên kia đều phải thay đổi trang phục ($+$ thành $-$, $-$ thành $+$). Số nào ở yên tại chỗ thì giữ nguyên dấu!"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_4_1",
+                "level": "Cơ bản",
+                "problem": "Tính giá trị biểu thức: $A = \\frac{3}{4} + \\frac{1}{4} \\cdot \\left(-\\frac{2}{3}\\right)^2$",
+                "thinking_hint": "Tuân thủ nghiêm ngặt thứ tự: Lũy thừa $\\rightarrow$ Phép nhân $\\rightarrow$ Phép cộng. Tuyệt đối không lấy $\\frac{3}{4} + \\frac{1}{4}$ trước!",
+                "steps": [
+                  {
+                    "step": "$A = \\frac{3}{4} + \\frac{1}{4} \\cdot \\frac{4}{9}$",
+                    "explanation": "Tính lũy thừa trước: $\\left(-\\frac{2}{3}\\right)^2 = \\frac{4}{9}$."
+                  },
+                  {
+                    "step": "$A = \\frac{3}{4} + \\frac{1}{9}$",
+                    "explanation": "Thực hiện phép nhân: $\\frac{1}{4} \\cdot \\frac{4}{9} = \\frac{1}{9}$ (rút gọn số $4$)."
+                  },
+                  {
+                    "step": "$A = \\frac{27}{36} + \\frac{4}{36} = \\frac{31}{36}$",
+                    "explanation": "Quy đồng mẫu chung là $36$ rồi cộng hai tử số."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_4_2",
+                "level": "Trung bình (Ngoặc lồng nhau)",
+                "problem": "Tính: $B = 2 - \\left\\{ \\frac{1}{2} - \\left[ 1 - \\left(\\frac{1}{2} + \\frac{1}{4}\\right) \\right] \\right\\}$",
+                "thinking_hint": "Phá từ trong ra ngoài: Ngoặc tròn $()$ $\\rightarrow$ Ngoặc vuông $[]$ $\\rightarrow$ Ngoặc nhọn $\\{\\}$.",
+                "steps": [
+                  {
+                    "step": "Tính ngoặc tròn: $\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}$",
+                    "explanation": "Giải quyết lớp ngoặc trong cùng trước."
+                  },
+                  {
+                    "step": "Tính ngoặc vuông: $1 - \\frac{3}{4} = \\frac{1}{4}$",
+                    "explanation": "Thay kết quả ngoặc tròn vào ngoặc vuông."
+                  },
+                  {
+                    "step": "Tính ngoặc nhọn: $\\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$",
+                    "explanation": "Thay kết quả ngoặc vuông vào ngoặc nhọn."
+                  },
+                  {
+                    "step": "Tính phép trừ cuối: $B = 2 - \\frac{1}{4} = \\frac{8}{4} - \\frac{1}{4} = \\frac{7}{4}$",
+                    "explanation": "Hoàn thành phép tính ngoài cùng."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_4_3",
+                "level": "Vận dụng (Chuyển vế tìm x)",
+                "problem": "Tìm $x$, biết: $\\frac{3}{5} - x = -\\frac{2}{3}$",
+                "thinking_hint": "Vì $x$ đang mang dấu trừ ($-x$), mẹo hay nhất là chuyển $-x$ sang vế phải thành $+x$, và chuyển $-\\frac{2}{3}$ sang vế trái thành $+\\frac{2}{3}$.",
+                "steps": [
+                  {
+                    "step": "$\\frac{3}{5} + \\frac{2}{3} = x$",
+                    "explanation": "Chuyển $-x$ sang vế phải đổi thành $+x$; chuyển $-\\frac{2}{3}$ sang vế trái đổi thành $+\\frac{2}{3}$."
+                  },
+                  {
+                    "step": "$x = \\frac{9}{15} + \\frac{10}{15} = \\frac{19}{15}$",
+                    "explanation": "Quy đồng mẫu chung là $15$ và tính tổng."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_4_1",
+              "type": "multiple_choice",
+              "question": "Trong biểu thức không có dấu ngoặc chỉ gồm các phép tính: Cộng, Trừ, Nhân, Chia và Lũy thừa, thứ tự thực hiện đúng là:",
+              "options": [
+                "Cộng, Trừ $\\rightarrow$ Nhân, Chia $\\rightarrow$ Lũy thừa",
+                "Lũy thừa $\\rightarrow$ Nhân, Chia $\\rightarrow$ Cộng, Trừ",
+                "Nhân, Chia $\\rightarrow$ Lũy thừa $\\rightarrow$ Cộng, Trừ",
+                "Làm lần lượt từ trái sang phải cho mọi phép tính"
+              ],
+              "correct_index": 1,
+              "hint": "Phép tính có bậc cao nhất luôn được ưu tiên làm trước.",
+              "explanation": "Thứ tự chuẩn: Lũy thừa $\\rightarrow$ Nhân và Chia $\\rightarrow$ Cộng và Trừ.",
+              "mistake_diagnosis": {
+                "0": "Con xếp ngược hoàn toàn thứ tự ưu tiên rồi!",
+                "2": "Lũy thừa phải được tính trước khi thực hiện phép nhân và chia.",
+                "3": "Chỉ làm từ trái sang phải khi các phép tính ngang hàng nhau (chỉ có cộng/trừ hoặc chỉ có nhân/chia)."
+              }
+            },
+            {
+              "q_id": "w_4_2",
+              "type": "multiple_choice",
+              "question": "Giá trị của biểu thức $\\frac{5}{6} - \\frac{1}{6} \\cdot 3$ là:",
+              "options": [
+                "$2$",
+                "$\\frac{1}{3}$",
+                "$\\frac{4}{3}$",
+                "$\\frac{1}{2}$"
+              ],
+              "correct_index": 1,
+              "hint": "Cẩn thận bẫy! Phải thực hiện phép nhân $\\frac{1}{6} \\cdot 3$ trước phép trừ.",
+              "explanation": "$\\frac{5}{6} - \\frac{1}{6} \\cdot 3 = \\frac{5}{6} - \\frac{3}{6} = \\frac{2}{6} = \\frac{1}{3}$.",
+              "mistake_diagnosis": {
+                "0": "Con dính bẫy rồi! Con lấy $\\frac{5}{6} - \\frac{1}{6} = \\frac{4}{6}$ rồi mới nhân $3$ ra $2$. Phải nhân trước trừ sau!",
+                "2": "Con tính nhầm dấu trừ thành dấu cộng ($\\frac{5}{6} + \\frac{3}{6} = \\frac{8}{6} = \\frac{4}{3}$).",
+                "3": "Con rút gọn nhầm $\\frac{2}{6}$ thành $\\frac{1}{2}$ rồi ($\frac{2}{6} = \\frac{1}{3}$)."
+              }
+            },
+            {
+              "q_id": "w_4_3",
+              "type": "multiple_choice",
+              "question": "Cho đẳng thức $x + \\frac{3}{4} = -\\frac{1}{2}$. Khi chuyển $+\\frac{3}{4}$ sang vế phải, ta được:",
+              "options": [
+                "$x = -\\frac{1}{2} + \\frac{3}{4}$",
+                "$x = \\frac{1}{2} - \\frac{3}{4}$",
+                "$x = -\\frac{1}{2} - \\frac{3}{4}$",
+                "$x = \\frac{3}{4} - \\frac{1}{2}$"
+              ],
+              "correct_index": 2,
+              "hint": "Số nào chuyển vế thì đổi dấu, số nào đứng yên ở vế phải thì giữ nguyên dấu.",
+              "explanation": "$+\\frac{3}{4}$ chuyển từ trái sang phải đổi thành $-\\frac{3}{4}$. Số $-\\frac{1}{2}$ ở nguyên vế phải nên giữ nguyên dấu: $x = -\\frac{1}{2} - \\frac{3}{4}$.",
+              "mistake_diagnosis": {
+                "0": "Con chuyển $+\\frac{3}{4}$ sang vế phải mà quên đổi dấu thành $-\\frac{3}{4}$ rồi!",
+                "1": "Số $-\\frac{1}{2}$ đứng yên ở vế phải sao con lại đổi dấu nó thành $+\\frac{1}{2}$ thế?",
+                "3": "Con vừa quên đổi dấu $+\\frac{3}{4}$ vừa tự ý đổi dấu $-\\frac{1}{2}$ rồi."
+              }
+            },
+            {
+              "q_id": "w_4_4",
+              "type": "multiple_choice",
+              "question": "Thứ tự phá các loại dấu ngoặc trong một biểu thức là:",
+              "options": [
+                "$\\{ \\} \\rightarrow [ ] \\rightarrow ( )$",
+                "$[ ] \\rightarrow ( ) \\rightarrow \\{ \\}$",
+                "$( ) \\rightarrow [ ] \\rightarrow \\{ \\}$",
+                "$( ) \\rightarrow \\{ \\} \\rightarrow [ ]$"
+              ],
+              "correct_index": 2,
+              "hint": "Tính từ lớp ngoặc nhỏ nhất bên trong ra lớp ngoặc lớn nhất bên ngoài.",
+              "explanation": "Thứ tự chuẩn: Ngoặc tròn $( ) \\rightarrow$ Ngoặc vuông $[ ] \\rightarrow$ Ngoặc nhọn $\\{ \\}$.",
+              "mistake_diagnosis": {
+                "0": "Con đang xếp thứ tự từ ngoài vào trong rồi, phải tính từ trong ngoặc tròn ra ngoài nhé.",
+                "1": "Ngoặc tròn $( )$ luôn nằm trong cùng và được tính đầu tiên.",
+                "3": "Ngoặc nhọn $\\{ \\}$ là lớp áo giáp ngoài cùng nên tính sau cùng."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_4_1",
+              "source": "Bài 1.27 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính giá trị biểu thức: $M = \\frac{3}{5} + \\frac{2}{5} \\cdot \\left(-\\frac{3}{4}\\right)$",
+              "options": [
+                "$-\\frac{3}{4}$",
+                "$\\frac{3}{10}$",
+                "$\\frac{9}{10}$",
+                "$\\frac{3}{5}$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Tính phép nhân $\\frac{2}{5} \\cdot \\left(-\\frac{3}{4}\\right)$ trước.",
+                "Bước 2: Lấy $\\frac{3}{5}$ cộng với kết quả vừa tìm được."
+              ],
+              "explanation": "$M = \\frac{3}{5} + \\left(-\\frac{6}{20}\\right) = \\frac{3}{5} - \\frac{3}{10} = \\frac{6}{10} - \\frac{3}{10} = \\frac{3}{10}$.",
+              "mistake_diagnosis": {
+                "0": "Con dính bẫy cộng trước nhân sau: lấy $\\frac{3}{5} + \\frac{2}{5} = 1$ rồi nhân $-\\frac{3}{4}$. Sai thứ tự phép tính!",
+                "2": "Con nhân đúng nhưng lúc cộng lại quên dấu trừ của $-\\frac{3}{10}$ nên tính thành $\\frac{6}{10} + \\frac{3}{10} = \\frac{9}{10}$.",
+                "3": "Con tính sai phần nhân phân số rồi."
+              }
+            },
+            {
+              "q_id": "tb_4_2",
+              "source": "Bài 1.28 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm $x$, biết: $\\frac{3}{4} - \\left(x + \\frac{1}{2}\\right) = \\frac{1}{4}$",
+              "options": [
+                "$x = 0$",
+                "$x = \\frac{1}{2}$",
+                "$x = 1$",
+                "$x = -\\frac{1}{2}$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Coi cả ngoặc $\\left(x + \\frac{1}{2}\\right)$ là số trừ: $x + \\frac{1}{2} = \\frac{3}{4} - \\frac{1}{4}$.",
+                "Bước 2: Tính $\\frac{3}{4} - \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}$.",
+                "Bước 3: Suy ra $x + \\frac{1}{2} = \\frac{1}{2} \\Rightarrow x = 0$."
+              ],
+              "explanation": "$x + \\frac{1}{2} = \\frac{3}{4} - \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2} \\Rightarrow x = \\frac{1}{2} - \\frac{1}{2} = 0$.",
+              "mistake_diagnosis": {
+                "1": "Con mới tìm ra giá trị của cả ngoặc $x + \\frac{1}{2} = \\frac{1}{2}$ chứ chưa chuyển $+\\frac{1}{2}$ sang để tìm $x$.",
+                "2": "Khi bỏ ngoặc có dấu trừ đằng trước, con quên đổi dấu $+\\frac{1}{2}$ thành $-\\frac{1}{2}$ nên bị tính nhầm.",
+                "3": "Con tính nhầm $\\frac{3}{4} - \\frac{1}{4}$ rồi."
+              }
+            },
+            {
+              "q_id": "tb_4_3",
+              "source": "Bài 1.30 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tính hợp lý: $N = \\frac{4}{9} \\cdot \\frac{13}{3} - \\frac{4}{9} \\cdot \\frac{40}{3}$",
+              "options": [
+                "$-4$",
+                "$4$",
+                "$-\\frac{4}{3}$",
+                "$\\frac{108}{27}$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Đặt thừa số chung $\\frac{4}{9}$ ra ngoài ngoặc: $\\frac{4}{9} \\cdot \\left(\\frac{13}{3} - \\frac{40}{3}\\right)$.",
+                "Bước 2: Tính hiệu trong ngoặc: $\\frac{13 - 40}{3} = \\frac{-27}{3} = -9$.",
+                "Bước 3: Nhân $\\frac{4}{9} \\cdot (-9)$."
+              ],
+              "explanation": "$N = \\frac{4}{9} \\cdot \\left(\\frac{13}{3} - \\frac{40}{3}\\right) = \\frac{4}{9} \\cdot \\frac{-27}{3} = \\frac{4}{9} \\cdot (-9) = -4$.",
+              "mistake_diagnosis": {
+                "1": "Con tính $13 - 40 = +27$ là sai dấu rồi! Số bé trừ số lớn ($13 - 40$) phải ra số âm ($-27$).",
+                "2": "Con quên chia $-27$ cho $3$ ở mẫu số của phân số trong ngoặc rồi.",
+                "3": "Con nhân phá ra đúng giá trị nhưng chưa rút gọn và bị sai dấu âm."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "chap_2",
+      "chapter_number": 2,
+      "chapter_title": "Chương II: Số thực",
+      "lessons": [
+        {
+          "lesson_id": "c2_b5",
+          "lesson_number": 5,
+          "lesson_title": "Bài 5: Làm quen với số thập phân vô hạn tuần hoàn",
+          "reward_sticker_id": "hero_06",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Phân biệt Số thập phân hữu hạn & Vô hạn tuần hoàn",
+                "content": "Khi chia tử cho mẫu của một phân số tối giản, ta gặp 2 trường hợp:\\n• **Số thập phân hữu hạn:** Phép chia dừng lại sau một số bước (chia hết). Ví dụ: $\\frac{3}{4} = 0,75$; $\\frac{1}{8} = 0,125$.\\n• **Số thập phân vô hạn tuần hoàn:** Phép chia KHÔNG BAO GIỜ DỪNG LẠI, và có một nhóm chữ số lặp đi lặp lại mãi mãi. Nhóm chữ số lặp lại đó gọi là **chu kì** và được đặt trong dấu ngoặc đơn $( )$. Ví dụ: $\\frac{1}{3} = 0,3333... = 0,(3)$; $\\frac{5}{12} = 0,41666... = 0,41(6)$.",
+                "tip": "Mẹo nhận biết cực nhanh (không cần chia): Rút gọn phân số về tối giản. Nếu mẫu số chỉ chia hết cho $2$ và $5$ thì viết được dưới dạng **hữu hạn**. Nếu mẫu số có ước nguyên tố khác $2$ và $5$ (như $3, 7, 11...$) thì là **vô hạn tuần hoàn**!"
+              },
+              {
+                "title": "2. Làm tròn số thập phân căn cứ vào độ chính xác cho trước",
+                "content": "• **Quy tắc làm tròn cơ bản:** Xét chữ số ngay sau hàng làm tròn:\\n  - Nếu chữ số đó $< 5$ ($0, 1, 2, 3, 4$): Giữ nguyên chữ số hàng làm tròn, bỏ phần sau (hoặc thay bằng số $0$ nếu ở phần nguyên).\\n  - Nếu chữ số đó $\\ge 5$ ($5, 6, 7, 8, 9$): Cộng thêm $1$ vào chữ số hàng làm tròn.\\n• **Mẹo quy đổi 'Độ chính xác $d$' sang 'Hàng làm tròn':**\\n  - $d = 0,05$ (hàng phần trăm) $\\rightarrow$ Làm tròn đến **hàng phần mười** ($0,1$).\\n  - $d = 0,005$ (hàng phần nghìn) $\\rightarrow$ Làm tròn đến **hàng phần trăm** ($0,01$).\\n  - $d = 50$ (hàng chục) $\\rightarrow$ Làm tròn đến **hàng trăm** ($100$).",
+                "tip": "Thần chú nhớ ngay: 'Độ chính xác $d$ ở hàng nào, thì lùi sang TRÁI 1 hàng để làm tròn!'"
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_5_1",
+                "level": "Cơ bản",
+                "problem": "Viết các phân số sau dưới dạng số thập phân (dùng dấu ngoặc để chỉ rõ chu kì nếu có): $\\frac{7}{20}$ và $\\frac{5}{11}$.",
+                "thinking_hint": "Thực hiện phép chia tử cho mẫu. Quan sát xem phép chia có dừng lại không hay lặp lại số dư.",
+                "steps": [
+                  {
+                    "step": "$\\frac{7}{20} = 7 : 20 = 0,35$",
+                    "explanation": "Phép chia dừng lại (mẫu $20 = 2^2 \\cdot 5$ chỉ chứa ước $2$ và $5$), đây là số thập phân hữu hạn."
+                  },
+                  {
+                    "step": "$\\frac{5}{11} = 5 : 11 = 0,454545... = 0,(45)$",
+                    "explanation": "Cụm chữ số $45$ lặp lại vô tận nên chu kì là $45$, viết gọn trong ngoặc là $0,(45)$."
+                  }
+                ]
+              },
+              {
+                "example_id": "ex_5_2",
+                "level": "Trung bình (Làm tròn số)",
+                "problem": "Làm tròn số $12,3482$ với độ chính xác $d = 0,005$.",
+                "thinking_hint": "Xác định xem $d = 0,005$ ở hàng nào, sau đó lùi sang trái 1 hàng để tìm hàng làm tròn.",
+                "steps": [
+                  {
+                    "step": "Độ chính xác $d = 0,005$ ở hàng phần nghìn $\\Rightarrow$ Ta phải làm tròn đến **hàng phần trăm** (chữ số $4$).",
+                    "explanation": "Áp dụng quy tắc lùi sang trái 1 hàng từ hàng phần nghìn sang hàng phần trăm."
+                  },
+                  {
+                    "step": "Chữ số ngay sau hàng phần trăm là $8$ (lớn hơn $5$) nên ta cộng $1$ vào chữ số $4$ thành $5$.",
+                    "explanation": "Áp dụng quy tắc làm tròn lên khi chữ số bỏ đi đầu tiên $\\ge 5$."
+                  },
+                  {
+                    "step": "Kết quả: $12,3482 \\approx 12,35$.",
+                    "explanation": "Bỏ toàn bộ các chữ số phía sau hàng phần trăm."
+                  }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_5_1",
+              "type": "multiple_choice",
+              "question": "Số thập phân vô hạn tuần hoàn $0,272727...$ được viết gọn dưới dạng chu kì là:",
+              "options": [
+                "$0,2(7)$",
+                "$0,(27)$",
+                "$0,(272)$",
+                "$(0,27)$"
+              ],
+              "correct_index": 1,
+              "hint": "Tìm nhóm chữ số ngắn nhất lặp đi lặp lại ngay sau dấu phẩy.",
+              "explanation": "Nhóm $27$ lặp lại liên tục nên chu kì là $27$, viết gọn là $0,(27)$.",
+              "mistake_diagnosis": {
+                "0": "Nếu viết $0,2(7)$ thì số đó sẽ là $0,27777...$, khác với $0,272727...$ con nhé!",
+                "2": "Chu kì chỉ lấy nhóm lặp lại ngắn nhất là $27$ thôi.",
+                "3": "Dấu ngoặc chu kì chỉ bao quanh phần chữ số lặp lại ở phần thập phân, không bao cả phần nguyên $0$."
+              }
+            },
+            {
+              "q_id": "w_5_2",
+              "type": "multiple_choice",
+              "question": "Trong các phân số tối giản sau, phân số nào viết được dưới dạng **số thập phân hữu hạn**?",
+              "options": [
+                "$\\frac{4}{15}$",
+                "$\\frac{7}{12}$",
+                "$\\frac{9}{25}$",
+                "$\\frac{5}{6}$"
+              ],
+              "correct_index": 2,
+              "hint": "Phân tích các mẫu số ra thừa số nguyên tố: Mẫu nào CHỈ có số $2$ và $5$ thì chọn!",
+              "explanation": "Mẫu $25 = 5^2$ chỉ có ước nguyên tố là $5$ nên $\\frac{9}{25} = 0,36$ là số thập phân hữu hạn.",
+              "mistake_diagnosis": {
+                "0": "Mẫu $15 = 3 \\cdot 5$ có chứa ước nguyên tố $3$ (khác $2$ và $5$) nên là vô hạn tuần hoàn.",
+                "1": "Mẫu $12 = 2^2 \\cdot 3$ có chứa ước nguyên tố $3$ nên là vô hạn tuần hoàn.",
+                "3": "Mẫu $6 = 2 \\cdot 3$ có chứa ước nguyên tố $3$ nên là vô hạn tuần hoàn."
+              }
+            },
+            {
+              "q_id": "w_5_3",
+              "type": "multiple_choice",
+              "question": "Làm tròn số $3,14159$ đến hàng phần trăm ta được kết quả là:",
+              "options": [
+                "$3,1$",
+                "$3,14$",
+                "$3,15$",
+                "$3,142$"
+              ],
+              "correct_index": 1,
+              "hint": "Hàng phần trăm là chữ số thứ hai sau dấu phẩy (số $4$). Nhìn chữ số ngay sau nó (số $1$).",
+              "explanation": "Chữ số hàng phần trăm là $4$, chữ số đứng ngay sau nó là $1 < 5$ nên ta giữ nguyên $4$ và bỏ phần sau: $3,14$.",
+              "mistake_diagnosis": {
+                "0": "$3,1$ là làm tròn đến hàng phần mười rồi con nhé.",
+                "2": "Chữ số ngay sau số $4$ là $1$ (nhỏ hơn $5$) nên không được cộng thêm $1$ thành $3,15$.",
+                "3": "$3,142$ là làm tròn đến hàng phần nghìn (3 chữ số thập phân) rồi."
+              }
+            },
+            {
+              "q_id": "w_5_4",
+              "type": "multiple_choice",
+              "question": "Muốn làm tròn một số với độ chính xác $d = 0,05$, ta phải làm tròn số đó đến hàng nào?",
+              "options": [
+                "Hàng đơn vị",
+                "Hàng phần mười",
+                "Hàng phần trăm",
+                "Hàng phần nghìn"
+              ],
+              "correct_index": 1,
+              "hint": "Dùng thần chú: $d = 0,05$ đang ở hàng phần trăm, lùi sang TRÁI 1 hàng sẽ là hàng nào?",
+              "explanation": "$d = 0,05$ ở hàng phần trăm, lùi sang trái 1 hàng ta được **hàng phần mười**.",
+              "mistake_diagnosis": {
+                "0": "Con lùi tận 2 hàng sang trái rồi (đó là cho độ chính xác $d = 0,5$).",
+                "2": "Con giữ nguyên hàng của $d$ mà quên lùi sang trái 1 hàng rồi!",
+                "3": "Con lùi nhầm sang bên phải mất rồi."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_5_1",
+              "source": "Bài 2.1 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Viết phân số $\\frac{7}{6}$ dưới dạng số thập phân vô hạn tuần hoàn ta được:",
+              "options": [
+                "$1,(16)$",
+                "$1,1(6)$",
+                "$1,16$",
+                "$1,(6)$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Đặt tính chia $7 : 6 = 1$ dư $1$.",
+                "Bước 2: Thêm dấu phẩy, chia $10 : 6 = 1$ dư $4$. Tiếp tục chia $40 : 6 = 6$ dư $4$...",
+                "Bước 3: Số dư $4$ lặp lại mãi nên chỉ có chữ số $6$ lặp lại."
+              ],
+              "explanation": "$7 : 6 = 1,16666... = 1,1(6)$ (chữ số $1$ đứng yên, chỉ có chữ số $6$ lặp lại vô hạn).",
+              "mistake_diagnosis": {
+                "0": "Nếu viết $1,(16)$ thì số đó là $1,161616...$, sai với phép chia $7 : 6 = 1,1666...$",
+                "2": "Phép chia $7 : 6$ không hết nên không thể viết là số thập phân hữu hạn $1,16$.",
+                "3": "Con làm rơi mất chữ số $1$ ngay sau dấu phẩy rồi."
+              }
+            },
+            {
+              "q_id": "tb_5_2",
+              "source": "Bài 2.4 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Làm tròn số $15,678$ với độ chính xác $d = 0,05$ ta được kết quả là:",
+              "options": [
+                "$15,68$",
+                "$15,7$",
+                "$16$",
+                "$15,6$"
+              ],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: Độ chính xác $d = 0,05$ $\\Rightarrow$ Làm tròn đến **hàng phần mười** (chữ số $6$).",
+                "Bước 2: Nhìn chữ số ngay sau số $6$ là số $7$ ($7 \\ge 5$) nên cộng thêm $1$ vào số $6$."
+              ],
+              "explanation": "Làm tròn $15,678$ với $d = 0,05$ là làm tròn đến hàng phần mười. Vì chữ số hàng phần trăm là $7 > 5$ nên $15,678 \\approx 15,7$.",
+              "mistake_diagnosis": {
+                "0": "Con làm tròn đến hàng phần trăm ($15,68$) là ứng với độ chính xác $d = 0,005$ rồi. Với $d = 0,05$ phải làm tròn đến hàng phần mười!",
+                "2": "$16$ là làm tròn đến hàng đơn vị (ứng với $d = 0,5$).",
+                "3": "Con quên cộng thêm $1$ vào chữ số $6$ khi chữ số bỏ đi đầu tiên là $7 > 5$."
+              }
+            },
+            {
+              "q_id": "tb_5_3",
+              "source": "Bài 2.5 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Làm tròn số dân của một tỉnh là $1\\,846\\,250$ người với độ chính xác $d = 500$. Kết quả đúng là:",
+              "options": [
+                "$1\\,846\\,000$",
+                "$1\\,846\\,300$",
+                "$1\\,850\\,000$",
+                "$1\\,847\\,000$"
+              ],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Độ chính xác $d = 500$ đang ở hàng trăm $\\Rightarrow$ Lùi sang trái 1 hàng là **hàng nghìn** (chữ số $6$).",
+                "Bước 2: Chữ số ngay sau hàng nghìn (hàng trăm) là số $2 < 5$ nên giữ nguyên số $6$, thay các chữ số sau bằng $0$."
+              ],
+              "explanation": "Độ chính xác $d = 500$ $\\Rightarrow$ Làm tròn đến hàng nghìn (chữ số $6$). Chữ số hàng trăm là $2 < 5$ nên ta giữ nguyên $6$ và thay 3 chữ số cuối bằng $0$, được $1\\,846\\,000$.",
+              "mistake_diagnosis": {
+                "1": "Con làm tròn đến hàng trăm ($1\\,846\\,300$) là ứng với $d = 50$ rồi. Với $d = 500$ phải lùi sang hàng nghìn!",
+                "2": "Con làm tròn đến hàng chục nghìn ($1\\,850\\,000$) là ứng với $d = 5000$ rồi.",
+                "3": "Chữ số hàng trăm là $2 < 5$ nên không được làm tròn lên $1\\,847\\,000$."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

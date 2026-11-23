@@ -1,0 +1,247 @@
+{
+  "app_metadata": {
+    "title": "Toán 7 Quest - Kết nối tri thức với cuộc sống",
+    "version": "1.3.0",
+    "curriculum": "Toán 7 - Kết nối tri thức với cuộc sống (Bài 21, 22, 23)",
+    "last_updated": "2026-11-23"
+  },
+  "stickers": [
+    {
+      "id": "hero_22",
+      "name": "Direct Surge (Xung Lực Tỉ Lệ Thuận)",
+      "power": "Cùng tăng cùng giảm theo hệ số k",
+      "rarity": "Rare",
+      "unlock_condition": "Hoàn thành Bài 21 với điểm >= 80%",
+      "svg_color": "#16A34A"
+    },
+    {
+      "id": "hero_23",
+      "name": "Inverse Vortex (Xoáy Nghịch Tỉ Lệ)",
+      "power": "Tích không đổi x.y = a bất biến",
+      "rarity": "Legendary",
+      "unlock_condition": "Hoàn thành Bài 22 với điểm >= 80%",
+      "svg_color": "#0284C7"
+    },
+    {
+      "id": "hero_24",
+      "name": "Algebra Spark (Tia Lửa Biểu Thức)",
+      "power": "Thay số tính giá trị biểu thức đại số",
+      "rarity": "Common",
+      "unlock_condition": "Hoàn thành Bài 23 với điểm >= 80%",
+      "svg_color": "#2563EB"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chap_6",
+      "chapter_number": 6,
+      "chapter_title": "Chương VI: Tỉ lệ thức và đại lượng tỉ lệ",
+      "lessons": [
+        {
+          "lesson_id": "c6_b21",
+          "lesson_number": 21,
+          "lesson_title": "Bài 21: Tính chất của dãy tỉ số bằng nhau",
+          "reward_sticker_id": "hero_22",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Tính chất dãy tỉ số bằng nhau (Vũ khí giải toán có lời văn)",
+                "content": "• Từ tỉ lệ thức $\\frac{a}{b} = \\frac{c}{d}$, ta có:\n  $$\\frac{a}{b} = \\frac{c}{d} = \\frac{a + c}{b + d} = \\frac{a - c}{b - d}$$ (giả thiết các tỉ số đều có nghĩa).\n• **Mở rộng cho 3 tỉ số:** Từ $\\frac{a}{b} = \\frac{c}{d} = \\frac{e}{f}$, ta có:\n  $$\\frac{a}{b} = \\frac{c}{d} = \\frac{e}{f} = \\frac{a + c + e}{b + d + f} = \\frac{a - c + e}{b - d + f}$$",
+                "tip": "Quy tắc bất di bất dịch: Tử làm phép tính gì (cộng hoặc trừ) thì Mẫu tương ứng BẮT BUỘC phải làm phép tính y hệt như vậy!"
+              },
+              {
+                "title": "2. Cách chuyển câu chữ thành dãy tỉ số bằng nhau",
+                "content": "• Đề bài nói: *'Ba số $x, y, z$ tỉ lệ với các số $2; 3; 5$'* (hoặc viết $x : y : z = 2 : 3 : 5$) $\\Rightarrow$ Viết ngay: $\\frac{x}{2} = \\frac{y}{3} = \\frac{z}{5}$.",
+                "tip": "Sau khi tính được giá trị chung của dãy tỉ số bằng $k$, muốn tìm từng số $x, y, z$ chỉ việc lấy $k$ nhân với mẫu số tương ứng: $x = 2k$, $y = 3k$, $z = 5k$."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_21_1",
+                "level": "Cơ bản",
+                "problem": "Tìm hai số $x$ và $y$, biết: $\\frac{x}{3} = \\frac{y}{5}$ và $x + y = 24$.",
+                "thinking_hint": "Đề bài cho tổng $x + y = 24$, nên trên tử ta lấy $x + y$, dưới mẫu ta lấy $3 + 5$.",
+                "steps": [
+                  { "step": "Áp dụng tính chất dãy tỉ số bằng nhau: $\\frac{x}{3} = \\frac{y}{5} = \\frac{x + y}{3 + 5} = \\frac{24}{8} = 3$.", "explanation": "Thay $x + y = 24$ vào tử số." },
+                  { "step": "Suy ra $x = 3 \\cdot 3 = 9$ và $y = 5 \\cdot 3 = 15$.", "explanation": "Nhân giá trị chung $3$ với từng mẫu số." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_21_1",
+              "type": "multiple_choice",
+              "question": "Tìm hai số $x, y$ biết $\\frac{x}{2} = \\frac{y}{3}$ và $x + y = 20$.",
+              "options": ["$x = 4, y = 6$", "$x = 8, y = 12$", "$x = 10, y = 10$", "$x = 6, y = 14$"],
+              "correct_index": 1,
+              "hint": "Tính $\\frac{x + y}{2 + 3} = \\frac{20}{5} = 4$, sau đó nhân $4$ với từng mẫu.",
+              "explanation": "$\\frac{x}{2} = \\frac{y}{3} = \\frac{x+y}{2+3} = \\frac{20}{5} = 4 \\Rightarrow x = 8, y = 12$.",
+              "mistake_diagnosis": {
+                "0": "$4$ là giá trị chung của tỉ số, con quên nhân với mẫu $2$ và $3$ rồi!",
+                "2": "Nếu $x=10, y=10$ thì $\\frac{10}{2} \\neq \\frac{10}{3}$.",
+                "3": "Sai tỉ số giữa $x$ và $y$."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_21_1",
+              "source": "Bài 6.8 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Tìm hai số $x, y$ biết $\\frac{x}{7} = \\frac{y}{4}$ và $x - y = 15$.",
+              "options": ["$x = 35, y = 20$", "$x = 20, y = 35$", "$x = 21, y = 12$", "$x = 14, y = 8$"],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Đề cho hiệu $x - y = 15$, áp dụng tính chất: $\\frac{x}{7} = \\frac{y}{4} = \\frac{x - y}{7 - 4}$.",
+                "Bước 2: Tính $\\frac{15}{3} = 5$, sau đó tìm $x = 7 \\cdot 5$ và $y = 4 \\cdot 5$."
+              ],
+              "explanation": "$\\frac{x}{7} = \\frac{y}{4} = \\frac{15}{3} = 5 \\Rightarrow x = 35, y = 20$.",
+              "mistake_diagnosis": {
+                "1": "Con bị viết ngược giá trị của $x$ và $y$ rồi ($x$ chia cho $7$ nên $x$ phải lớn hơn $y$).",
+                "2": "Con tính nhầm tỉ số chung bằng $3$ thay vì $5$ rồi.",
+                "3": "Con tính nhầm tỉ số chung bằng $2$ rồi."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c6_b22",
+          "lesson_number": 22,
+          "lesson_title": "Bài 22: Đại lượng tỉ lệ thuận",
+          "reward_sticker_id": "hero_23",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Đại lượng tỉ lệ thuận là gì? (Cùng tăng, cùng giảm)",
+                "content": "• Nếu đại lượng $y$ liên hệ với đại lượng $x$ theo công thức **$y = k \\cdot x$** (với $k$ là hằng số khác $0$) thì ta nói **$y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$**.\n• **Chú ý chiều ngược lại:** Nếu $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k$ thì $x$ tỉ lệ thuận với $y$ theo hệ số tỉ lệ $\\frac{1}{k}$.",
+                "tip": "Ví dụ thực tế: Mua vở giá $8\\,000$đ/quyển. Số tiền phải trả ($y$) tỉ lệ thuận với số quyển vở mua ($x$) theo công thức $y = 8000x$. Mua gấp đôi số vở thì tiền tăng gấp đôi!"
+              },
+              {
+                "title": "2. Tính chất của đại lượng tỉ lệ thuận",
+                "content": "• Tỉ số hai giá trị tương ứng của chúng luôn không đổi: $\\frac{y_1}{x_1} = \\frac{y_2}{x_2} = \\frac{y_3}{x_3} = k$.\n• Tỉ số hai giá trị bất kỳ của đại lượng này bằng tỉ số hai giá trị tương ứng của đại lượng kia: $\\frac{x_1}{x_2} = \\frac{y_1}{y_2}$.",
+                "tip": "Muốn tìm hệ số tỉ lệ $k$ khi $y$ tỉ lệ thuận với $x$: Chỉ cần lấy **$k = \\frac{y}{x}$**."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_22_1",
+                "level": "Cơ bản",
+                "problem": "Cho biết $y$ tỉ lệ thuận với $x$ theo hệ số tỉ lệ $k = -3$. Tính giá trị của $y$ khi $x = 4$.",
+                "thinking_hint": "Viết công thức $y = k \\cdot x$ rồi thay số vào.",
+                "steps": [
+                  { "step": "Vì $y$ tỉ lệ thuận với $x$ theo hệ số $k = -3$ nên ta có công thức: $y = -3x$.", "explanation": "Áp dụng định nghĩa đại lượng tỉ lệ thuận." },
+                  { "step": "Khi $x = 4$, ta có: $y = (-3) \\cdot 4 = -12$.", "explanation": "Thay $x = 4$ vào công thức." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_22_1",
+              "type": "multiple_choice",
+              "question": "Công thức nào sau đây cho thấy $y$ tỉ lệ thuận với $x$?",
+              "options": ["$y = \\frac{5}{x}$", "$y = 5x$", "$y = x + 5$", "$x \\cdot y = 5$"],
+              "correct_index": 1,
+              "hint": "Dạng chuẩn của tỉ lệ thuận là $y = k \\cdot x$.",
+              "explanation": "$y = 5x$ có dạng $y = k \\cdot x$ với hệ số tỉ lệ $k = 5$.",
+              "mistake_diagnosis": {
+                "0": "$y = \\frac{5}{x}$ là đại lượng tỉ lệ NGHỊCH mất rồi!",
+                "2": "Phép cộng $x + 5$ không phải tỉ lệ thuận.",
+                "3": "$x \\cdot y = 5$ cũng là đại lượng tỉ lệ nghịch."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_22_1",
+              "source": "Bài 6.13 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Cho biết hai đại lượng $x$ và $y$ tỉ lệ thuận với nhau và khi $x = 6$ thì $y = 4$. Hệ số tỉ lệ $k$ của $y$ đối với $x$ là:",
+              "options": ["$k = \\frac{3}{2}$", "$k = \\frac{2}{3}$", "$k = 24$", "$k = 10$"],
+              "correct_index": 1,
+              "step_hints": [
+                "Bước 1: $y$ tỉ lệ thuận với $x$ theo hệ số $k$ nghĩa là $y = k \\cdot x$.",
+                "Bước 2: Suy ra $k = \\frac{y}{x} = \\frac{4}{6}$, sau đó rút gọn phân số."
+              ],
+              "explanation": "Ta có $k = \\frac{y}{x} = \\frac{4}{6} = \\frac{2}{3}$.",
+              "mistake_diagnosis": {
+                "0": "Con chia ngược $\\frac{x}{y} = \\frac{6}{4} = \\frac{3}{2}$ rồi (đó là hệ số tỉ lệ của $x$ đối với $y$).",
+                "2": "Con lấy $x \\cdot y = 24$ là nhầm sang công thức tìm hệ số của tỉ lệ NGHỊCH rồi!",
+                "3": "Con lấy $x + y$ là sai quy tắc."
+              }
+            }
+          ]
+        },
+        {
+          "lesson_id": "c6_b23",
+          "lesson_number": 23,
+          "lesson_title": "Bài 23: Đại lượng tỉ lệ nghịch",
+          "reward_sticker_id": "hero_24",
+          "stage_1_theory": {
+            "summary_cards": [
+              {
+                "title": "1. Đại lượng tỉ lệ nghịch là gì? (Cái này tăng thì cái kia giảm)",
+                "content": "• Nếu đại lượng $y$ liên hệ với đại lượng $x$ theo công thức **$y = \\frac{a}{x}$** hay **$x \\cdot y = a$** (với $a$ là hằng số khác $0$) thì ta nói **$y$ tỉ lệ nghịch với $x$ theo hệ số tỉ lệ $a$**.",
+                "tip": "Ví dụ thực tế: Cùng một quãng đường $60\\text{ km}$, nếu vận tốc ($x$) tăng gấp đôi thì thời gian đi ($y$) giảm đi một nửa! Tích $x \\cdot y = 60$ luôn không đổi."
+              },
+              {
+                "title": "2. Tính chất của đại lượng tỉ lệ nghịch",
+                "content": "• **Tích** hai giá trị tương ứng của chúng luôn không đổi (bằng hệ số tỉ lệ $a$):\n  $$x_1 \\cdot y_1 = x_2 \\cdot y_2 = x_3 \\cdot y_3 = a$$\n• Tỉ số hai giá trị bất kỳ của đại lượng này bằng **nghịch đảo** tỉ số hai giá trị tương ứng của đại lượng kia: $\\frac{x_1}{x_2} = \\frac{y_2}{y_1}$.",
+                "tip": "So sánh nhanh:\n• Tỉ lệ thuận: Thương không đổi ($\\frac{y}{x} = k$).\n• Tỉ lệ nghịch: Tích không đổi ($x \\cdot y = a$)."
+              }
+            ],
+            "worked_examples": [
+              {
+                "example_id": "ex_23_1",
+                "level": "Cơ bản",
+                "problem": "Cho biết $x$ và $y$ là hai đại lượng tỉ lệ nghịch và khi $x = 3$ thì $y = -8$. Tìm hệ số tỉ lệ $a$ và tính giá trị của $y$ khi $x = 6$.",
+                "thinking_hint": "Tích $x \\cdot y$ luôn bằng hệ số tỉ lệ $a$.",
+                "steps": [
+                  { "step": "Hệ số tỉ lệ là: $a = x \\cdot y = 3 \\cdot (-8) = -24$.", "explanation": "Áp dụng tính chất tích không đổi của tỉ lệ nghịch." },
+                  { "step": "Khi $x = 6$, ta có: $y = \\frac{a}{x} = \\frac{-24}{6} = -4$.", "explanation": "Lấy hệ số $a$ chia cho giá trị mới của $x$." }
+                ]
+              }
+            ]
+          },
+          "stage_2_warmup": [
+            {
+              "q_id": "w_23_1",
+              "type": "multiple_choice",
+              "question": "Cho $x$ và $y$ tỉ lệ nghịch với nhau. Khi $x = 4$ thì $y = 5$. Hệ số tỉ lệ $a$ bằng:",
+              "options": ["$\\frac{5}{4}$", "$\\frac{4}{5}$", "$20$", "$9$"],
+              "correct_index": 2,
+              "hint": "Tỉ lệ nghịch thì TÍCH $x \\cdot y = a$.",
+              "explanation": "$a = x \\cdot y = 4 \\cdot 5 = 20$.",
+              "mistake_diagnosis": {
+                "0": "Con lấy $\\frac{y}{x}$ là nhầm sang công thức tỉ lệ thuận rồi!",
+                "1": "Con lấy $\\frac{x}{y}$ là sai công thức tỉ lệ nghịch.",
+                "3": "Con lấy $x + y$ là sai."
+              }
+            }
+          ],
+          "stage_3_textbook": [
+            {
+              "q_id": "tb_23_1",
+              "source": "Bài 6.19 - SGK Toán 7 KNTT",
+              "type": "multiple_choice",
+              "question": "Để hoàn thành một công việc trong $8$ giờ cần $15$ công nhân. Nếu tăng thêm $5$ công nhân nữa (năng suất làm việc mỗi người như nhau) thì thời gian hoàn thành công việc đó là bao nhiêu giờ?",
+              "options": ["$6$ giờ", "$10$ giờ", "$4$ giờ", "$12$ giờ"],
+              "correct_index": 0,
+              "step_hints": [
+                "Bước 1: Số công nhân lúc sau là $15 + 5 = 20$ (người).",
+                "Bước 2: Số công nhân và thời gian hoàn thành là hai đại lượng tỉ lệ nghịch nên tích của chúng không đổi: $15 \\cdot 8 = 20 \\cdot x$."
+              ],
+              "explanation": "Số công nhân lúc sau là $20$ người. Gọi thời gian cần tìm là $x$ (giờ). Vì số người và thời gian tỉ lệ nghịch nên: $20 \\cdot x = 15 \\cdot 8 = 120 \\Rightarrow x = 120 : 20 = 6$ (giờ).",
+              "mistake_diagnosis": {
+                "1": "Thêm người làm thì thời gian hoàn thành phải GIẢM đi (nhanh hơn), không thể tăng lên $10$ giờ!",
+                "2": "Con tính nhầm phép chia $120 : 20$ rồi.",
+                "3": "Con lấy $15 \\cdot 8 : 10$ là chia sai số người lúc sau."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
