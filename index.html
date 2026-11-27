@@ -41,7 +41,7 @@
 
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="min-h-screen bg-gradient-to-br from-sky-50 via-indigo-50/60 to-emerald-50 text-slate-800 antialiased selection:bg-indigo-200 selection:text-indigo-900">
+<body class="min-h-screen overflow-x-hidden bg-gradient-to-br from-sky-50 via-indigo-50/60 to-emerald-50 text-slate-800 antialiased selection:bg-indigo-200 selection:text-indigo-900">
 
   <!-- Decorative ambient blobs -->
   <div class="pointer-events-none fixed inset-0 overflow-hidden -z-10">
@@ -93,28 +93,39 @@
       </div>
 
       <!-- Stats & Actions -->
-      <div class="flex items-center gap-2 sm:gap-3">
-        <div class="flex items-center gap-1.5 rounded-xl border border-amber-200/80 bg-amber-50/90 px-2.5 py-1.5 text-xs font-extrabold text-amber-700 shadow-sm" title="Điểm kinh nghiệm">
+      <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+        <div class="flex items-center gap-1 rounded-xl border border-amber-200/80 bg-amber-50/90 px-2 py-1.5 text-[11px] sm:text-xs font-extrabold text-amber-700 shadow-sm" title="Điểm kinh nghiệm">
           <span>⚡</span>
           <span id="header-xp">0 XP</span>
         </div>
 
-        <button id="header-heroes-btn" type="button" class="flex items-center gap-1.5 rounded-xl border border-indigo-200/80 bg-indigo-50/90 px-2.5 py-1.5 text-xs font-extrabold text-indigo-700 shadow-sm hover:bg-indigo-100 transition-colors" title="Phòng Truyền Thống Siêu Anh Hùng">
+        <button id="header-heroes-btn" type="button" class="flex items-center gap-1 rounded-xl border border-indigo-200/80 bg-indigo-50/90 px-2 py-1.5 text-[11px] sm:text-xs font-extrabold text-indigo-700 shadow-sm hover:bg-indigo-100 transition-colors" title="Phòng Truyền Thống Siêu Anh Hùng">
           <span>🛡️</span>
           <span id="header-heroes-count">0/24</span>
         </button>
 
-        <button id="open-backup-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs font-bold text-slate-700 shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all" title="Sao lưu & Khôi phục dữ liệu JSON">
+        <button id="open-backup-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/90 bg-white/90 px-2.5 sm:px-3 py-1.5 text-xs font-bold text-slate-700 shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all" title="Sao lưu & Khôi phục dữ liệu JSON">
           <svg class="h-4 w-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
           </svg>
           <span class="hidden sm:inline">Sao lưu JSON</span>
         </button>
 
-        <button id="open-admin-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-rose-200/90 bg-rose-50/90 px-3 py-1.5 text-xs font-extrabold text-rose-700 shadow-sm hover:bg-rose-100 transition-all" title="Góc Phụ Huynh / Admin">
+        <button id="open-admin-btn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-rose-200/90 bg-rose-50/90 px-2.5 sm:px-3 py-1.5 text-xs font-extrabold text-rose-700 shadow-sm hover:bg-rose-100 transition-all" title="Góc Phụ Huynh / Admin">
           <span>🔐</span>
           <span class="hidden md:inline">Góc Phụ Huynh</span>
         </button>
+      </div>
+    </div>
+
+    <!-- Mobile Progress Bar -->
+    <div class="md:hidden border-t border-slate-100/80 bg-white/60 px-4 py-2">
+      <div class="flex items-center justify-between text-[11px] font-bold text-slate-600 mb-1">
+        <span>Tiến độ học tập</span>
+        <span id="mobile-progress-text" class="text-indigo-600">0 / 37 bài (0%)</span>
+      </div>
+      <div class="h-2 w-full overflow-hidden rounded-full bg-slate-200/80">
+        <div id="mobile-progress-bar" class="h-full rounded-full bg-gradient-to-r from-indigo-500 via-sky-500 to-emerald-500 transition-all duration-500" style="width: 0%"></div>
       </div>
     </div>
   </header>
@@ -125,7 +136,7 @@
     <div id="sidebar-backdrop" class="fixed inset-0 z-30 hidden bg-slate-900/40 backdrop-blur-sm lg:hidden"></div>
 
     <!-- Left Sidebar: Mục lục SGK -->
-    <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 flex w-80 -translate-x-full flex-col border-r border-white/70 bg-white/90 backdrop-blur-xl transition-transform duration-300 lg:static lg:z-auto lg:h-[calc(100vh-5.5rem)] lg:w-80 lg:shrink-0 lg:translate-x-0 lg:rounded-3xl lg:border lg:bg-white/75 lg:shadow-xl lg:shadow-slate-200/50">
+    <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 flex h-[100dvh] w-[85vw] max-w-xs -translate-x-full flex-col border-r border-white/70 bg-white/95 backdrop-blur-xl transition-transform duration-300 lg:static lg:z-auto lg:h-[calc(100vh-5.5rem)] lg:w-80 lg:max-w-none lg:shrink-0 lg:translate-x-0 lg:rounded-3xl lg:border lg:bg-white/75 lg:shadow-xl lg:shadow-slate-200/50">
       <div class="flex items-center justify-between border-b border-slate-100 px-4 py-3.5">
         <div class="flex items-center gap-2">
           <span class="text-lg">📚</span>
@@ -167,8 +178,30 @@
     </aside>
 
     <!-- Main Content Area -->
-    <main id="main-view" class="min-w-0 flex-1 space-y-6 pb-12"></main>
+    <main id="main-view" class="min-w-0 flex-1 space-y-5 sm:space-y-6 pb-24 lg:pb-12"></main>
   </div>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav id="mobile-bottom-nav" aria-label="Điều hướng nhanh trên di động" class="fixed bottom-0 inset-x-0 z-30 border-t border-slate-200/80 bg-white/92 backdrop-blur-xl shadow-[0_-4px_20px_rgba(15,23,42,0.06)] lg:hidden safe-bottom">
+    <div class="grid grid-cols-4 gap-1 px-2 py-1.5">
+      <button type="button" id="mob-nav-home" class="flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[11px] font-extrabold text-indigo-600 hover:bg-indigo-50/70 transition-colors">
+        <span class="text-base leading-none">🏠</span>
+        <span>Trang chủ</span>
+      </button>
+      <button type="button" id="mob-nav-chapters" class="flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[11px] font-bold text-slate-600 hover:bg-slate-100/80 transition-colors">
+        <span class="text-base leading-none">📚</span>
+        <span>Mục lục</span>
+      </button>
+      <button type="button" id="mob-nav-heroes" class="flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[11px] font-bold text-slate-600 hover:bg-slate-100/80 transition-colors">
+        <span class="text-base leading-none">🛡️</span>
+        <span>Anh hùng</span>
+      </button>
+      <button type="button" id="mob-nav-admin" class="flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[11px] font-bold text-rose-600 hover:bg-rose-50/70 transition-colors">
+        <span class="text-base leading-none">🔐</span>
+        <span>Phụ huynh</span>
+      </button>
+    </div>
+  </nav>
 
   <!-- Hero Detail Modal -->
   <div id="hero-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-sm">

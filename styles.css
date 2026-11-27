@@ -90,3 +90,7 @@
   font-size: 1.05em;
 }
 
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+

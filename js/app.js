@@ -144,6 +144,10 @@
 
     document.getElementById('header-progress-text').textContent = `${completedCount} / ${totalCount} bài (${pct}%)`;
     document.getElementById('header-progress-bar').style.width = `${pct}%`;
+    const mobText = document.getElementById('mobile-progress-text');
+    const mobBar = document.getElementById('mobile-progress-bar');
+    if (mobText) mobText.textContent = `${completedCount} / ${totalCount} bài (${pct}%)`;
+    if (mobBar) mobBar.style.width = `${pct}%`;
     document.getElementById('header-xp').textContent = `${state.xp} XP`;
     document.getElementById('header-heroes-count').textContent = `${state.unlockedHeroes.length}/${getHeroesList().length}`;
   }
@@ -232,6 +236,73 @@
     return allLessons.find((l) => !state.completedLessons[l.id]) || allLessons[0];
   }
 
+  function renderMobileCurriculumSection() {
+    const chapters = getMergedCurriculum().filter(
+      (ch) => volumeFilter === 'all' || String(ch.volume) === volumeFilter
+    );
+    return `
+      <section id="mobile-curriculum-section" class="glass-card rounded-3xl p-5 space-y-4 lg:hidden">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-xl">📚</span>
+              <h2 class="font-display text-lg font-black text-slate-900">Mục lục SGK Toán 7</h2>
+            </div>
+            <p class="mt-0.5 text-xs text-slate-500">Chọn chương và bài học để bắt đầu lộ trình 4 chặng.</p>
+          </div>
+          <div class="grid grid-cols-3 gap-1 rounded-xl bg-slate-100/90 p-1 text-xs font-bold self-start">
+            <button type="button" data-vol-filter="all" class="vol-tab ${volumeFilter === 'all' ? 'active' : ''} rounded-lg px-3 py-1.5 transition-all">Tất cả</button>
+            <button type="button" data-vol-filter="1" class="vol-tab ${volumeFilter === '1' ? 'active' : ''} rounded-lg px-3 py-1.5 transition-all">Tập 1</button>
+            <button type="button" data-vol-filter="2" class="vol-tab ${volumeFilter === '2' ? 'active' : ''} rounded-lg px-3 py-1.5 transition-all">Tập 2</button>
+          </div>
+        </div>
+
+        <div class="space-y-2.5">
+          ${chapters
+            .map((ch) => {
+              const isExpanded = expandedChapters.has(ch.id);
+              const doneInCh = ch.lessons.filter((l) => Boolean(state.completedLessons[l.id])).length;
+              return `
+                <div class="rounded-2xl border border-slate-200/80 bg-white/85 overflow-hidden shadow-sm">
+                  <button type="button" data-toggle-chapter="${ch.id}" class="flex w-full items-center justify-between gap-2 px-3.5 py-3 text-left hover:bg-slate-50 transition-colors">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="text-lg shrink-0">${ch.icon}</span>
+                      <div class="min-w-0">
+                        <div class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600">Tập ${ch.volume}</div>
+                        <div class="text-xs sm:text-sm font-extrabold text-slate-800 truncate">${ch.title}</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <span class="rounded-full px-2 py-0.5 text-[11px] font-bold ${doneInCh === ch.lessons.length ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-600'}">${doneInCh}/${ch.lessons.length}</span>
+                      <svg class="h-4 w-4 text-slate-400 transition-transform ${isExpanded ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </div>
+                  </button>
+                  <div class="${isExpanded ? 'block' : 'hidden'} border-t border-slate-100 bg-slate-50/50 p-2 space-y-1.5">
+                    ${ch.lessons
+                      .map((l) => {
+                        const isDone = Boolean(state.completedLessons[l.id]);
+                        return `
+                          <button type="button" data-open-lesson="${l.id}" class="flex w-full items-center gap-2.5 rounded-xl bg-white px-3 py-2.5 text-left text-xs sm:text-sm font-semibold text-slate-700 shadow-sm border border-slate-100 active:scale-[0.99] transition-all">
+                            <span class="shrink-0 flex h-6 w-6 items-center justify-center rounded-full text-xs ${
+                              isDone ? 'bg-emerald-100 text-emerald-600 font-bold' : 'bg-indigo-50 text-indigo-600 font-bold'
+                            }">${isDone ? '✓' : '▶'}</span>
+                            <span class="flex-1 leading-snug">${l.title}</span>
+                          </button>
+                        `;
+                      })
+                      .join('')}
+                  </div>
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      </section>
+    `;
+  }
+
   function renderHome() {
     stopStage3Timer();
     currentView = 'home';
@@ -272,24 +343,26 @@
             </div>
           </div>
 
-          <div class="grid grid-cols-3 md:grid-cols-1 gap-3 md:w-56 shrink-0">
-            <div class="rounded-2xl bg-white/80 border border-slate-100 p-3.5 shadow-sm">
-              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Bài đã xong</div>
-              <div class="mt-0.5 font-display text-xl font-black text-indigo-600">${completedCount}/${totalCount} <span class="text-xs font-bold text-slate-400">(${pct}%)</span></div>
+          <div class="grid grid-cols-3 md:grid-cols-1 gap-2 sm:gap-3 md:w-56 shrink-0">
+            <div class="rounded-2xl bg-white/80 border border-slate-100 p-2.5 sm:p-3.5 shadow-sm">
+              <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400">Bài đã xong</div>
+              <div class="mt-0.5 font-display text-base sm:text-xl font-black text-indigo-600">${completedCount}/${totalCount} <span class="hidden sm:inline text-xs font-bold text-slate-400">(${pct}%)</span></div>
             </div>
-            <div class="rounded-2xl bg-white/80 border border-slate-100 p-3.5 shadow-sm">
-              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Siêu anh hùng</div>
-              <div class="mt-0.5 font-display text-xl font-black text-emerald-600">${state.unlockedHeroes.length}/${allHeroes.length}</div>
+            <div class="rounded-2xl bg-white/80 border border-slate-100 p-2.5 sm:p-3.5 shadow-sm">
+              <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400">Siêu anh hùng</div>
+              <div class="mt-0.5 font-display text-base sm:text-xl font-black text-emerald-600">${state.unlockedHeroes.length}/${allHeroes.length}</div>
             </div>
-            <div class="rounded-2xl bg-white/80 border border-slate-100 p-3.5 shadow-sm">
-              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Điểm XP</div>
-              <div class="mt-0.5 font-display text-xl font-black text-amber-600">${state.xp}</div>
+            <div class="rounded-2xl bg-white/80 border border-slate-100 p-2.5 sm:p-3.5 shadow-sm">
+              <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400">Điểm XP</div>
+              <div class="mt-0.5 font-display text-base sm:text-xl font-black text-amber-600">${state.xp}</div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="hall-of-fame" class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+      ${renderMobileCurriculumSection()}
+
+      <section id="hall-of-fame" class="glass-card rounded-3xl p-5 sm:p-8 space-y-5 sm:space-y-6">
         <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <div class="flex items-center gap-2">
@@ -299,7 +372,7 @@
             <p class="mt-1 text-sm text-slate-500">Hoàn thành Chặng 3 đạt từ <strong>80%</strong> trở lên để mở khóa 1 Sticker mới!</p>
           </div>
 
-          <div class="flex items-center gap-1.5 rounded-2xl bg-slate-100/90 p-1 text-xs font-bold self-start">
+          <div class="flex flex-wrap items-center gap-1.5 rounded-2xl bg-slate-100/90 p-1 text-xs font-bold self-start">
             <button type="button" data-hero-filter="all" class="rounded-xl px-3 py-1.5 transition-all ${heroFilter === 'all' ? 'bg-white text-indigo-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">Tất cả (${allHeroes.length})</button>
             <button type="button" data-hero-filter="unlocked" class="rounded-xl px-3 py-1.5 transition-all ${heroFilter === 'unlocked' ? 'bg-white text-emerald-600 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">Đã mở (${state.unlockedHeroes.length})</button>
             <button type="button" data-hero-filter="locked" class="rounded-xl px-3 py-1.5 transition-all ${heroFilter === 'locked' ? 'bg-white text-slate-800 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">Chưa mở (${allHeroes.length - state.unlockedHeroes.length})</button>
@@ -1039,13 +1112,23 @@
       setTimeout(() => document.getElementById('hall-of-fame')?.scrollIntoView({ behavior: 'smooth' }), 50);
     });
 
-    document.querySelectorAll('[data-vol-filter]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        volumeFilter = btn.getAttribute('data-vol-filter');
-        document.querySelectorAll('[data-vol-filter]').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        renderSidebar();
-      });
+    // Mobile Bottom Navigation
+    document.getElementById('mob-nav-home')?.addEventListener('click', goHome);
+    document.getElementById('mob-nav-chapters')?.addEventListener('click', () => {
+      if (currentView === 'home') {
+        document.getElementById('mobile-curriculum-section')?.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        toggleMobileSidebar(true);
+      }
+    });
+    document.getElementById('mob-nav-heroes')?.addEventListener('click', () => {
+      toggleMobileSidebar(false);
+      renderHome();
+      setTimeout(() => document.getElementById('hall-of-fame')?.scrollIntoView({ behavior: 'smooth' }), 50);
+    });
+    document.getElementById('mob-nav-admin')?.addEventListener('click', () => {
+      toggleMobileSidebar(false);
+      document.getElementById('open-admin-btn')?.click();
     });
 
     document.getElementById('lesson-search').addEventListener('input', (e) => {
@@ -1062,12 +1145,24 @@
     });
 
     document.addEventListener('click', (e) => {
+      const volBtn = e.target.closest('[data-vol-filter]');
+      if (volBtn) {
+        volumeFilter = volBtn.getAttribute('data-vol-filter');
+        document.querySelectorAll('[data-vol-filter]').forEach((b) => {
+          b.classList.toggle('active', b.getAttribute('data-vol-filter') === volumeFilter);
+        });
+        renderSidebar();
+        if (currentView === 'home') renderHome();
+        return;
+      }
+
       const chBtn = e.target.closest('[data-toggle-chapter]');
       if (chBtn) {
         const id = chBtn.getAttribute('data-toggle-chapter');
         if (expandedChapters.has(id)) expandedChapters.delete(id);
         else expandedChapters.add(id);
         renderSidebar();
+        if (currentView === 'home') renderHome();
         return;
       }
 
