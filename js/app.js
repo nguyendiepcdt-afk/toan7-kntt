@@ -26,6 +26,11 @@
   let stage3StartMs = null;
   let stage3TimerInterval = null;
 
+  function extractLessonNum(title) {
+    const m = String(title || '').match(/Bài\s+(\d+)/i);
+    return m ? Number(m[1]) : null;
+  }
+
   let allLessons = [];
   function getMergedCurriculum() {
     const schemaChapters = state.schemaData && Array.isArray(state.schemaData.chapters) ? state.schemaData.chapters : [];
@@ -42,21 +47,43 @@
         summary: sl.stage_1_theory?.summary_cards?.[0]?.title || sl.lesson_title,
         reward_sticker_id: sl.reward_sticker_id,
         _schemaLesson: sl,
-        theory: '',
         quiz: [],
       }));
 
       if (targetIdx !== -1) {
         const ch = merged[targetIdx];
         mappedLessons.forEach((ml, mIdx) => {
-          const lIdx = ch.lessons.findIndex(
-            (l, i) => l.id === ml.id || (sc.lessons[mIdx] && i + 1 === sc.lessons[mIdx].lesson_number)
-          );
+          const normTitle = String(ml.title || '').trim().toLowerCase();
+          const mlNum = extractLessonNum(ml.title) || (sc.lessons[mIdx] && sc.lessons[mIdx].lesson_number);
+          const lIdx = ch.lessons.findIndex((l, i) => {
+            const lNum = extractLessonNum(l.title);
+            return (
+              l.id === ml.id ||
+              (sc.lessons[mIdx] && i + 1 === sc.lessons[mIdx].lesson_number) ||
+              (mlNum && lNum && mlNum === lNum) ||
+              (normTitle && String(l.title || '').trim().toLowerCase() === normTitle)
+            );
+          });
           if (lIdx !== -1) {
-            ch.lessons[lIdx] = { ...ch.lessons[lIdx], ...ml, id: ch.lessons[lIdx].id };
+            ch.lessons[lIdx] = {
+              ...ch.lessons[lIdx],
+              ...ml,
+              id: ch.lessons[lIdx].id,
+              theory: ch.lessons[lIdx].theory || '',
+            };
           } else {
-            ch.lessons.push(ml);
+            ch.lessons.push({ ...ml, theory: '' });
           }
+        });
+
+        // Khử trùng lặp theo số bài học (tránh lặp Bài 13, 14...)
+        const seenNums = new Set();
+        ch.lessons = ch.lessons.filter((l) => {
+          const num = extractLessonNum(l.title);
+          if (!num) return true;
+          if (seenNums.has(num)) return false;
+          seenNums.add(num);
+          return true;
         });
       } else {
         merged.push({

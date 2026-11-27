@@ -681,6 +681,25 @@
       ? STAGE_OVERRIDES[lesson.id]
       : buildFallbackStages(lesson);
 
+    // Nếu bài học từ JSON chưa có svg_diagram, tự động bổ sung hình SVG tự vẽ từ curriculum.js
+    if (lesson._schemaLesson && lesson.theory && lesson.theory.includes('<svg')) {
+      const hasSvgAlready = (base.points || []).some((p) => String(p.body || '').includes('<svg'));
+      if (!hasSvgAlready) {
+        const svgMatch = lesson.theory.match(/<div class="rounded-2xl bg-white[\s\S]*?<\/svg>\s*<\/div>/i)
+          || lesson.theory.match(/<svg[\s\S]*?<\/svg>/i);
+        if (svgMatch) {
+          base.points = [
+            ...(base.points || []),
+            {
+              title: 'Hình minh họa trực quan',
+              body: svgMatch[0],
+              tip: 'Quan sát kỹ các kí hiệu và màu sắc trên hình vẽ để nhớ định lí nhanh hơn!',
+            },
+          ];
+        }
+      }
+    }
+
     const custom = customStagesMap && customStagesMap[lesson.id];
     if (!custom) return base;
 

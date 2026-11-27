@@ -229,6 +229,37 @@
                 <p>Tia $Oz$ nằm giữa hai cạnh của $\\widehat{xOy}$ và tạo với hai cạnh ấy hai góc bằng nhau gọi là tia phân giác của $\\widehat{xOy}$:</p>
                 $$\\widehat{xOz} = \\widehat{zOy} = \\dfrac{\\widehat{xOy}}{2}$$
               </div>
+              <div class="rounded-2xl bg-white border border-cyan-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-cyan-800 mb-1 text-center">Hình minh họa: Góc đối đỉnh (O1 = O3), Kề bù (O1 + O2 = 180°) &amp; Tia phân giác Oz</div>
+                <svg viewBox="0 0 560 165" class="w-full max-w-lg mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Hình 1: Hai đường thẳng cắt nhau tại O(125, 90) -->
+                  <line x1="25" y1="90" x2="225" y2="90" stroke="#0f172a" stroke-width="2.2"/>
+                  <line x1="65" y1="30" x2="185" y2="150" stroke="#2563eb" stroke-width="2.2"/>
+                  <circle cx="125" cy="90" r="3.5" fill="#0f172a"/>
+                  <!-- O1 (nhọn 45° bên trái-trên) & O3 (đối đỉnh bên phải-dưới) -->
+                  <path d="M93,90 A32,32 0 0,1 102.4,67.4" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+                  <path d="M157,90 A32,32 0 0,1 147.6,112.6" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+                  <!-- O2 (tù 135° kề bù với O1) -->
+                  <path d="M106.6,71.6 A26,26 0 0,1 151,90" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <text x="77" y="76" font-size="11" font-weight="800" fill="#e11d48">O1</text>
+                  <text x="158" y="114" font-size="11" font-weight="800" fill="#e11d48">O3</text>
+                  <text x="134" y="60" font-size="11" font-weight="800" fill="#059669">O2</text>
+                  <text x="125" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">O1 = O3 (đối đỉnh); O1 + O2 = 180°</text>
+
+                  <!-- Hình 2: Tia phân giác Oz của góc xOy (60°) tại O(310, 120) -->
+                  <line x1="310" y1="120" x2="500" y2="120" stroke="#0f172a" stroke-width="2.2"/>
+                  <line x1="310" y1="120" x2="370" y2="16" stroke="#0f172a" stroke-width="2.2"/>
+                  <line x1="310" y1="120" x2="453" y2="37.5" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5,3"/>
+                  <circle cx="310" cy="120" r="3" fill="#0f172a"/>
+                  <!-- Hai cung góc bằng nhau (30° và 30°) -->
+                  <path d="M352,120 A42,42 0 0,0 346.4,99" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+                  <path d="M351.6,96 A48,48 0 0,0 334,78.4" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+                  <text x="296" y="126" font-size="12" font-weight="800" fill="#0f172a">O</text>
+                  <text x="505" y="124" font-size="12" font-weight="800" fill="#0f172a">x</text>
+                  <text x="374" y="18" font-size="12" font-weight="800" fill="#0f172a">y</text>
+                  <text x="458" y="39" font-size="11.5" font-weight="800" fill="#dc2626">z (phân giác)</text>
+                </svg>
+              </div>
             </div>
           `,
           quiz: [
@@ -251,6 +282,30 @@
                   <li>Một cặp <strong>góc đồng vị bằng nhau</strong></li>
                 </ul>
                 <p class="mt-1">thì $a$ và $b$ song song với nhau (kí hiệu $a \\parallel b$).</p>
+              </div>
+              <div class="rounded-2xl bg-white border border-blue-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-blue-800 mb-1 text-center">Hình minh họa: Cặp góc so le trong (đỏ) &amp; đồng vị (xanh)</div>
+                <svg viewBox="0 0 420 160" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="40" y1="45" x2="360" y2="45" stroke="#0f172a" stroke-width="2.5"/>
+                  <line x1="40" y1="115" x2="360" y2="115" stroke="#0f172a" stroke-width="2.5"/>
+                  <!-- Cát tuyến c đi qua chính xác A(170,45) và B(250,115) -->
+                  <line x1="130" y1="10" x2="290" y2="150" stroke="#4f46e5" stroke-width="2.2"/>
+                  <circle cx="170" cy="45" r="3" fill="#0f172a"/>
+                  <circle cx="250" cy="115" r="3" fill="#0f172a"/>
+                  <text x="368" y="49" font-size="13" font-weight="800" fill="#0f172a">a</text>
+                  <text x="368" y="119" font-size="13" font-weight="800" fill="#0f172a">b</text>
+                  <text x="294" y="152" font-size="13" font-weight="800" fill="#4f46e5">c</text>
+                  <!-- So le trong (đỏ): góc A trong-phải & góc B trong-trái -->
+                  <path d="M194,45 A24,24 0 0,1 188.1,60.8" fill="none" stroke="#e11d48" stroke-width="2.6"/>
+                  <path d="M226,115 A24,24 0 0,1 231.9,99.2" fill="none" stroke="#e11d48" stroke-width="2.6"/>
+                  <text x="200" y="65" font-size="11" font-weight="800" fill="#e11d48">A4</text>
+                  <text x="208" y="106" font-size="11" font-weight="800" fill="#e11d48">B2</text>
+                  <!-- Đồng vị (xanh lá): góc A trên-phải & góc B trên-phải -->
+                  <path d="M198,45 A28,28 0 0,0 148.9,26.6" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <path d="M278,115 A28,28 0 0,0 228.9,96.6" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <text x="180" y="25" font-size="11" font-weight="800" fill="#059669">A1</text>
+                  <text x="260" y="95" font-size="11" font-weight="800" fill="#059669">B1</text>
+                </svg>
               </div>
             </div>
           `,
@@ -278,6 +333,17 @@
                   <li>Hai góc đồng vị bằng nhau.</li>
                 </ul>
               </div>
+              <div class="rounded-2xl bg-white border border-amber-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-amber-800 mb-1 text-center">Tiên đề Euclid: Qua M chỉ có DUY NHẤT một đường thẳng a ∥ d</div>
+                <svg viewBox="0 0 420 120" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="40" y1="38" x2="360" y2="38" stroke="#2563eb" stroke-width="2.5"/>
+                  <line x1="40" y1="90" x2="360" y2="90" stroke="#0f172a" stroke-width="2.5"/>
+                  <circle cx="200" cy="38" r="4.5" fill="#dc2626"/>
+                  <text x="196" y="25" font-size="13" font-weight="900" fill="#dc2626">M</text>
+                  <text x="368" y="42" font-size="13" font-weight="800" fill="#2563eb">a (duy nhất)</text>
+                  <text x="368" y="94" font-size="13" font-weight="800" fill="#0f172a">d</text>
+                </svg>
+              </div>
             </div>
           `,
           quiz: [
@@ -300,6 +366,21 @@
                   <li>Phần nằm sau từ "thì" là <strong>Kết luận (KL)</strong>.</li>
                 </ul>
                 <p class="mt-2"><em>Chứng minh định lí</em> là dùng lập luận để từ giả thiết và các khẳng định đúng suy ra kết luận.</p>
+              </div>
+              <div class="rounded-2xl bg-white border border-indigo-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-indigo-800 mb-1 text-center">Sơ đồ tư duy chứng minh định lí (GT → KL)</div>
+                <svg viewBox="0 0 460 85" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="15" y="18" width="120" height="48" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+                  <text x="75" y="47" text-anchor="middle" font-size="12" font-weight="800" fill="#312e81">Giả thiết (GT)</text>
+                  <line x1="138" y1="42" x2="175" y2="42" stroke="#4f46e5" stroke-width="2.5"/>
+                  <polygon points="175,37 185,42 175,47" fill="#4f46e5"/>
+                  <rect x="188" y="18" width="110" height="48" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                  <text x="243" y="47" text-anchor="middle" font-size="12" font-weight="800" fill="#92400e">Suy luận</text>
+                  <line x1="301" y1="42" x2="335" y2="42" stroke="#059669" stroke-width="2.5"/>
+                  <polygon points="335,37 345,42 335,47" fill="#059669"/>
+                  <rect x="348" y="18" width="100" height="48" rx="12" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+                  <text x="398" y="47" text-anchor="middle" font-size="12" font-weight="800" fill="#065f46">Kết luận (KL)</text>
+                </svg>
               </div>
             </div>
           `,
@@ -334,6 +415,24 @@
                 <p>Trong tam giác vuông, hai góc nhọn phụ nhau (tổng bằng $90^\\circ$).</p>
                 <p class="mt-1">Mỗi góc ngoài của một tam giác bằng tổng hai góc trong không kề với nó.</p>
               </div>
+              <div class="rounded-2xl bg-white border border-orange-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-orange-800 mb-1 text-center">Hình minh họa: Tổng 3 góc trong = 180° &amp; Góc ngoài ACx</div>
+                <svg viewBox="0 0 420 155" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="180,25 75,125 285,125" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5" stroke-linejoin="round"/>
+                  <line x1="285" y1="125" x2="375" y2="125" stroke="#0f172a" stroke-width="2" stroke-dasharray="5,3"/>
+                  <!-- Góc A, B, C -->
+                  <path d="M165,40 A20,20 0 0,0 195,40" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+                  <path d="M98,125 A23,23 0 0,0 91,109" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <path d="M262,125 A23,23 0 0,1 269,109" fill="none" stroke="#9333ea" stroke-width="2.5"/>
+                  <!-- Góc ngoài ACx -->
+                  <path d="M308,125 A23,23 0 0,0 269,109" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+                  <text x="176" y="18" font-size="13" font-weight="900" fill="#2563eb">A</text>
+                  <text x="60" y="132" font-size="13" font-weight="900" fill="#059669">B</text>
+                  <text x="282" y="144" font-size="13" font-weight="900" fill="#7e22ce">C</text>
+                  <text x="380" y="129" font-size="13" font-weight="800" fill="#0f172a">x</text>
+                  <text x="315" y="110" font-size="11" font-weight="800" fill="#e11d48">ACx = A + B</text>
+                </svg>
+              </div>
             </div>
           `,
           quiz: [
@@ -355,6 +454,37 @@
               <div class="rounded-2xl bg-emerald-50/80 border border-emerald-200/80 p-4">
                 <h4 class="font-bold text-emerald-900 mb-1.5">2. Trường hợp cạnh - cạnh - cạnh (c.c.c)</h4>
                 <p>Nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau.</p>
+              </div>
+              <div class="rounded-2xl bg-white border border-blue-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-blue-800 mb-1 text-center">Hình minh họa: △ABC = △A'B'C' theo trường hợp (c.c.c)</div>
+                <svg viewBox="0 0 480 145" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Tam giác ABC -->
+                  <polygon points="105,22 40,120 185,120" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+                  <text x="102" y="16" font-size="12" font-weight="900" fill="#1e40af">A</text>
+                  <text x="25" y="128" font-size="12" font-weight="900" fill="#1e40af">B</text>
+                  <text x="190" y="128" font-size="12" font-weight="900" fill="#1e40af">C</text>
+                  <!-- Kí hiệu 1, 2, 3 vạch -->
+                  <line x1="68" y1="68" x2="77" y2="74" stroke="#e11d48" stroke-width="2.2"/>
+                  <line x1="142" y1="67" x2="149" y2="74" stroke="#10b981" stroke-width="2.2"/>
+                  <line x1="146" y1="71" x2="153" y2="78" stroke="#10b981" stroke-width="2.2"/>
+                  <line x1="108" y1="115" x2="108" y2="125" stroke="#f59e0b" stroke-width="2.2"/>
+                  <line x1="113" y1="115" x2="113" y2="125" stroke="#f59e0b" stroke-width="2.2"/>
+                  <line x1="118" y1="115" x2="118" y2="125" stroke="#f59e0b" stroke-width="2.2"/>
+
+                  <text x="235" y="82" text-anchor="middle" font-size="20" font-weight="900" fill="#4f46e5">=</text>
+
+                  <!-- Tam giác A'B'C' -->
+                  <polygon points="345,22 280,120 425,120" fill="#ecfdf5" stroke="#059669" stroke-width="2.5" stroke-linejoin="round"/>
+                  <text x="342" y="16" font-size="12" font-weight="900" fill="#065f46">A'</text>
+                  <text x="265" y="128" font-size="12" font-weight="900" fill="#065f46">B'</text>
+                  <text x="430" y="128" font-size="12" font-weight="900" fill="#065f46">C'</text>
+                  <line x1="308" y1="68" x2="317" y2="74" stroke="#e11d48" stroke-width="2.2"/>
+                  <line x1="382" y1="67" x2="389" y2="74" stroke="#10b981" stroke-width="2.2"/>
+                  <line x1="386" y1="71" x2="393" y2="78" stroke="#10b981" stroke-width="2.2"/>
+                  <line x1="348" y1="115" x2="348" y2="125" stroke="#f59e0b" stroke-width="2.2"/>
+                  <line x1="353" y1="115" x2="353" y2="125" stroke="#f59e0b" stroke-width="2.2"/>
+                  <line x1="358" y1="115" x2="358" y2="125" stroke="#f59e0b" stroke-width="2.2"/>
+                </svg>
               </div>
             </div>
           `,
@@ -378,6 +508,25 @@
                 <h4 class="font-bold text-indigo-900 mb-1.5">2. Trường hợp g.c.g</h4>
                 <p>Nếu một cạnh và <strong>hai góc kề</strong> của tam giác này bằng một cạnh và hai góc kề của tam giác kia thì hai tam giác đó bằng nhau.</p>
               </div>
+              <div class="rounded-2xl bg-white border border-purple-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-purple-800 mb-1 text-center">Hình minh họa: Phân biệt (c.g.c) góc xen giữa &amp; (g.c.g) hai góc kề</div>
+                <svg viewBox="0 0 500 140" class="w-full max-w-lg mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- c.g.c -->
+                  <polygon points="105,22 40,112 185,112" fill="#faf5ff" stroke="#7e22ce" stroke-width="2.2" stroke-linejoin="round"/>
+                  <path d="M58,112 A18,18 0 0,0 51,98" fill="none" stroke="#e11d48" stroke-width="2.8"/>
+                  <line x1="68" y1="62" x2="77" y2="68" stroke="#2563eb" stroke-width="2.5"/>
+                  <line x1="110" y1="107" x2="110" y2="117" stroke="#2563eb" stroke-width="2.5"/>
+                  <line x1="115" y1="107" x2="115" y2="117" stroke="#2563eb" stroke-width="2.5"/>
+                  <text x="112" y="132" text-anchor="middle" font-size="11" font-weight="800" fill="#6b21a8">c.g.c (Góc xen giữa 2 cạnh)</text>
+
+                  <!-- g.c.g -->
+                  <polygon points="365,22 295,112 445,112" fill="#eef2ff" stroke="#4338ca" stroke-width="2.2" stroke-linejoin="round"/>
+                  <path d="M313,112 A18,18 0 0,0 306,98" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+                  <path d="M427,112 A18,18 0 0,1 434,98" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <line x1="370" y1="107" x2="370" y2="117" stroke="#f59e0b" stroke-width="2.8"/>
+                  <text x="370" y="132" text-anchor="middle" font-size="11" font-weight="800" fill="#3730a3">g.c.g (2 góc kề 1 cạnh)</text>
+                </svg>
+              </div>
             </div>
           `,
           quiz: [
@@ -398,6 +547,28 @@
                   <li><strong>Cạnh huyền - góc nhọn:</strong> Nếu cạnh huyền và một góc nhọn của tam giác vuông này bằng cạnh huyền và một góc nhọn của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.</li>
                   <li><strong>Cạnh huyền - cạnh góc vuông:</strong> Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.</li>
                 </ul>
+              </div>
+              <div class="rounded-2xl bg-white border border-rose-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-rose-800 mb-1 text-center">Hình minh họa: Tam giác vuông (cạnh huyền - góc nhọn)</div>
+                <svg viewBox="0 0 460 140" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="55,25 55,115 185,115" fill="#fff1f2" stroke="#e11d48" stroke-width="2.5" stroke-linejoin="round"/>
+                  <rect x="55" y="103" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+                  <line x1="117" y1="65" x2="124" y2="73" stroke="#2563eb" stroke-width="2.5"/>
+                  <path d="M162,115 A23,23 0 0,1 167,102" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <text x="44" y="24" font-size="12" font-weight="900" fill="#9f1239">B</text>
+                  <text x="44" y="124" font-size="12" font-weight="900" fill="#9f1239">A</text>
+                  <text x="190" y="124" font-size="12" font-weight="900" fill="#9f1239">C</text>
+
+                  <text x="230" y="78" text-anchor="middle" font-size="18" font-weight="900" fill="#4f46e5">=</text>
+
+                  <polygon points="275,25 275,115 405,115" fill="#ecfdf5" stroke="#059669" stroke-width="2.5" stroke-linejoin="round"/>
+                  <rect x="275" y="103" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+                  <line x1="337" y1="65" x2="344" y2="73" stroke="#2563eb" stroke-width="2.5"/>
+                  <path d="M382,115 A23,23 0 0,1 387,102" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <text x="264" y="24" font-size="12" font-weight="900" fill="#065f46">E</text>
+                  <text x="264" y="124" font-size="12" font-weight="900" fill="#065f46">D</text>
+                  <text x="410" y="124" font-size="12" font-weight="900" fill="#065f46">F</text>
+                </svg>
               </div>
             </div>
           `,
@@ -421,6 +592,34 @@
               <div class="rounded-2xl bg-purple-50/80 border border-purple-200/80 p-4">
                 <h4 class="font-bold text-purple-900 mb-1.5">2. Đường trung trực của đoạn thẳng</h4>
                 <p>Đường thẳng vuông góc với đoạn thẳng tại trung điểm của nó gọi là <strong>đường trung trực</strong>. Mọi điểm nằm trên đường trung trực đều cách đều hai đầu mút của đoạn thẳng đó.</p>
+              </div>
+              <div class="rounded-2xl bg-white border border-purple-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-purple-800 mb-1 text-center">Hình minh họa: Tam giác cân ABC &amp; Đường trung trực d của MN</div>
+                <svg viewBox="0 0 500 145" class="w-full max-w-lg mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Tam giác cân -->
+                  <polygon points="115,20 55,120 175,120" fill="#fffbeb" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round"/>
+                  <line x1="80" y1="67" x2="89" y2="73" stroke="#e11d48" stroke-width="2.2"/>
+                  <line x1="141" y1="73" x2="150" y2="67" stroke="#e11d48" stroke-width="2.2"/>
+                  <path d="M72,120 A17,17 0 0,0 64,105" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+                  <path d="M158,120 A17,17 0 0,1 166,105" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+                  <text x="112" y="14" font-size="12" font-weight="900" fill="#92400e">A</text>
+                  <text x="42" y="126" font-size="12" font-weight="900" fill="#92400e">B</text>
+                  <text x="180" y="126" font-size="12" font-weight="900" fill="#92400e">C</text>
+
+                  <!-- Đường trung trực -->
+                  <line x1="275" y1="95" x2="455" y2="95" stroke="#0f172a" stroke-width="2.5"/>
+                  <line x1="365" y1="18" x2="365" y2="132" stroke="#7e22ce" stroke-width="2.5"/>
+                  <rect x="365" y="85" width="10" height="10" fill="none" stroke="#7e22ce" stroke-width="1.8"/>
+                  <line x1="318" y1="90" x2="318" y2="100" stroke="#10b981" stroke-width="2.2"/>
+                  <line x1="412" y1="90" x2="412" y2="100" stroke="#10b981" stroke-width="2.2"/>
+                  <circle cx="365" cy="40" r="3.5" fill="#e11d48"/>
+                  <line x1="275" y1="95" x2="365" y2="40" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4,3"/>
+                  <line x1="455" y1="95" x2="365" y2="40" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4,3"/>
+                  <text x="262" y="99" font-size="12" font-weight="900" fill="#0f172a">M</text>
+                  <text x="460" y="99" font-size="12" font-weight="900" fill="#0f172a">N</text>
+                  <text x="373" y="42" font-size="12" font-weight="900" fill="#e11d48">P (PM = PN)</text>
+                  <text x="373" y="24" font-size="12" font-weight="800" fill="#7e22ce">d</text>
+                </svg>
               </div>
             </div>
           `,
@@ -453,6 +652,21 @@
                 </ul>
                 <p class="mt-2">Khi thu thập dữ liệu cần đảm bảo tính hợp lí và tính đại diện.</p>
               </div>
+              <div class="rounded-2xl bg-white border border-emerald-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-emerald-800 mb-1 text-center">Sơ đồ phân loại dữ liệu (Tự vẽ)</div>
+                <svg viewBox="0 0 460 115" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="165" y="6" width="130" height="32" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+                  <text x="230" y="26" text-anchor="middle" font-size="12" font-weight="900" fill="#065f46">Dữ liệu thu thập</text>
+                  <line x1="200" y1="38" x2="115" y2="58" stroke="#059669" stroke-width="2"/>
+                  <line x1="260" y1="38" x2="345" y2="58" stroke="#0284c7" stroke-width="2"/>
+                  <rect x="15" y="58" width="200" height="48" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+                  <text x="115" y="77" text-anchor="middle" font-size="11.5" font-weight="800" fill="#047857">Dữ liệu là số (Số liệu)</text>
+                  <text x="115" y="95" text-anchor="middle" font-size="10.5" fill="#334155">Chiều cao, cân nặng, điểm thi...</text>
+                  <rect x="245" y="58" width="200" height="48" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+                  <text x="345" y="77" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0369a1">Không phải là số</text>
+                  <text x="345" y="95" text-anchor="middle" font-size="10.5" fill="#334155">Môn yêu thích, xếp loại, quê quán...</text>
+                </svg>
+              </div>
             </div>
           `,
           quiz: [
@@ -472,6 +686,28 @@
                 <p>Biểu đồ hình quạt tròn dùng để biểu diễn tỉ lệ phần trăm của từng thành phần so với toàn thể (tổng bằng $100\\%$).</p>
                 <p class="mt-1">Cả hình tròn tương ứng $360^\\circ$ ($100\\%$), vậy $1\\%$ tương ứng góc ở tâm $3{,}6^\\circ$.</p>
               </div>
+              <div class="rounded-2xl bg-white border border-green-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-green-800 mb-1 text-center">Biểu đồ hình quạt tròn minh họa (Tổng = 100%)</div>
+                <svg viewBox="0 0 380 140" class="w-full max-w-sm mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Hình tròn tâm (95, 70), R = 52 -->
+                  <!-- 50% (180 deg): xanh dương -->
+                  <path d="M95,70 L95,18 A52,52 0 0,1 95,122 Z" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+                  <!-- 25% (90 deg): xanh lá -->
+                  <path d="M95,70 L95,122 A52,52 0 0,1 43,70 Z" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+                  <!-- 25% (90 deg): vàng cam -->
+                  <path d="M95,70 L43,70 A52,52 0 0,1 95,18 Z" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+                  <text x="118" y="75" font-size="11" font-weight="900" fill="#ffffff">50%</text>
+                  <text x="64" y="100" font-size="10" font-weight="900" fill="#ffffff">25%</text>
+                  <text x="64" y="50" font-size="10" font-weight="900" fill="#ffffff">25%</text>
+                  <!-- Chú giải -->
+                  <rect x="180" y="34" width="14" height="14" rx="3" fill="#3b82f6"/>
+                  <text x="202" y="45" font-size="11.5" font-weight="700" fill="#1e293b">Toán học: 50% (180°)</text>
+                  <rect x="180" y="62" width="14" height="14" rx="3" fill="#10b981"/>
+                  <text x="202" y="73" font-size="11.5" font-weight="700" fill="#1e293b">Khoa học: 25% (90°)</text>
+                  <rect x="180" y="90" width="14" height="14" rx="3" fill="#f59e0b"/>
+                  <text x="202" y="101" font-size="11.5" font-weight="700" fill="#1e293b">Nghệ thuật: 25% (90°)</text>
+                </svg>
+              </div>
             </div>
           `,
           quiz: [
@@ -490,6 +726,32 @@
                 <h4 class="font-bold text-teal-900 mb-1.5">Ý nghĩa biểu đồ đoạn thẳng</h4>
                 <p>Biểu đồ đoạn thẳng dùng để biểu diễn sự thay đổi của một đại lượng theo thời gian (ngày, tháng, năm...).</p>
                 <p class="mt-1">Trục ngang biểu diễn các mốc thời gian; trục đứng biểu diễn giá trị của đại lượng.</p>
+              </div>
+              <div class="rounded-2xl bg-white border border-teal-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-teal-800 mb-1 text-center">Biểu đồ đoạn thẳng minh họa (Xu hướng theo thời gian)</div>
+                <svg viewBox="0 0 400 140" class="w-full max-w-sm mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Lưới ngang -->
+                  <line x1="50" y1="30" x2="360" y2="30" stroke="#e2e8f0" stroke-width="1"/>
+                  <line x1="50" y1="65" x2="360" y2="65" stroke="#e2e8f0" stroke-width="1"/>
+                  <line x1="50" y1="100" x2="360" y2="100" stroke="#334155" stroke-width="2"/>
+                  <line x1="50" y1="18" x2="50" y2="100" stroke="#334155" stroke-width="2"/>
+                  <!-- Đường gấp khúc -->
+                  <polyline points="85,78 155,48 225,62 295,28 345,40" fill="none" stroke="#0d9488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="85" cy="78" r="4.5" fill="#0f766e"/>
+                  <circle cx="155" cy="48" r="4.5" fill="#0f766e"/>
+                  <circle cx="225" cy="62" r="4.5" fill="#0f766e"/>
+                  <circle cx="295" cy="28" r="4.5" fill="#0f766e"/>
+                  <circle cx="345" cy="40" r="4.5" fill="#0f766e"/>
+                  <!-- Nhãn trục -->
+                  <text x="85" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">T2</text>
+                  <text x="155" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">T3</text>
+                  <text x="225" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">T4</text>
+                  <text x="295" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">T5</text>
+                  <text x="345" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">T6</text>
+                  <text x="38" y="34" text-anchor="end" font-size="10" font-weight="700" fill="#64748b">30</text>
+                  <text x="38" y="69" text-anchor="end" font-size="10" font-weight="700" fill="#64748b">20</text>
+                  <text x="38" y="103" text-anchor="end" font-size="10" font-weight="700" fill="#64748b">10</text>
+                </svg>
               </div>
             </div>
           `,
@@ -774,6 +1036,23 @@
                 </ul>
                 <p class="mt-1">Hệ quả: Trong tam giác vuông, cạnh huyền là cạnh lớn nhất.</p>
               </div>
+              <div class="rounded-2xl bg-white border border-amber-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-amber-800 mb-1 text-center">Hình minh họa: Cạnh lớn hơn đối diện góc lớn hơn</div>
+                <svg viewBox="0 0 420 155" class="w-full max-w-md mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Tam giác ABC: BC dài nhất (đỏ), AB ngắn nhất (xanh) -->
+                  <polygon points="135,35 60,122 330,122" fill="#fffbeb" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+                  <line x1="60" y1="122" x2="330" y2="122" stroke="#e11d48" stroke-width="3.2"/>
+                  <line x1="135" y1="35" x2="60" y2="122" stroke="#10b981" stroke-width="3"/>
+                  <!-- Góc A lớn nhất (đỏ) -->
+                  <path d="M120,52 A22,22 0 0,0 154,44" fill="none" stroke="#e11d48" stroke-width="2.8"/>
+                  <!-- Góc C nhỏ nhất (xanh) -->
+                  <path d="M300,122 A30,30 0 0,1 303,110" fill="none" stroke="#10b981" stroke-width="2.5"/>
+                  <text x="132" y="24" font-size="12" font-weight="900" fill="#e11d48">A (góc lớn nhất)</text>
+                  <text x="45" y="130" font-size="12" font-weight="900" fill="#475569">B</text>
+                  <text x="336" y="130" font-size="12" font-weight="900" fill="#059669">C (nhỏ nhất)</text>
+                  <text x="195" y="142" text-anchor="middle" font-size="11.5" font-weight="800" fill="#e11d48">BC (cạnh lớn nhất) ↔ ∠A</text>
+                </svg>
+              </div>
             </div>
           `,
           quiz: [
@@ -810,6 +1089,26 @@
                 <h4 class="font-bold text-yellow-900 mb-1.5">Bất đẳng thức tam giác</h4>
                 <p>Trong một tam giác, tổng độ dài hai cạnh bất kì luôn <strong>lớn hơn</strong> độ dài cạnh còn lại:</p>
                 $$|b - c| < a < b + c$$
+              </div>
+              <div class="rounded-2xl bg-white border border-yellow-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-yellow-800 mb-1 text-center">Minh họa: Khi nào 3 đoạn thẳng tạo thành tam giác?</div>
+                <svg viewBox="0 0 500 140" class="w-full max-w-lg mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Tạo thành tam giác: 4 + 5 > 6 -->
+                  <polygon points="110,28 45,105 195,105" fill="#fefce8" stroke="#16a34a" stroke-width="2.5" stroke-linejoin="round"/>
+                  <text x="70" y="62" font-size="11.5" font-weight="800" fill="#15803d">4</text>
+                  <text x="160" y="62" font-size="11.5" font-weight="800" fill="#15803d">5</text>
+                  <text x="120" y="121" text-anchor="middle" font-size="11.5" font-weight="800" fill="#15803d">6 (4 + 5 &gt; 6 ✓)</text>
+
+                  <!-- Không tạo thành tam giác: 2 + 3 < 7 -->
+                  <line x1="275" y1="105" x2="465" y2="105" stroke="#dc2626" stroke-width="3"/>
+                  <line x1="275" y1="105" x2="325" y2="82" stroke="#f59e0b" stroke-width="2.8"/>
+                  <line x1="465" y1="105" x2="388" y2="82" stroke="#f59e0b" stroke-width="2.8"/>
+                  <circle cx="325" cy="82" r="3" fill="#dc2626"/>
+                  <circle cx="388" cy="82" r="3" fill="#dc2626"/>
+                  <text x="295" y="88" font-size="11" font-weight="800" fill="#b45309">2</text>
+                  <text x="430" y="88" font-size="11" font-weight="800" fill="#b45309">3</text>
+                  <text x="370" y="121" text-anchor="middle" font-size="11.5" font-weight="800" fill="#dc2626">7 (2 + 3 &lt; 7 ✗ Không khép kín)</text>
+                </svg>
               </div>
             </div>
           `,
@@ -854,6 +1153,30 @@
               <div class="rounded-2xl bg-rose-50/80 border border-rose-200/80 p-4">
                 <h4 class="font-bold text-rose-900 mb-1.5">2. Ba đường cao &amp; Trực tâm</h4>
                 <p>Ba đường cao của một tam giác cùng đi qua một điểm gọi là <strong>trực tâm</strong>.</p>
+              </div>
+              <div class="rounded-2xl bg-white border border-purple-200 p-3 shadow-sm overflow-x-auto">
+                <div class="text-xs font-extrabold text-purple-800 mb-1 text-center">Hình minh họa: Tâm ngoại tiếp O (3 trung trực) &amp; Trực tâm H (3 đường cao)</div>
+                <svg viewBox="0 0 520 155" class="w-full max-w-lg mx-auto" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Trái: Đường tròn ngoại tiếp & 3 đường trung trực đồng quy tại O(130, 82) -->
+                  <circle cx="130" cy="82" r="56" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="4,3"/>
+                  <polygon points="130,26 82,110 178,110" fill="#faf5ff" fill-opacity="0.7" stroke="#7e22ce" stroke-width="2.2" stroke-linejoin="round"/>
+                  <line x1="130" y1="82" x2="130" y2="26" stroke="#a855f7" stroke-width="1.4" stroke-dasharray="3,2"/>
+                  <line x1="130" y1="82" x2="82" y2="110" stroke="#a855f7" stroke-width="1.4" stroke-dasharray="3,2"/>
+                  <line x1="130" y1="82" x2="178" y2="110" stroke="#a855f7" stroke-width="1.4" stroke-dasharray="3,2"/>
+                  <circle cx="130" cy="82" r="4" fill="#7e22ce"/>
+                  <text x="137" y="81" font-size="11" font-weight="900" fill="#6b21a8">O</text>
+                  <text x="130" y="150" text-anchor="middle" font-size="10.5" font-weight="800" fill="#6b21a8">OA = OB = OC (3 trung trực)</text>
+
+                  <!-- Phải: 3 đường cao đồng quy tại trực tâm H(370, 58) -->
+                  <polygon points="370,22 290,122 450,122" fill="#fff1f2" stroke="#e11d48" stroke-width="2.2" stroke-linejoin="round"/>
+                  <line x1="370" y1="22" x2="370" y2="122" stroke="#2563eb" stroke-width="1.8"/>
+                  <line x1="290" y1="122" x2="387.6" y2="44" stroke="#2563eb" stroke-width="1.8"/>
+                  <line x1="450" y1="122" x2="352.4" y2="44" stroke="#2563eb" stroke-width="1.8"/>
+                  <rect x="370" y="113" width="9" height="9" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+                  <circle cx="370" cy="58" r="4" fill="#2563eb"/>
+                  <text x="377" y="61" font-size="11" font-weight="900" fill="#1d4ed8">H</text>
+                  <text x="370" y="150" text-anchor="middle" font-size="10.5" font-weight="800" fill="#be123c">Trực tâm H (3 đường cao)</text>
+                </svg>
               </div>
             </div>
           `,

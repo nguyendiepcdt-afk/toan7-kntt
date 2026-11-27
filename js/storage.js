@@ -39,16 +39,32 @@
     };
   }
 
+  const FIXED_B8_SVG = "<svg viewBox='0 0 560 165' xmlns='http://www.w3.org/2000/svg'><line x1='25' y1='90' x2='225' y2='90' stroke='#0f172a' stroke-width='2.2'/><line x1='65' y1='30' x2='185' y2='150' stroke='#2563eb' stroke-width='2.2'/><circle cx='125' cy='90' r='3.5' fill='#0f172a'/><path d='M93,90 A32,32 0 0,1 102.4,67.4' fill='none' stroke='#e11d48' stroke-width='2.5'/><path d='M157,90 A32,32 0 0,1 147.6,112.6' fill='none' stroke='#e11d48' stroke-width='2.5'/><path d='M106.6,71.6 A26,26 0 0,1 151,90' fill='none' stroke='#10b981' stroke-width='2.5'/><text x='77' y='76' font-size='11' font-weight='800' fill='#e11d48'>O₁</text><text x='158' y='114' font-size='11' font-weight='800' fill='#e11d48'>O₃</text><text x='134' y='60' font-size='11' font-weight='800' fill='#059669'>O₂</text><text x='125' y='159' text-anchor='middle' font-size='10.5' font-weight='700' fill='#475569'>O₁ = O₃ (đối đỉnh); O₁ + O₂ = 180°</text><line x1='310' y1='120' x2='500' y2='120' stroke='#0f172a' stroke-width='2.2'/><line x1='310' y1='120' x2='370' y2='16' stroke='#0f172a' stroke-width='2.2'/><line x1='310' y1='120' x2='453' y2='37.5' stroke='#dc2626' stroke-width='2.5' stroke-dasharray='5,3'/><circle cx='310' cy='120' r='3' fill='#0f172a'/><path d='M352,120 A42,42 0 0,0 346.4,99' fill='none' stroke='#f59e0b' stroke-width='2.5'/><path d='M351.6,96 A48,48 0 0,0 334,78.4' fill='none' stroke='#f59e0b' stroke-width='2.5'/><text x='296' y='126' font-size='12' font-weight='800' fill='#0f172a'>O</text><text x='505' y='124' font-size='12' font-weight='800' fill='#0f172a'>x</text><text x='374' y='18' font-size='12' font-weight='800' fill='#0f172a'>y</text><text x='458' y='39' font-size='11.5' font-weight='800' fill='#dc2626'>z (phân giác)</text></svg>";
+
+  function repairSchemaData(schema) {
+    if (!schema || !Array.isArray(schema.chapters)) return schema;
+    schema.chapters.forEach((ch) => {
+      (ch.lessons || []).forEach((l) => {
+        (l.stage_1_theory?.summary_cards || []).forEach((c) => {
+          if (typeof c.svg_diagram === 'string' && c.svg_diagram.includes('Hai góc kề bù: Tổng = 180°') && c.svg_diagram.includes('Tia phân giác')) {
+            c.svg_diagram = FIXED_B8_SVG;
+          }
+        });
+      });
+    });
+    return schema;
+  }
+
   function loadSchemaData() {
     try {
       const raw = localStorage.getItem(SCHEMA_KEY);
       if (!raw) return getDefaultSchema();
       const parsed = JSON.parse(raw);
-      return {
+      return repairSchemaData({
         app_metadata: { ...getDefaultSchema().app_metadata, ...(parsed.app_metadata || {}) },
         stickers: Array.isArray(parsed.stickers) ? parsed.stickers : [],
         chapters: Array.isArray(parsed.chapters) ? parsed.chapters : [],
-      };
+      });
     } catch {
       return getDefaultSchema();
     }
@@ -78,7 +94,7 @@
         settings: { ...def.settings, ...(parsed.settings || {}) },
         customStages: parsed.customStages && typeof parsed.customStages === 'object' ? parsed.customStages : {},
         customHeroes: Array.isArray(parsed.customHeroes) ? parsed.customHeroes : [],
-        schemaData: parsed.schemaData && Array.isArray(parsed.schemaData.chapters) ? parsed.schemaData : schemaData,
+        schemaData: repairSchemaData(parsed.schemaData && Array.isArray(parsed.schemaData.chapters) ? parsed.schemaData : schemaData),
       };
     } catch {
       return getDefaultState();
